@@ -254,3 +254,9 @@ h1#_top {
 	text-decoration: line-through;
 	text-decoration-color: var(--sl-color-gray-4);
 }
+
+/* --- Titres : pas d'icône de lien (maillon) ; elle passait sous le titre sur mobile.
+   Les ancres restent actives (sommaire « Sur cette page », liens vers une section). */
+.sl-anchor-link {
+	display: none;
+}
