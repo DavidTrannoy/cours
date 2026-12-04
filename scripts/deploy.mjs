@@ -14,6 +14,7 @@
  */
 import { Client } from 'basic-ftp';
 import { createHash } from 'node:crypto';
+import { getCACertificates, setDefaultCACertificates } from 'node:tls';
 import { readFileSync, readdirSync, statSync, existsSync } from 'node:fs';
 import { Readable, Writable } from 'node:stream';
 import { join, relative, sep, posix } from 'node:path';
@@ -48,6 +49,15 @@ function scan(dir) {
 	return out;
 }
 
+// Le serveur FTP d'o2switch n'envoie pas les certificats intermédiaires Let's Encrypt.
+// On les ajoute aux autorités connues de Node : YR1 et « Root YR » signée par ISRG Root X1
+// (téléchargés depuis yr1.i.lencr.org et letsencrypt.org/certificates). La chaîne est ainsi
+// vérifiée jusqu'à ISRG Root X1, sur le canal de commande comme sur celui de données.
+setDefaultCACertificates([
+	...getCACertificates('default'),
+	...readFileSync(new URL('./certs/lets-encrypt-chain.pem', import.meta.url), 'utf8').split(/(?=-----BEGIN)/),
+]);
+
 const local = scan(DIST);
 const client = new Client(30_000);
 
@@ -57,7 +67,7 @@ try {
 		port: Number(FTP_PORT),
 		user: FTP_USER,
 		password: FTP_PASSWORD,
-		secure: true, // FTPS (TLS explicite), pris en charge par o2switch
+		secure: true, // FTPS (TLS explicite), vérification complète du certificat
 	});
 	await client.ensureDir(FTP_REMOTE_DIR);
 	const root = await client.pwd();
