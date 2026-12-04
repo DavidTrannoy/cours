@@ -4,7 +4,7 @@ sidebar:
   order: 6
 ---
 
-Après avoir vu ce qu'est un article dans la page [Les articles](/1a/wordpress/articles/), voici comment les créer, les organiser et les afficher concrètement dans WordPress.
+Après avoir vu ce qu'est un article dans la page [Les articles](/cours/1a/wordpress/articles/), voici comment les créer, les organiser et les afficher concrètement dans WordPress.
 
 ## 1. Les catégories
 
@@ -130,7 +130,7 @@ Vos compositions personnelles, comme celles proposées par défaut, sont ensuite
 ![Bibliothèque de compositions](../../../../assets/s1/creation-articles/compositions-003.png)
 
 :::note[Et Elementor dans tout ça ?]
-Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'administration : les deux éditeurs peuvent coexister sur un même site. Nous approfondirons Elementor dans la partie [Structure & Elementor](/1a/elementor/).
+Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'administration : les deux éditeurs peuvent coexister sur un même site. Nous approfondirons Elementor dans la partie [Structure & Elementor](/cours/1a/elementor/).
 :::
 
 ## 7. Mise en pratique
@@ -163,5 +163,5 @@ Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'admi
 - Cette page sera définie en tant que page d’accueil.
 
 :::tip[N'oubliez pas de me partager votre travail]
-cf. le lien vers le tableur dans [ressources](/1a/ressources/)
+cf. le lien vers le tableur dans [ressources](/cours/1a/ressources/)
 :::

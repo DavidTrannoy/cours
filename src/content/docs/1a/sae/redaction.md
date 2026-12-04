@@ -136,5 +136,5 @@ Exemple de page avec 300 mots
 ![Exemple page 300 mots](../../../../assets/s1/300-mots-exemple.png)
 
 :::note[Date de rendu]
-Voir la page [Planning](/1a/sae/planning/) pour la deadline exacte et les modalités de dépôt.
+Voir la page [Planning](/cours/1a/sae/planning/) pour la deadline exacte et les modalités de dépôt.
 :::

@@ -36,7 +36,7 @@ Pour chaque site sélectionné, observer :
 ## 3. Synthèse
 
 :::tip[L'objectif n'est pas d'imiter]
-Le benchmark sert à identifier des **patterns qui fonctionnent** (ex : une navigation à 5 entrées maximum, un bouton « Candidater » visible dès l'accueil) — pas à copier un site en particulier. Croisez ces observations avec les besoins identifiés dans [Cibles et objectifs](/2a-projet-tutore/analyse-prealable/cibles-objectifs/).
+Le benchmark sert à identifier des **patterns qui fonctionnent** (ex : une navigation à 5 entrées maximum, un bouton « Candidater » visible dès l'accueil) — pas à copier un site en particulier. Croisez ces observations avec les besoins identifiés dans [Cibles et objectifs](/cours/2a-projet-tutore/analyse-prealable/cibles-objectifs/).
 :::
 
 - Idée à reprendre 1 :

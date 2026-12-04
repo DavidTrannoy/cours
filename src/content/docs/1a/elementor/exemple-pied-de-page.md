@@ -9,12 +9,12 @@ Le **pied de page** (ou *footer*) ferme chaque page du site. On le construit ici
 1. une bande d'**appel à l'action** (*call-to-action*, ou CTA) : une phrase et un bouton qui invitent le visiteur à aller plus loin ;
 2. un **pied de page classique** : le nom du site, des liens et les crédits.
 
-Cette page reprend les deux dernières sections de la page de démonstration consacrée au mont Fuji, construites avec l'**éditeur V4** d'Elementor. Elle fait suite aux exemples de la [zone hero](/1a/elementor/exemple-zone-hero/) et de l'[en-tête](/1a/elementor/exemple-en-tete/), dont elle réutilise la classe `conteneur`.
+Cette page reprend les deux dernières sections de la page de démonstration consacrée au mont Fuji, construites avec l'**éditeur V4** d'Elementor. Elle fait suite aux exemples de la [zone hero](/cours/1a/elementor/exemple-zone-hero/) et de l'[en-tête](/cours/1a/elementor/exemple-en-tete/), dont elle réutilise la classe `conteneur`.
 
 ![Le pied de page terminé : la bande d'appel à l'action, puis le pied de page classique](../../../../assets/s1/pied-de-page/01-resultat-zones.png)
 
 :::note[Sur un vrai site]
-Comme l'en-tête, le pied de page doit apparaitre sur **toutes** les pages : sur un vrai site, on le construit dans un modèle de pied de page avec UAE (voir [Menus, thèmes & widgets](/1a/elementor/menus-themes-widgets/#3-créer-un-en-tête-et-un-pied-de-page-avec-uae)). La méthode de mise en page est la même.
+Comme l'en-tête, le pied de page doit apparaitre sur **toutes** les pages : sur un vrai site, on le construit dans un modèle de pied de page avec UAE (voir [Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/#3-créer-un-en-tête-et-un-pied-de-page-avec-uae)). La méthode de mise en page est la même.
 :::
 
 ## 1. La structure
@@ -149,7 +149,7 @@ On aurait pu reprendre le logo de l'en-tête. Mais il est foncé, et donc invisi
 
 ### Les liens : un second menu WordPress
 
-Comme pour l'[en-tête](/1a/elementor/exemple-en-tete/#6-le-menu-wordpress), les liens viennent d'un **menu WordPress**, affiché par le widget **Menu de navigation** d'UAE. Le pied de page n'affiche pas les mêmes liens que l'en-tête : on crée donc un **second menu**.
+Comme pour l'[en-tête](/cours/1a/elementor/exemple-en-tete/#6-le-menu-wordpress), les liens viennent d'un **menu WordPress**, affiché par le widget **Menu de navigation** d'UAE. Le pied de page n'affiche pas les mêmes liens que l'en-tête : on crée donc un **second menu**.
 
 Dans **Apparence > Menus**, créez le menu *Fujisan – pied de page* et ajoutez-y cinq **liens personnalisés** (URL `#`) : *Mentions légales*, *Contact*, *Plan du site*, *Accessibilité*, *Crédits photos*. Enregistrez le menu.
 
@@ -193,7 +193,7 @@ Le réglage clé est dans **Taille** : une **Largeur** de **100 %**.
 
 Le conteneur est en ligne avec **Retour à la ligne** : un élément qui fait 100 % de la largeur ne peut tenir sur la même ligne que les autres, il passe donc **tout seul en dessous**. On obtient une deuxième ligne pleine largeur sans créer de conteneur supplémentaire.
 
-Ajoutez enfin, sur ce bloc, une **Marge interne** haute de 20 px et une **bordure en haut seulement** de 1 px, couleur `#2A3650` (même méthode que la bordure basse de l'[en-tête](/1a/elementor/exemple-en-tete/#le-fond-et-la-bordure-basse)) : un filet discret sépare les liens des crédits.
+Ajoutez enfin, sur ce bloc, une **Marge interne** haute de 20 px et une **bordure en haut seulement** de 1 px, couleur `#2A3650` (même méthode que la bordure basse de l'[en-tête](/cours/1a/elementor/exemple-en-tete/#le-fond-et-la-bordure-basse)) : un filet discret sépare les liens des crédits.
 
 :::caution[Créditer les images]
 Les photos du site de démonstration viennent de Wikimedia Commons. Certaines licences (comme **CC BY-SA**) **obligent** à citer l'auteur : le pied de page est l'endroit naturel pour le faire.

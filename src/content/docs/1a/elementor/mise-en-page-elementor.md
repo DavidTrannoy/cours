@@ -4,7 +4,7 @@ sidebar:
   order: 2
 ---
 
-Dans [Bases d'Elementor](/1a/elementor/bases-elementor/), vous avez découvert l'éditeur classique : une page organisée en **conteneurs, colonnes et widgets**, et un panneau à trois onglets (*Contenu, Style, Avancé*). Elementor 4 introduit un nouvel éditeur, dit **éditeur V4** (ou *atomique*), qui change la façon de construire et de styler une page.
+Dans [Bases d'Elementor](/cours/1a/elementor/bases-elementor/), vous avez découvert l'éditeur classique : une page organisée en **conteneurs, colonnes et widgets**, et un panneau à trois onglets (*Contenu, Style, Avancé*). Elementor 4 introduit un nouvel éditeur, dit **éditeur V4** (ou *atomique*), qui change la façon de construire et de styler une page.
 
 Cette page explique comment il fonctionne et comment s'en servir pour composer des mises en page propres, cohérentes et faciles à maintenir.
 
@@ -138,7 +138,7 @@ Avec **Flex**, on dispose de plusieurs options :
 
 ### Spacing
 
-La section **Spacing** reprend le principe du *box model* vu dans [Bases d'Elementor](/1a/elementor/bases-elementor/) : un réglage pour le **padding** (intérieur), un pour les **marges** (extérieur). Le **cadenas** lie les quatre côtés : une seule valeur s'applique alors partout. Cliquez dessus pour régler chaque côté séparément.
+La section **Spacing** reprend le principe du *box model* vu dans [Bases d'Elementor](/cours/1a/elementor/bases-elementor/) : un réglage pour le **padding** (intérieur), un pour les **marges** (extérieur). Le **cadenas** lie les quatre côtés : une seule valeur s'applique alors partout. Cliquez dessus pour régler chaque côté séparément.
 
 ### Size
 
@@ -301,7 +301,7 @@ Les variables prennent en charge la **police** (*font family*) et la **couleur d
 Une classe peut utiliser des variables. Par exemple, la classe `titre-section` utilise la variable `police-titres`. Changer la variable met à jour la classe, et donc tous les titres du site.
 :::
 
-Les couleurs et polices globales de l'éditeur classique (voir les [réglages globaux du site](/1a/elementor/bases-elementor/#5-les-réglages-globaux-du-site)) existent toujours. Pour un travail en V4, privilégiez les variables et les classes.
+Les couleurs et polices globales de l'éditeur classique (voir les [réglages globaux du site](/cours/1a/elementor/bases-elementor/#5-les-réglages-globaux-du-site)) existent toujours. Pour un travail en V4, privilégiez les variables et les classes.
 
 ## 9. Le responsive
 

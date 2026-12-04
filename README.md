@@ -3,7 +3,7 @@
 Site des supports de cours web (WordPress, Elementor, SEO, projets) du BUT Information-Communication,
 IUT Besançon-Vesoul-Dole. Construit avec [Astro](https://astro.build) + [Starlight](https://starlight.astro.build).
 
-En ligne : https://umlp.trannoy.fr
+En ligne : https://umlp.trannoy.fr/cours/
 
 ## Démarrer en local
 
@@ -50,7 +50,7 @@ objectifs:
   - Créer une page avec l'éditeur de blocs
 duree: 2 séances
 prerequis:
-  - "[Les pages](/1a/wordpress/pages/)"
+  - "[Les pages](/cours/1a/wordpress/pages/)"
 livrable: Une page publiée, URL dans le tableur
 echeance: 2026-10-18
 ```

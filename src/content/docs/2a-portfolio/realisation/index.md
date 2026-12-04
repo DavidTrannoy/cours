@@ -15,7 +15,7 @@ Utilisez les textes rédigés en phase 2 et les visuels préparés : l'objectif 
 
 **Pages de cette phase :**
 
-- [Intégration Elementor](/2a-portfolio/realisation/integration-elementor/)
-- [Pages complémentaires & contact](/2a-portfolio/realisation/pages-complementaires-contact/)
-- [Responsive & performance](/2a-portfolio/realisation/responsive-performance/)
-- [Revue par les pairs](/2a-portfolio/realisation/revue-pairs/)
+- [Intégration Elementor](/cours/2a-portfolio/realisation/integration-elementor/)
+- [Pages complémentaires & contact](/cours/2a-portfolio/realisation/pages-complementaires-contact/)
+- [Responsive & performance](/cours/2a-portfolio/realisation/responsive-performance/)
+- [Revue par les pairs](/cours/2a-portfolio/realisation/revue-pairs/)

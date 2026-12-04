@@ -81,5 +81,5 @@ Une fois l'installation terminée, vous pouvez directement vous connecter à l'a
 ![Installation terminée avec succès](../../../../assets/s1/install-wp-infomaniak/step-13.png)
 
 :::note[Prochaine étape]
-Rendez-vous sur la page [Les pages](/1a/wordpress/pages/) pour découvrir la structure de votre site.
+Rendez-vous sur la page [Les pages](/cours/1a/wordpress/pages/) pour découvrir la structure de votre site.
 :::

@@ -10,9 +10,9 @@ Cette liste sera affinée et validée avec le tuteur au démarrage du projet. El
 
 ## Phase Analyse préalable
 
-- [ ] Synthèse des cibles et objectifs (voir [Cibles et objectifs](/2a-projet-tutore/analyse-prealable/cibles-objectifs/))
-- [ ] Audit complet du site existant (voir [Audit du site existant](/2a-projet-tutore/analyse-prealable/audit-existant/))
-- [ ] Synthèse de benchmark (voir [Benchmark](/2a-projet-tutore/analyse-prealable/benchmark/))
+- [ ] Synthèse des cibles et objectifs (voir [Cibles et objectifs](/cours/2a-projet-tutore/analyse-prealable/cibles-objectifs/))
+- [ ] Audit complet du site existant (voir [Audit du site existant](/cours/2a-projet-tutore/analyse-prealable/audit-existant/))
+- [ ] Synthèse de benchmark (voir [Benchmark](/cours/2a-projet-tutore/analyse-prealable/benchmark/))
 
 ## Phase Conception
 
@@ -38,5 +38,5 @@ Cette liste sera affinée et validée avec le tuteur au démarrage du projet. El
 - [ ] Liste des accès et identifiants nécessaires (transmise de façon sécurisée, pas dans ce site public)
 
 :::caution[Confidentialité des accès]
-Les identifiants, mots de passe et accès techniques au site WordPress seront transmis via un canal sécurisé indiqué par le tuteur — voir [Ressources](/2a-projet-tutore/ressources/).
+Les identifiants, mots de passe et accès techniques au site WordPress seront transmis via un canal sécurisé indiqué par le tuteur — voir [Ressources](/cours/2a-projet-tutore/ressources/).
 :::

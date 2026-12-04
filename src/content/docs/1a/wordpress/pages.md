@@ -53,5 +53,5 @@ Les pages structurent l'offre (ce que vous faites), les articles nourrissent la 
 - n'oubliez pas les pages "obligatoires" d'un site professionnel : mentions légales, contact, politique de confidentialité si formulaire
 
 :::note[Prochaine étape]
-Rendez-vous sur la page [Créer des pages](/1a/wordpress/creation-page/) pour la prise en main pratique dans l'administration WordPress.
+Rendez-vous sur la page [Créer des pages](/cours/1a/wordpress/creation-page/) pour la prise en main pratique dans l'administration WordPress.
 :::

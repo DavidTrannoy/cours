@@ -62,4 +62,4 @@ Ne réalisez pas un site de type e-commerce : pas de faux boutons d’ajout au p
 
 ### 4. Réalisation technique
 
-Détails complets (thème à utiliser, points de vigilance, pages attendues, publication) sur la page dédiée : [Réalisation](/1a/sae/realisation/).
+Détails complets (thème à utiliser, points de vigilance, pages attendues, publication) sur la page dédiée : [Réalisation](/cours/1a/sae/realisation/).

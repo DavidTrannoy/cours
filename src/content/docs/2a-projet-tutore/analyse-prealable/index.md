@@ -17,9 +17,9 @@ Refondre un site, ce n'est pas seulement le rendre « plus joli » ou « plus mo
 
 Cette section contient trois trames à compléter en équipe, dans l'ordre suggéré ci-dessous :
 
-1. **[Cibles et objectifs](/2a-projet-tutore/analyse-prealable/cibles-objectifs/)** — Qui visite (ou devrait visiter) le site, et pourquoi ? Quels sont les objectifs du site pour ses porteurs ?
-2. **[Audit du site existant](/2a-projet-tutore/analyse-prealable/audit-existant/)** — Que contient le site actuel, qu'est-ce qui fonctionne, qu'est-ce qui ne fonctionne pas ?
-3. **[Benchmark](/2a-projet-tutore/analyse-prealable/benchmark/)** — Comment d'autres sites comparables (autres départements/écoles, autres BUT info-com) traitent-ils ces mêmes enjeux ?
+1. **[Cibles et objectifs](/cours/2a-projet-tutore/analyse-prealable/cibles-objectifs/)** — Qui visite (ou devrait visiter) le site, et pourquoi ? Quels sont les objectifs du site pour ses porteurs ?
+2. **[Audit du site existant](/cours/2a-projet-tutore/analyse-prealable/audit-existant/)** — Que contient le site actuel, qu'est-ce qui fonctionne, qu'est-ce qui ne fonctionne pas ?
+3. **[Benchmark](/cours/2a-projet-tutore/analyse-prealable/benchmark/)** — Comment d'autres sites comparables (autres départements/écoles, autres BUT info-com) traitent-ils ces mêmes enjeux ?
 
 ```mermaid
 flowchart LR
@@ -42,4 +42,4 @@ Ce travail mobilise directement des compétences vues en cours (étude de public
 - Quels contenus garder, modifier, supprimer, créer ?
 - Quelle structure de navigation (arborescence) servira le mieux ces objectifs ?
 
-Cette synthèse sert ensuite de base à la phase de [Refonte](/2a-projet-tutore/refonte/).
+Cette synthèse sert ensuite de base à la phase de [Refonte](/cours/2a-projet-tutore/refonte/).

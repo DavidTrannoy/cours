@@ -6,7 +6,7 @@ RewriteCond %{HTTPS} !=on
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
 
 # --- Page introuvable
-ErrorDocument 404 /404.html
+ErrorDocument 404 /cours/404.html
 
 # --- Fichier technique du script de déploiement : jamais servi
 <Files ".deploy-manifest.json">
@@ -24,7 +24,7 @@ Options -Indexes
 # --- Cache navigateur
 <IfModule mod_headers.c>
 	# Fichiers générés par Astro : leur nom change à chaque modification -> cache long
-	<If "%{REQUEST_URI} =~ m#^/_astro/#">
+	<If "%{REQUEST_URI} =~ m#^/cours/_astro/#">
 		Header set Cache-Control "public, max-age=31536000, immutable"
 	</If>
 	# Pages HTML : toujours revalidées, pour voir les mises à jour du cours aussitôt

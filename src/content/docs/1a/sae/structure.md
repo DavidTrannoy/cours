@@ -40,7 +40,7 @@ Un ordre de blocs qui fonctionne pour la plupart des pages de présentation prod
 3. **Bénéfices** : ce que ça change concrètement pour l'utilisateur (pas seulement des caractéristiques techniques)
 4. **Réassurance** : preuve sociale, avis, garanties, éléments de confiance (si pertinent pour votre produit)
 5. **Détails / réponses aux objections** : les questions qu'un client poserait en magasin
-6. **Prix** : placé selon votre positionnement (voir la page [Rédaction](/1a/sae/redaction/))
+6. **Prix** : placé selon votre positionnement (voir la page [Rédaction](/cours/1a/sae/redaction/))
 7. **Appel à l'action final** : ne laissez jamais le visiteur sans savoir quoi faire ensuite
 
 :::caution[Cet ordre n'est pas une règle absolue]
@@ -52,7 +52,7 @@ C'est un point de départ solide, pas un carcan. Adaptez l'ordre à votre produi
 - **une idée = un paragraphe** : ne mélangez pas plusieurs arguments dans un seul bloc de texte
 - des **titres qui donnent envie de lire la suite**, pas juste descriptifs
 - des **listes à puces** dès que possible : elles se scannent bien plus vite qu'un paragraphe
-- reprenez vos mots-clés SEO dans les titres (voir la page [Rédaction](/1a/sae/redaction/))
+- reprenez vos mots-clés SEO dans les titres (voir la page [Rédaction](/cours/1a/sae/redaction/))
 
 ## Aérer et rythmer la page
 

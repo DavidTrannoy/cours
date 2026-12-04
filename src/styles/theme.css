@@ -15,8 +15,8 @@
 @font-face {
 	font-family: 'Lovelo';
 	src:
-		url('/fonts/Lovelo-Black.woff2') format('woff2'),
-		url('/fonts/Lovelo-Black.otf') format('opentype');
+		url('/cours/fonts/Lovelo-Black.woff2') format('woff2'),
+		url('/cours/fonts/Lovelo-Black.otf') format('opentype');
 	font-weight: 900;
 	font-style: normal;
 	font-display: swap;

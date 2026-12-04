@@ -21,11 +21,11 @@ Ce semestre, on va plus loin : vous allez concevoir, rédiger et réaliser un vr
 
 Ce projet se déroule en mode projet, sur trois phases :
 
-1. **[Conception](/2a-portfolio/conception/)** — cadrage, contenu, identité visuelle
-2. **[Maquette & rédaction](/2a-portfolio/maquette-redaction/)** — maquette de l'accueil, textes, SEO, aspect légal, visuels
-3. **[Réalisation](/2a-portfolio/realisation/)** — intégration Elementor, tests, finitions
+1. **[Conception](/cours/2a-portfolio/conception/)** — cadrage, contenu, identité visuelle
+2. **[Maquette & rédaction](/cours/2a-portfolio/maquette-redaction/)** — maquette de l'accueil, textes, SEO, aspect légal, visuels
+3. **[Réalisation](/cours/2a-portfolio/realisation/)** — intégration Elementor, tests, finitions
 
-Le projet se termine par une [phase de clôture](/2a-portfolio/cloture/) et le dépôt de votre site pour correction.
+Le projet se termine par une [phase de clôture](/cours/2a-portfolio/cloture/) et le dépôt de votre site pour correction.
 
 :::caution[WordPress + Elementor uniquement]
 Aucun autre outil de génération de site (Wix, Webflow, générateur IA de site clé en main...) n'est accepté pour ce projet. L'objectif n'est pas seulement de réaliser votre portfolio, mais également de continuer à monter en compétences sur WordPress et Elementor.

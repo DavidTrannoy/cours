@@ -28,11 +28,11 @@ Dès le démarrage du projet, l'équipe devra documenter précisément :
 - Le nombre de pages et d'articles existants
 - Les éventuelles fonctionnalités spécifiques (formulaires, annuaire, agenda, etc.)
 
-Ces constats techniques alimenteront l'[Audit du site existant](/2a-projet-tutore/analyse-prealable/audit-existant/).
+Ces constats techniques alimenteront l'[Audit du site existant](/cours/2a-projet-tutore/analyse-prealable/audit-existant/).
 
 ## Qui est concerné
 
-Le site représente le département Information-Communication. Avant d'aller plus loin, l'équipe doit clarifier qui sont les parties prenantes du site (porteurs du projet, futurs administrateurs du site une fois la refonte livrée, etc.) — voir [Cibles et objectifs](/2a-projet-tutore/analyse-prealable/cibles-objectifs/).
+Le site représente le département Information-Communication. Avant d'aller plus loin, l'équipe doit clarifier qui sont les parties prenantes du site (porteurs du projet, futurs administrateurs du site une fois la refonte livrée, etc.) — voir [Cibles et objectifs](/cours/2a-projet-tutore/analyse-prealable/cibles-objectifs/).
 
 ## Constats
 
@@ -47,7 +47,7 @@ Le site nécessite une réorganisation de ses contenus. Pistes à creuser par l'
 - Les contenus les plus importants (ex : candidater, contacter, programme de formation) sont-ils accessibles en 1-2 clics depuis l'accueil ?
 
 :::tip[Méthode suggérée]
-Faire un **inventaire de contenu**  : lister toutes les pages existantes dans un tableau, avec pour chacune son URL, son objectif supposé, et une proposition (garder / fusionner / supprimer / réécrire). Ce travail nourrit directement la page [Audit du site existant](/2a-projet-tutore/analyse-prealable/audit-existant/).
+Faire un **inventaire de contenu**  : lister toutes les pages existantes dans un tableau, avec pour chacune son URL, son objectif supposé, et une proposition (garder / fusionner / supprimer / réécrire). Ce travail nourrit directement la page [Audit du site existant](/cours/2a-projet-tutore/analyse-prealable/audit-existant/).
 :::
 
 :::caution[Site en production]
@@ -56,7 +56,7 @@ Les contenus du site vont continuer à évoluer pendant votre refonte, les Team 
 
 ### Aspect visuel / builder
 
-- Le design semble daté par rapport aux standards actuels (à confirmer par un benchmark, voir [Benchmark](/2a-projet-tutore/analyse-prealable/benchmark/))
+- Le design semble daté par rapport aux standards actuels (à confirmer par un benchmark, voir [Benchmark](/cours/2a-projet-tutore/analyse-prealable/benchmark/))
 - Les options de mise en page du builder actuel limitent certaines évolutions
 
 ### Autres constats ?

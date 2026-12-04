@@ -25,12 +25,12 @@ Deux champs distincts existent (Adresse web de WordPress / Adresse web du site).
 Cet onglet définit ce qui s'affiche sur votre page d'accueil (vos derniers articles, ou une page statique de votre choix), et surtout un réglage à ne pas manquer :
 
 :::danger[Visibilité pour les moteurs de recherche]
-La case **"Décourager les moteurs de recherche d'indexer ce site"** doit être cochée tant que votre site est en cours de construction ou à usage pédagogique (voir la page [Réalisation](/1a/sae/realisation/) pour la SAÉ). Une fois le site terminé et destiné à être trouvé publiquement, décochez-la.
+La case **"Décourager les moteurs de recherche d'indexer ce site"** doit être cochée tant que votre site est en cours de construction ou à usage pédagogique (voir la page [Réalisation](/cours/1a/sae/realisation/) pour la SAÉ). Une fois le site terminé et destiné à être trouvé publiquement, décochez-la.
 :::
 
 ## Réglages > Permaliens
 
-Les permaliens définissent la structure des adresses (URL) de vos articles et pages. Par défaut, WordPress peut générer des adresses peu lisibles (`?p=123`). Préférez toujours une structure du type **"Titre de la publication"**, qui génère des URL propres et lisibles (`monsite.fr/mon-article`) — un point important pour le SEO (voir la page [Rédaction](/1a/sae/redaction/)).
+Les permaliens définissent la structure des adresses (URL) de vos articles et pages. Par défaut, WordPress peut générer des adresses peu lisibles (`?p=123`). Préférez toujours une structure du type **"Titre de la publication"**, qui génère des URL propres et lisibles (`monsite.fr/mon-article`) — un point important pour le SEO (voir la page [Rédaction](/cours/1a/sae/redaction/)).
 
 ## Réglages > Discussion
 

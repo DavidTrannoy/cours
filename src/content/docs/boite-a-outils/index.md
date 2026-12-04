@@ -10,6 +10,6 @@ Les fiches de cette rubrique ne suivent pas un ordre de séance : elles sont fai
 
 ## Hébergement Infomaniak
 
-- [Offre étudiante Infomaniak](/boite-a-outils/hebergement-infomaniak/offre-etudiante/) : souscrire à l'offre
-- [Activation de l'offre](/boite-a-outils/hebergement-infomaniak/activation/) : activer l'hébergement et le nom de domaine
-- [Installation de WordPress](/boite-a-outils/hebergement-infomaniak/installation-wordpress/) : installer WordPress sur votre hébergement
+- [Offre étudiante Infomaniak](/cours/boite-a-outils/hebergement-infomaniak/offre-etudiante/) : souscrire à l'offre
+- [Activation de l'offre](/cours/boite-a-outils/hebergement-infomaniak/activation/) : activer l'hébergement et le nom de domaine
+- [Installation de WordPress](/cours/boite-a-outils/hebergement-infomaniak/installation-wordpress/) : installer WordPress sur votre hébergement

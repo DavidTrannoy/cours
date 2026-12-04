@@ -39,7 +39,7 @@ Parcourir le site page par page (y compris via le plan du site / sitemap s'il ex
 
 ## 4. Audit éditorial / ton
 
-- Le ton et le vocabulaire employés correspondent-ils aux cibles identifiées dans [Cibles et objectifs](/2a-projet-tutore/analyse-prealable/cibles-objectifs/) ?
+- Le ton et le vocabulaire employés correspondent-ils aux cibles identifiées dans [Cibles et objectifs](/cours/2a-projet-tutore/analyse-prealable/cibles-objectifs/) ?
 - Les contenus sont-ils à jour ?
 - Y a-t-il des incohérences (chartes graphiques différentes selon les pages, doublons, fautes...) ?
 

@@ -27,9 +27,9 @@ Suivez les chapitres dans l'ordre : **Contexte → Cadrage → Analyse préalabl
 | **Enjeux principaux** | Réorganisation des contenus, modernisation visuelle dont responsive |
 
 :::caution[Avant de toucher à Elementor]
-Une refonte qui commence directement par la maquette, sans analyse des cibles et des objectifs, produit presque toujours un site « joli mais inadapté ». La partie [Analyse préalable](/2a-projet-tutore/analyse-prealable/) n'est pas une formalité : c'est elle qui doit guider toutes les décisions de design prises ensuite.
+Une refonte qui commence directement par la maquette, sans analyse des cibles et des objectifs, produit presque toujours un site « joli mais inadapté ». La partie [Analyse préalable](/cours/2a-projet-tutore/analyse-prealable/) n'est pas une formalité : c'est elle qui doit guider toutes les décisions de design prises ensuite.
 :::
 
 ## Prochaine étape
 
-Commencez par lire le [Contexte](/2a-projet-tutore/contexte/) pour comprendre la situation actuelle du site, puis le [Cadrage du projet](/2a-projet-tutore/cadrage/) pour connaître les objectifs et livrables attendus.
+Commencez par lire le [Contexte](/cours/2a-projet-tutore/contexte/) pour comprendre la situation actuelle du site, puis le [Cadrage du projet](/cours/2a-projet-tutore/cadrage/) pour connaître les objectifs et livrables attendus.

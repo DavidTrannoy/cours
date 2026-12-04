@@ -125,7 +125,7 @@ Chaque modèle possède un bloc d'options, **Elementor Header & Footer Builder O
 On peut donc créer **plusieurs en-têtes (ou pieds de page)** et les afficher selon le type de page ou le type d'utilisateur. Par exemple, un en-tête commun à tout le site, et un autre réservé à une page précise, que l'on exclut du premier.
 
 :::tip[Pour modifier le contenu]
-Une fois le modèle créé, il s'édite avec Elementor comme n'importe quelle page. Les bases (conteneurs, widgets, styles) sont décrites dans [Bases d'Elementor](/1a/elementor/bases-elementor/).
+Une fois le modèle créé, il s'édite avec Elementor comme n'importe quelle page. Les bases (conteneurs, widgets, styles) sont décrites dans [Bases d'Elementor](/cours/1a/elementor/bases-elementor/).
 :::
 
 ## 4. Les widgets pour le haut et le bas de page

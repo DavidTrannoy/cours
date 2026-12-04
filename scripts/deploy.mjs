@@ -101,7 +101,7 @@ try {
 			}
 		}
 		await client.uploadFrom(Readable.from([JSON.stringify(local)]), MANIFEST);
-		console.log('✓ Déploiement terminé : https://umlp.trannoy.fr');
+		console.log('✓ Déploiement terminé : https://umlp.trannoy.fr/cours/');
 	}
 } catch (err) {
 	console.error('✗ Échec du déploiement :', err.message);

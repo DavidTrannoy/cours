@@ -86,5 +86,5 @@ Le bouton "Obtenez votre propre domaine" mène vers une offre payante. Fermez si
 :::
 
 :::note[Prochaine étape]
-[Les réglages généraux](/1a/wordpress/reglages-generaux/), à vérifier avant de créer vos premiers contenus.
+[Les réglages généraux](/cours/1a/wordpress/reglages-generaux/), à vérifier avant de créer vos premiers contenus.
 :::

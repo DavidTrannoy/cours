@@ -8,7 +8,7 @@ objectifs:
 - Publier une page, définir sa page parente et créer des liens internes
 duree: 2 séances
 prerequis:
-- '[Les pages](/1a/wordpress/pages/) : différence page / article'
+- '[Les pages](/cours/1a/wordpress/pages/) : différence page / article'
 livrable: Une page + deux sous-pages publiées, URL reportée dans le tableur
 sidebar:
   label: Méthode de création de page
@@ -113,7 +113,7 @@ Une confirmation s'affiche avec l'adresse de la page dans la zone de droite, vou
 ![Confirmation de publication avec l'adresse de la page](../../../../assets/s1/creation-pages/page-exo-05.png)
 
 :::note[Organiser vos pages entre elles]
-Dans le panneau **Page > Attributs de page**, vous pouvez définir une **page parente** (pour créer une hiérarchie, voir la page [Les pages](/1a/wordpress/pages/)) et un **ordre** d'affichage dans le menu.
+Dans le panneau **Page > Attributs de page**, vous pouvez définir une **page parente** (pour créer une hiérarchie, voir la page [Les pages](/cours/1a/wordpress/pages/)) et un **ordre** d'affichage dans le menu.
 :::
 
 ![Attributs de page : page parente et ordre](../../../../assets/s1/creation-pages/page-exo-07.png)
@@ -152,7 +152,7 @@ Exemple de page : [https://davidtrannoy8.wordpress.com/infocom-besancon/](https:
 ![Page à reproduire : Infocom Besançon, présentation des parcours PUB et COM](../../../../assets/s1/creation-pages/page-exo-03.png)
 
 :::tip[Publiez la page]
-N'oubliez pas de "Publier", puis de copier/coller l'URL de la page dans le tableur ([ressources](/1a/ressources/))
+N'oubliez pas de "Publier", puis de copier/coller l'URL de la page dans le tableur ([ressources](/cours/1a/ressources/))
 :::
 
 Ensuite, créez 1 nouvelle page avec :
@@ -187,5 +187,5 @@ Modifiez la 1° page pour ajouter des liens vers ces nouvelles pages sur les bou
 - Une première page avec des contenus généralistes
 - Deux sous-pages avec des contenus plus précis et avec une hiérarchie de pages cohérente (page parente/enfant).
 
-- L'URL de la première page créée doit être ajoutée dans la colonne correspondante dans le tableur partagé (voir [ressources](/1a/ressources/))
+- L'URL de la première page créée doit être ajoutée dans la colonne correspondante dans le tableur partagé (voir [ressources](/cours/1a/ressources/))
 :::

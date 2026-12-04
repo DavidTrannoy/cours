@@ -5,7 +5,7 @@ sidebar:
 ---
 
 :::note[Trame à compléter]
-Les étapes ci-dessous reprennent les phases du projet ([Objectifs et livrables](/2a-projet-tutore/cadrage/)), découpées en tâches plus précises, pour les jalons clés et l'étape cadrage. Les dates sont volontairement laissées vides : à renseigner en équipe dès la réunion de lancement.
+Les étapes ci-dessous reprennent les phases du projet ([Objectifs et livrables](/cours/2a-projet-tutore/cadrage/)), découpées en tâches plus précises, pour les jalons clés et l'étape cadrage. Les dates sont volontairement laissées vides : à renseigner en équipe dès la réunion de lancement.
 Un travail similaire est attendu pour toutes les étapes. Plus vous serez précis dans votre découpage de tâches et dans votre répartition, plus l'avancée de votre projet sera facile à suivre, et à corriger si certaines tâches venaient à s'éloigner des dates prévues.
 :::
 
@@ -45,7 +45,7 @@ Dates de passage d'une phase à l'autre / points de validation avec le tuteur.
 | --------------------------------------------------------------- | ----- | --- | ----------- | ------ |
 | Réunion de lancement avec le tuteur                             |       |     |             | ⬜      |
 | Lecture du brief (ce site) par toute l'équipe                   |       |     |             | ⬜      |
-| Répartition des rôles ([Équipe](/2a-projet-tutore/cadrage/equipe/))                     |       |     |             | ⬜      |
+| Répartition des rôles ([Équipe](/cours/2a-projet-tutore/cadrage/equipe/))                     |       |     |             | ⬜      |
 
 ### 2. Analyse préalable
 

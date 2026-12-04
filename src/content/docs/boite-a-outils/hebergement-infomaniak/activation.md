@@ -4,7 +4,7 @@ sidebar:
   order: 5
 ---
 
-Une fois votre justificatif étudiant validé (voir [Offre étudiante Infomaniak](/boite-a-outils/hebergement-infomaniak/offre-etudiante/)), voici comment activer concrètement votre hébergement et réserver votre nom de domaine.
+Une fois votre justificatif étudiant validé (voir [Offre étudiante Infomaniak](/cours/boite-a-outils/hebergement-infomaniak/offre-etudiante/)), voici comment activer concrètement votre hébergement et réserver votre nom de domaine.
 
 ## 1. Vérifier que votre programme étudiant est actif
 

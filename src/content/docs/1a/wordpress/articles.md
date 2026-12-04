@@ -32,7 +32,7 @@ Beaucoup de sites professionnels choisissent d'ailleurs de dédier une section "
 Les articles jouent un rôle central dans le référencement naturel :
 
 - **fraîcheur du contenu** : un site qui publie régulièrement envoie un signal positif aux moteurs de recherche (site vivant, actif, entretenu)
-- **multiplication des points d'entrée** : chaque article est une nouvelle page indexable, capable de cibler un mot-clé ou une question précise (souvent en longue traîne, voir la page [Rédaction](/1a/sae/redaction/))
+- **multiplication des points d'entrée** : chaque article est une nouvelle page indexable, capable de cibler un mot-clé ou une question précise (souvent en longue traîne, voir la page [Rédaction](/cours/1a/sae/redaction/))
 - **maillage interne** : les articles créent des occasions de lier vos contenus entre eux, ce qui renforce la structure du site aux yeux des moteurs de recherche
 
 :::tip[Une page ne peut cibler qu'un nombre limité de mots-clés]
@@ -52,7 +52,7 @@ Publier des articles n'est pas qu'un exercice technique, c'est un véritable out
 
 - publier avec une certaine **régularité** (un calendrier éditorial, même simple, vaut mieux qu'une publication au hasard)
 - un article = **un sujet, un mot-clé ou une question précise**
-- respecter une longueur suffisante pour être bien indexé (voir la page [Rédaction](/1a/sae/redaction/))
+- respecter une longueur suffisante pour être bien indexé (voir la page [Rédaction](/cours/1a/sae/redaction/))
 - utiliser des **catégories et étiquettes** cohérentes pour garder un blog lisible et structuré
 
 :::note[Prochaine étape]

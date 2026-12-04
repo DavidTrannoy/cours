@@ -8,7 +8,7 @@ sidebar:
 
 La **zone hero** est le grand bandeau qui ouvre une page d'accueil : une image forte, un titre, une phrase d'accroche et un ou deux boutons. C'est la première chose que voit le visiteur, et souvent la seule s'il ne fait pas défiler la page.
 
-Cette page reprend pas à pas la zone hero d'une page de démonstration consacrée au mont Fuji, construite avec l'**éditeur V4** d'Elementor (voir [Mise en page avec Elementor V4](/1a/elementor/mise-en-page-elementor/)).
+Cette page reprend pas à pas la zone hero d'une page de démonstration consacrée au mont Fuji, construite avec l'**éditeur V4** d'Elementor (voir [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/)).
 
 ![La zone hero terminée, dans l'éditeur Elementor](../../../../assets/s1/zone-hero/14-resultat.png)
 
@@ -233,7 +233,7 @@ Les deux boutons sont dans leur propre **Flexbox** (direction **ligne**, écart 
 - Le **bouton principal** a un fond plein (le rouge vermillon `#B83A24`).
 - Le **bouton secondaire** a un fond transparent et une **bordure** blanche de 1 px : il est visible, mais moins appuyé.
 
-Pour chacun, réglez l'état **Hover** (voir [les états](/1a/elementor/mise-en-page-elementor/#7-les-états--survol-focus-actif)) : un fond un peu plus sombre pour le premier, légèrement blanc pour le second.
+Pour chacun, réglez l'état **Hover** (voir [les états](/cours/1a/elementor/mise-en-page-elementor/#7-les-états--survol-focus-actif)) : un fond un peu plus sombre pour le premier, légèrement blanc pour le second.
 
 ![Les réglages du bouton principal](../../../../assets/s1/zone-hero/13-bouton.png)
 
@@ -252,7 +252,7 @@ Passez en mode **Mobile** avec l'icône de téléphone, dans la barre du haut. S
 ![La zone hero en mode Mobile : le titre passe à 36 px](../../../../assets/s1/zone-hero/13b-mobile.png)
 
 :::tip[Repérer un réglage propre au mobile]
-Quand une valeur a été remplacée pour le mobile, cliquez sur la pastille de couleur du réglage : elle affiche la valeur de l'ordinateur, barrée (voir [le responsive](/1a/elementor/mise-en-page-elementor/#9-le-responsive)).
+Quand une valeur a été remplacée pour le mobile, cliquez sur la pastille de couleur du réglage : elle affiche la valeur de l'ordinateur, barrée (voir [le responsive](/cours/1a/elementor/mise-en-page-elementor/#9-le-responsive)).
 :::
 
 Avec **Couvrir**, l'image s'adapte toute seule : elle est simplement rognée différemment. Si le sujet disparait sur mobile, changez sa **Position** (par exemple *Centre droite*) **en mode Mobile uniquement**.

@@ -6,12 +6,12 @@ sidebar:
 
 L'**en-tête** (ou *header*) est la bande qui ouvre chaque page : le logo à gauche, le menu de navigation à droite. On le construit ici avec une répartition classique **1/4 – 3/4** : un quart de la largeur pour le logo, trois quarts pour le menu.
 
-Cette page reprend l'en-tête de la page de démonstration consacrée au mont Fuji, construit avec l'**éditeur V4** d'Elementor (voir [Mise en page avec Elementor V4](/1a/elementor/mise-en-page-elementor/)). Elle fait suite à l'[exemple de la zone hero](/1a/elementor/exemple-zone-hero/), dont elle réutilise la classe `conteneur`.
+Cette page reprend l'en-tête de la page de démonstration consacrée au mont Fuji, construit avec l'**éditeur V4** d'Elementor (voir [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/)). Elle fait suite à l'[exemple de la zone hero](/cours/1a/elementor/exemple-zone-hero/), dont elle réutilise la classe `conteneur`.
 
 ![L'en-tête terminé : la zone logo occupe 25 % de la largeur, la zone menu 75 %](../../../../assets/s1/en-tete/01-resultat-zones.png)
 
 :::note[Sur un vrai site]
-Ici, l'en-tête est construit **dans une page**, pour l'exercice. Sur un vrai site, il doit apparaitre sur **toutes** les pages : on le construit alors dans un modèle d'en-tête (avec UAE, voir [Menus, thèmes & widgets](/1a/elementor/menus-themes-widgets/#3-créer-un-en-tête-et-un-pied-de-page-avec-uae)). La méthode reste exactement la même, y compris pour le menu : un menu WordPress, affiché par le widget **Menu de navigation**.
+Ici, l'en-tête est construit **dans une page**, pour l'exercice. Sur un vrai site, il doit apparaitre sur **toutes** les pages : on le construit alors dans un modèle d'en-tête (avec UAE, voir [Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/#3-créer-un-en-tête-et-un-pied-de-page-avec-uae)). La méthode reste exactement la même, y compris pour le menu : un menu WordPress, affiché par le widget **Menu de navigation**.
 :::
 
 ## 1. La structure
@@ -86,7 +86,7 @@ Glissez un second **Flexbox** **à l'intérieur** de la section En-tête. Dans l
 Il n'y a rien d'autre à régler pour la largeur : la classe apporte déjà sa **Largeur maxi** de 1500 px. C'est tout l'intérêt d'une classe globale.
 
 :::caution[Si la classe n'apparait pas]
-Une classe créée dans l'éditeur n'est enregistrée qu'au moment où l'on **publie** la page (voir [la zone hero](/1a/elementor/exemple-zone-hero/#lui-créer-une-classe-globale)). Si `conteneur` ne figure pas dans la liste, publiez d'abord la page où vous l'avez créée.
+Une classe créée dans l'éditeur n'est enregistrée qu'au moment où l'on **publie** la page (voir [la zone hero](/cours/1a/elementor/exemple-zone-hero/#lui-créer-une-classe-globale)). Si `conteneur` ne figure pas dans la liste, publiez d'abord la page où vous l'avez créée.
 :::
 
 ### Placer les deux zones côte à côte
@@ -147,7 +147,7 @@ Puis, dans **Taille**, saisissez **75 %** dans **Largeur**.
 
 ## 6. Le menu WordPress
 
-Plutôt que de saisir les liens un par un dans Elementor, on les range dans un **menu WordPress**. Le widget de menu ira ensuite les **chercher automatiquement** : pour ajouter, renommer ou réordonner un lien, il suffira de modifier le menu, sans rouvrir Elementor (voir [Menus, thèmes & widgets](/1a/elementor/menus-themes-widgets/)).
+Plutôt que de saisir les liens un par un dans Elementor, on les range dans un **menu WordPress**. Le widget de menu ira ensuite les **chercher automatiquement** : pour ajouter, renommer ou réordonner un lien, il suffira de modifier le menu, sans rouvrir Elementor (voir [Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/)).
 
 ### Créer le menu
 
@@ -164,7 +164,7 @@ La flèche à droite d'un lien affiche ses réglages : on y modifie l'**URL** et
 ![Les réglages d'un lien du menu : URL #, titre Accueil](../../../../assets/s1/en-tete/16c-lien-url.png)
 
 :::tip[Le lien `#`]
-Le lien `#` réserve la place : le clic ne mène nulle part (voir [les liens personnalisés](/1a/elementor/menus-themes-widgets/#prévoir-une-page-qui-nexiste-pas-encore)). Une fois les pages publiées, on remplace chaque lien personnalisé par la **page** correspondante (boite **Pages**) : le lien se mettra à jour tout seul si l'adresse de la page change.
+Le lien `#` réserve la place : le clic ne mène nulle part (voir [les liens personnalisés](/cours/1a/elementor/menus-themes-widgets/#prévoir-une-page-qui-nexiste-pas-encore)). Une fois les pages publiées, on remplace chaque lien personnalisé par la **page** correspondante (boite **Pages**) : le lien se mettra à jour tout seul si l'adresse de la page change.
 :::
 
 :::note[Et l'emplacement du menu ?]
@@ -197,7 +197,7 @@ Dans la section **Mise en page** :
 ![La mise en page du widget, et sa partie Responsive](../../../../assets/s1/en-tete/18-widget-mise-en-page.png)
 
 :::caution[Un widget V3 dans une page V4]
-Le **Menu de navigation** d'UAE est un widget **classique** (V3) : il n'a ni champ **Classes**, ni états *local* / *Au survol*. Ses réglages se font dans ses onglets **Contenu**, **Style** et **Avancé**, comme pour tous les widgets présentés dans [Menus, thèmes & widgets](/1a/elementor/menus-themes-widgets/). Il fonctionne sans problème dans un Flexbox V4.
+Le **Menu de navigation** d'UAE est un widget **classique** (V3) : il n'a ni champ **Classes**, ni états *local* / *Au survol*. Ses réglages se font dans ses onglets **Contenu**, **Style** et **Avancé**, comme pour tous les widgets présentés dans [Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/). Il fonctionne sans problème dans un Flexbox V4.
 :::
 
 ### Le style du menu (Style)

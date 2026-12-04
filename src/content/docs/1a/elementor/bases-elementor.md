@@ -194,5 +194,5 @@ Repérez des sites qui vous plaisent (musées, offices de tourisme, sites patrim
 :::
 
 :::tip[Publiez la page]
-N'oubliez pas de "Publier", puis de copier/coller l'URL de la page dans le tableur ([ressources](/1a/ressources/))
+N'oubliez pas de "Publier", puis de copier/coller l'URL de la page dans le tableur ([ressources](/cours/1a/ressources/))
 :::

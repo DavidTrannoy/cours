@@ -7,7 +7,7 @@ sidebar:
 Avant de mettre en forme votre page d'accueil, deux choix structurent toute l'identité visuelle de votre site : la **typographie** et la **couleur**. Ce sont eux qui, en quelques secondes, donnent au visiteur une première impression — cohérente ou non avec votre produit.
 
 :::note[Avant les polices et les couleurs]
-Ce document suppose que la structure de votre page est déjà pensée. Si ce n'est pas encore fait, commencez par la page [Structurer une page](/1a/sae/structure/).
+Ce document suppose que la structure de votre page est déjà pensée. Si ce n'est pas encore fait, commencez par la page [Structurer une page](/cours/1a/sae/structure/).
 :::
 
 ## Le choix des polices

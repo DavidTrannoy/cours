@@ -44,4 +44,4 @@ Bonnes pratiques à appliquer :
 - [ ] Plugins complémentaires nécessaires (formulaires, SEO, etc.)
 - [ ] Accès et environnement de test (site de préproduction si disponible, ou directement en production ?)
 
-Voir aussi la page [Livrables attendus](/2a-projet-tutore/refonte/livrables-attendus/) pour le détail des éléments à produire pendant cette phase.
+Voir aussi la page [Livrables attendus](/cours/2a-projet-tutore/refonte/livrables-attendus/) pour le détail des éléments à produire pendant cette phase.

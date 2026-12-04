@@ -20,9 +20,9 @@ Le contenu et l'identité visuelle sont cadrés. Avant de toucher à Elementor, 
 
 **Pages de cette phase :**
 
-- [Maquette de page d'accueil](/2a-portfolio/maquette-redaction/maquette/)
-- [Écriture éditoriale & SEO on-page](/2a-portfolio/maquette-redaction/ecriture-editoriale-seo/)
-- [Légal & traitement des visuels](/2a-portfolio/maquette-redaction/legal-visuels/)
+- [Maquette de page d'accueil](/cours/2a-portfolio/maquette-redaction/maquette/)
+- [Écriture éditoriale & SEO on-page](/cours/2a-portfolio/maquette-redaction/ecriture-editoriale-seo/)
+- [Légal & traitement des visuels](/cours/2a-portfolio/maquette-redaction/legal-visuels/)
 
 :::note[Livrable de cette étape (18/10/2026)]
 Une maquette haute-fidélité de la page d'accueil, prête à être intégrée dans Elementor.

@@ -17,8 +17,8 @@ Un portfolio conçu dans la précipitation se voit tout de suite. Le temps pass�
 
 **Pages de cette phase :**
 
-- [Cadrage & contenus](/2a-portfolio/conception/cadrage-contenus/)
-- [Identité visuelle](/2a-portfolio/conception/identite-visuelle/)
+- [Cadrage & contenus](/cours/2a-portfolio/conception/cadrage-contenus/)
+- [Identité visuelle](/cours/2a-portfolio/conception/identite-visuelle/)
 
 :::note[2 livrables pour cette étape]
 - Google docs partagé avec : Brief, benchmark, arborescence et mots-clés principaux (20/09/26)

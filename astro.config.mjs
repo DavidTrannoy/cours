@@ -8,6 +8,8 @@ import rehypeExternalLinks from 'rehype-external-links';
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://umlp.trannoy.fr',
+	base: '/cours',
+	trailingSlash: 'always',
 	markdown: {
 		// Les liens externes s'ouvrent dans un nouvel onglet (comme l'ancien plugin MkDocs open-in-new-tab).
 		rehypePlugins: [[rehypeExternalLinks, { target: '_blank', rel: ['noopener'] }]],
@@ -28,7 +30,7 @@ export default defineConfig({
 			},
 			favicon: '/favicon.png',
 			head: [
-				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' } },
+				{ tag: 'link', attrs: { rel: 'apple-touch-icon', href: '/cours/apple-touch-icon.png' } },
 				{ tag: 'meta', attrs: { name: 'theme-color', content: '#c5254a' } },
 			],
 			customCss: [
