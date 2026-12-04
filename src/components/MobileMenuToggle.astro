@@ -1,15 +1,14 @@
 ---
 /**
- * Bouton « Menu » qui ouvre le tiroir de navigation.
- * Placé à gauche de l'en-tête, visible sous 1500 px (voir PageFrame.astro).
+ * Bouton (icône seule) qui ouvre le tiroir de navigation.
+ * Placé tout à droite de l'en-tête, visible sous 1500 px (voir PageFrame.astro).
  */
 import { Icon } from '@astrojs/starlight/components';
 ---
 
-<button popovertarget="starlight__sidebar" class="menu-button print:hidden" aria-label="Ouvrir ou fermer le menu">
+<button popovertarget="starlight__sidebar" class="menu-button print:hidden" aria-label="Menu" title="Menu">
 	<Icon name="bars" class="open-menu" />
 	<Icon name="close" class="close-menu" />
-	<span class="label">Menu</span>
 </button>
 
 <style>
@@ -17,14 +16,14 @@ import { Icon } from '@astrojs/starlight/components';
 		.menu-button {
 			position: fixed;
 			top: calc((var(--sl-nav-height) - 2.5rem) / 2);
-			inset-inline-start: var(--sl-nav-pad-x);
+			inset-inline-end: var(--sl-nav-pad-x);
 			z-index: var(--sl-z-index-navbar);
 			display: inline-flex;
 			align-items: center;
-			gap: 0.4rem;
+			justify-content: center;
 			height: 2.5rem;
 			width: var(--menu-button-width);
-			padding: 0 0.75rem;
+			padding: 0;
 			border: 1px solid var(--sl-color-hairline-light);
 			border-radius: 0.5rem;
 			background-color: var(--sl-color-bg-nav);

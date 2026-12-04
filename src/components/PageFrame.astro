@@ -2,7 +2,7 @@
 /**
  * Surcharge du PageFrame de Starlight.
  * Différence avec l'original : la barre latérale n'est fixe qu'au-delà de 93.75rem (1500 px).
- * En dessous, elle devient un tiroir (offcanvas) qui glisse depuis la gauche,
+ * En dessous, elle devient un tiroir (offcanvas) qui glisse depuis la droite,
  * avec un fond assombri ; un clic à l'extérieur ou la touche Échap le referme.
  */
 import MobileMenuToggle from 'virtual:starlight/components/MobileMenuToggle';
@@ -73,9 +73,9 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 			background-color: var(--sl-color-bg-nav);
 		}
 
-		/* Place pour le bouton « Menu », à gauche de l'en-tête. */
+		/* Place pour le bouton du menu, tout à droite de l'en-tête. */
 		:global([data-has-sidebar]) .header {
-			padding-inline-start: calc(var(--sl-nav-pad-x) + var(--menu-button-width) + var(--sl-nav-gap));
+			padding-inline-end: calc(var(--sl-nav-pad-x) + var(--menu-button-width) + var(--sl-nav-gap));
 		}
 
 		/* ---------- Tiroir (offcanvas) : < 1500 px ---------- */
@@ -88,19 +88,20 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 			position: fixed;
 			z-index: var(--sl-z-index-menu);
 			inset-block: var(--sl-nav-height) 0;
-			inset-inline-start: 0;
+			inset-inline-start: auto;
+			inset-inline-end: 0;
 			height: auto;
 			width: min(22rem, 88vw);
 			max-height: none;
 			background-color: var(--sl-color-bg-sidebar);
-			border-inline-end: 1px solid var(--sl-color-hairline-shade);
+			border-inline-start: 1px solid var(--sl-color-hairline-shade);
 			box-shadow: var(--sl-shadow-lg);
 			overflow-y: auto;
 			overscroll-behavior: contain;
 			scrollbar-gutter: stable;
 
 			/* Animation d'ouverture / fermeture. */
-			transform: translateX(-100%);
+			transform: translateX(100%);
 			transition:
 				transform 0.25s ease,
 				overlay 0.25s ease allow-discrete,
@@ -111,7 +112,7 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 		}
 		@starting-style {
 			.sidebar-pane:popover-open {
-				transform: translateX(-100%);
+				transform: translateX(100%);
 			}
 		}
 		.sidebar-pane::backdrop {
@@ -140,10 +141,15 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 		/* ---------- Barre latérale fixe : ≥ 1500 px ---------- */
 		@media (min-width: 93.75rem) {
 			:global([data-has-sidebar]) .header {
-				padding-inline-start: var(--sl-nav-pad-x);
+				padding-inline-end: var(--sl-nav-pad-x);
 			}
 			.sidebar-pane {
 				display: block;
+				/* Barre fixe à gauche (le tiroir mobile, lui, s'ouvre à droite). */
+				inset-inline-start: 0;
+				inset-inline-end: auto;
+				border-inline-start: none;
+				border-inline-end: 1px solid var(--sl-color-hairline-shade);
 				width: var(--sl-sidebar-width);
 				box-shadow: none;
 				transform: none;

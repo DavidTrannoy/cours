@@ -54,6 +54,8 @@ export default defineConfig({
 				// Pied de page + checklists cochables (état mémorisé dans le navigateur).
 				Footer: './src/components/Footer.astro',
 			},
+			// Menu présent aussi sur l'accueil et la 404 (voir src/routeData.ts).
+			routeMiddleware: './src/routeData.ts',
 			// Libellés et ordre des sous-dossiers du menu : fichiers _meta.yml dans chaque dossier.
 			plugins: [
 				starlightAutoSidebar(),
