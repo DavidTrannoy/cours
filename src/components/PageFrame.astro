@@ -116,6 +116,8 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 			}
 		}
 		.sidebar-pane::backdrop {
+			/* Le voile commence sous l'en-tête : la bande du haut reste nette. */
+			inset-block-start: var(--sl-nav-height, 3.5rem);
 			background: rgb(10 20 25 / 0.45);
 			backdrop-filter: blur(2px);
 		}
