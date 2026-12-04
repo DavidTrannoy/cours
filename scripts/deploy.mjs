@@ -60,8 +60,11 @@ setDefaultCACertificates([
 
 const local = scan(DIST);
 const client = new Client(30_000);
+let root = '/';
 
-try {
+/** (Re)connexion au serveur, positionnée dans le dossier du site. */
+async function connect() {
+	client.close();
 	await client.access({
 		host: FTP_HOST,
 		port: Number(FTP_PORT),
@@ -70,15 +73,37 @@ try {
 		secure: true, // FTPS (TLS explicite), vérification complète du certificat
 	});
 	await client.ensureDir(FTP_REMOTE_DIR);
-	const root = await client.pwd();
+	root = await client.pwd();
+}
+
+/** Exécute une opération FTP ; si la connexion est coupée, se reconnecte et réessaie (3 essais). */
+async function retry(action) {
+	for (let attempt = 1; ; attempt++) {
+		try {
+			return await action();
+		} catch (err) {
+			if (attempt >= 3) throw err;
+			await new Promise((r) => setTimeout(r, 2000 * attempt));
+			await connect();
+		}
+	}
+}
+
+try {
+	await connect();
 
 	// Manifeste du déploiement précédent (absent au premier envoi).
 	let remote = {};
-	try {
+	const hasManifest = (await client.list()).some((f) => f.name === MANIFEST);
+	if (hasManifest) {
 		const chunks = [];
-		await client.downloadTo(new Writable({ write(c, _e, cb) { chunks.push(c); cb(); } }), MANIFEST);
+		await retry(async () => {
+			chunks.length = 0;
+			await client.cd(root);
+			await client.downloadTo(new Writable({ write(c, _e, cb) { chunks.push(c); cb(); } }), MANIFEST);
+		});
 		remote = JSON.parse(Buffer.concat(chunks).toString('utf8'));
-	} catch {
+	} else {
 		console.log('ℹ Aucun manifeste distant : premier déploiement, tous les fichiers seront envoyés.');
 	}
 
@@ -96,13 +121,15 @@ try {
 		let i = 0;
 		for (const file of toUpload) {
 			const dir = posix.dirname(file);
-			await client.cd(root);
-			if (dir !== '.') await client.ensureDir(dir);
-			await client.uploadFrom(join(DIST, file), posix.basename(file));
+			await retry(async () => {
+				await client.cd(root);
+				if (dir !== '.') await client.ensureDir(dir);
+				await client.uploadFrom(join(DIST, file), posix.basename(file));
+			});
 			process.stdout.write(`\r  envoi ${++i}/${toUpload.length}`);
 		}
 		if (toUpload.length) process.stdout.write('\n');
-		await client.cd(root);
+		await retry(() => client.cd(root));
 		for (const file of toDelete) {
 			try {
 				await client.remove(file);
@@ -110,7 +137,10 @@ try {
 				/* déjà absent */
 			}
 		}
-		await client.uploadFrom(Readable.from([JSON.stringify(local)]), MANIFEST);
+		await retry(async () => {
+			await client.cd(root);
+			await client.uploadFrom(Readable.from([JSON.stringify(local)]), MANIFEST);
+		});
 		console.log('✓ Déploiement terminé : https://umlp.trannoy.fr/cours/');
 	}
 } catch (err) {
