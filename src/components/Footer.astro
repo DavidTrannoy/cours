@@ -1,0 +1,12 @@
+---
+/**
+ * Pied de page de Starlight, complété par le script des checklists interactives.
+ */
+import Default from '@astrojs/starlight/components/Footer.astro';
+---
+
+<Default><slot /></Default>
+
+<script>
+	import '../scripts/checklists.ts';
+</script>

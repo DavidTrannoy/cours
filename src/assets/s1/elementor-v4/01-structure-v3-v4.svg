@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 440" width="920" height="440" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="920" height="440" rx="14" fill="#ffffff" stroke="#d9dee3"/>
+
+  <!-- ===== V3 ===== -->
+  <text x="235" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#33414f">Elementor 3 (classique)</text>
+  <rect x="30" y="62" width="410" height="290" rx="10" fill="#eef3f8" stroke="#6b8cae" stroke-width="2"/>
+  <text x="44" y="86" font-size="14" font-weight="700" fill="#33506e">Conteneur</text>
+
+  <rect x="50" y="102" width="178" height="230" rx="8" fill="#dbe7f3" stroke="#6b8cae" stroke-width="1.5"/>
+  <text x="62" y="124" font-size="13" font-weight="700" fill="#33506e">Colonne</text>
+  <rect x="64" y="138" width="150" height="40" rx="6" fill="#ffffff" stroke="#6b8cae"/>
+  <text x="139" y="163" text-anchor="middle" font-size="14" fill="#33414f">Widget Titre</text>
+  <rect x="64" y="190" width="150" height="40" rx="6" fill="#ffffff" stroke="#6b8cae"/>
+  <text x="139" y="215" text-anchor="middle" font-size="14" fill="#33414f">Widget Texte</text>
+  <rect x="64" y="242" width="150" height="40" rx="6" fill="#ffffff" stroke="#6b8cae"/>
+  <text x="139" y="267" text-anchor="middle" font-size="14" fill="#33414f">Widget Bouton</text>
+
+  <rect x="242" y="102" width="178" height="230" rx="8" fill="#dbe7f3" stroke="#6b8cae" stroke-width="1.5"/>
+  <text x="254" y="124" font-size="13" font-weight="700" fill="#33506e">Colonne</text>
+  <rect x="256" y="138" width="150" height="120" rx="6" fill="#ffffff" stroke="#6b8cae"/>
+  <text x="331" y="203" text-anchor="middle" font-size="14" fill="#33414f">Widget Image</text>
+
+  <text x="235" y="384" text-anchor="middle" font-size="15" font-weight="700" fill="#33506e">Conteneur &gt; Colonne &gt; Widget</text>
+  <text x="235" y="406" text-anchor="middle" font-size="13" fill="#5b6773">3 niveaux, réglages propres à chaque widget</text>
+
+  <!-- ===== V4 ===== -->
+  <text x="685" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#1f6b3e">Elementor 4 (éditeur V4)</text>
+  <rect x="480" y="62" width="410" height="290" rx="10" fill="#eaf6ef" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="494" y="86" font-size="14" font-weight="700" fill="#1f6b3e">Conteneur (Div Block, Flexbox ou Grid)</text>
+
+  <rect x="500" y="102" width="370" height="40" rx="6" fill="#ffffff" stroke="#2e9e5b"/>
+  <text x="685" y="127" text-anchor="middle" font-size="14" fill="#33414f">Élément Heading</text>
+  <rect x="500" y="154" width="370" height="40" rx="6" fill="#ffffff" stroke="#2e9e5b"/>
+  <text x="685" y="179" text-anchor="middle" font-size="14" fill="#33414f">Élément Paragraph</text>
+
+  <rect x="500" y="206" width="370" height="126" rx="8" fill="#d3eddd" stroke="#2e9e5b" stroke-width="1.5"/>
+  <text x="512" y="228" font-size="13" font-weight="700" fill="#1f6b3e">Autre conteneur imbriqué</text>
+  <rect x="514" y="240" width="168" height="78" rx="6" fill="#ffffff" stroke="#2e9e5b"/>
+  <text x="598" y="284" text-anchor="middle" font-size="14" fill="#33414f">Élément Image</text>
+  <rect x="692" y="240" width="164" height="78" rx="6" fill="#ffffff" stroke="#2e9e5b"/>
+  <text x="774" y="284" text-anchor="middle" font-size="14" fill="#33414f">Élément Button</text>
+
+  <text x="685" y="384" text-anchor="middle" font-size="15" font-weight="700" fill="#1f6b3e">Conteneurs imbriqués + éléments</text>
+  <text x="685" y="406" text-anchor="middle" font-size="13" fill="#5b6773">Plus de colonnes : le style passe par des classes</text>
+
+  <line x1="460" y1="50" x2="460" y2="420" stroke="#d9dee3" stroke-dasharray="6 6"/>
+</svg>

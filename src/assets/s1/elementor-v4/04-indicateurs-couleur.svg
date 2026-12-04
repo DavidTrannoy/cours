@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 330" width="920" height="330" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="920" height="330" rx="14" fill="#ffffff" stroke="#d9dee3"/>
+  <text x="460" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#33414f">Les pastilles de couleur de l'onglet Style</text>
+
+  <g font-size="15" fill="#33414f">
+    <circle cx="60" cy="90" r="13" fill="#d63384"/>
+    <text x="90" y="86" font-weight="700">Rose</text>
+    <text x="90" y="106" fill="#5b6773">Valeur définie dans la classe « local » de l'élément. Elle l'emporte toujours.</text>
+
+    <circle cx="60" cy="150" r="13" fill="#2e9e5b"/>
+    <text x="90" y="146" font-weight="700">Vert</text>
+    <text x="90" y="166" fill="#5b6773">Valeur définie par la classe que vous êtes en train de modifier (et qui s'applique).</text>
+
+    <circle cx="60" cy="210" r="13" fill="#8a929b"/>
+    <text x="90" y="206" font-weight="700">Gris</text>
+    <text x="90" y="226" fill="#5b6773">La valeur affichée vient d'une autre classe.</text>
+
+    <circle cx="60" cy="270" r="13" fill="#f2994a"/>
+    <text x="90" y="266" font-weight="700">Orange</text>
+    <text x="90" y="286" fill="#5b6773">Valeur imposée par une autre classe : on peut changer l'ordre des classes, ou la surcharger en « local ».</text>
+  </g>
+</svg>

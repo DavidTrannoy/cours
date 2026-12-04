@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 400" width="920" height="400" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+  <defs>
+    <marker id="arr" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5b6773"/></marker>
+  </defs>
+  <rect width="920" height="400" rx="14" fill="#ffffff" stroke="#d9dee3"/>
+
+  <text x="460" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#33414f">Un élément porte une liste de classes</text>
+
+  <!-- classes field -->
+  <text x="40" y="92" font-size="15" font-weight="700" fill="#33414f">Champ « Classes » de l'élément :</text>
+  <rect x="40" y="106" width="520" height="52" rx="8" fill="#f4f6f9" stroke="#b9c3ce"/>
+  <rect x="54" y="116" width="96" height="32" rx="16" fill="#d63384"/>
+  <text x="102" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">local</text>
+  <rect x="164" y="116" width="170" height="32" rx="16" fill="#2e9e5b"/>
+  <text x="249" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">texte-vert</text>
+  <rect x="348" y="116" width="180" height="32" rx="16" fill="#e8505b"/>
+  <text x="438" y="137" text-anchor="middle" font-size="14" font-weight="700" fill="#ffffff">texte-rouge</text>
+
+  <line x1="54" y1="184" x2="540" y2="184" stroke="#5b6773" stroke-width="2" marker-end="url(#arr)"/>
+  <text x="54" y="206" font-size="13" fill="#5b6773">priorité maximale</text>
+  <text x="540" y="206" text-anchor="end" font-size="13" fill="#5b6773">priorité la plus faible</text>
+  <text x="297" y="176" text-anchor="middle" font-size="13" font-weight="700" fill="#33414f">on lit de gauche à droite : la plus à gauche l'emporte</text>
+
+  <!-- resolution table -->
+  <text x="40" y="250" font-size="15" font-weight="700" fill="#33414f">Propriété « couleur du texte » :</text>
+  <g font-size="14">
+    <rect x="40" y="264" width="520" height="34" rx="6" fill="#fdf0f6" stroke="#f1c1d9"/>
+    <text x="56" y="286" fill="#33414f"><tspan font-weight="700" fill="#d63384">local</tspan> : non définie</text>
+    <rect x="40" y="304" width="520" height="34" rx="6" fill="#eaf6ef" stroke="#2e9e5b" stroke-width="2"/>
+    <text x="56" y="326" fill="#33414f"><tspan font-weight="700" fill="#2e9e5b">texte-vert</tspan> : vert  <tspan font-weight="700" fill="#2e9e5b">✔ appliquée</tspan></text>
+    <rect x="40" y="344" width="520" height="34" rx="6" fill="#f4f6f9" stroke="#d9dee3"/>
+    <text x="56" y="366" fill="#8a929b"><tspan font-weight="700">texte-rouge</tspan> : rouge  <tspan text-decoration="line-through">ignorée (une classe plus à gauche définit déjà la couleur)</tspan></text>
+  </g>
+
+  <!-- result -->
+  <rect x="610" y="92" width="270" height="286" rx="10" fill="#f4f6f9" stroke="#d9dee3"/>
+  <text x="745" y="124" text-anchor="middle" font-size="15" font-weight="700" fill="#33414f">Résultat dans la page</text>
+  <rect x="632" y="144" width="226" height="64" rx="8" fill="#ffffff" stroke="#b9c3ce"/>
+  <text x="745" y="184" text-anchor="middle" font-size="22" font-weight="700" fill="#2e9e5b">Mon titre</text>
+  <text x="745" y="240" text-anchor="middle" font-size="13" fill="#5b6773">Le texte est vert : la classe</text>
+  <text x="745" y="260" text-anchor="middle" font-size="13" fill="#5b6773">« texte-vert » est placée avant</text>
+  <text x="745" y="280" text-anchor="middle" font-size="13" fill="#5b6773">« texte-rouge ».</text>
+  <text x="745" y="316" text-anchor="middle" font-size="13" font-weight="700" fill="#d63384">Si on règle la couleur dans « local »,</text>
+  <text x="745" y="336" text-anchor="middle" font-size="13" font-weight="700" fill="#d63384">elle passe avant toutes les autres.</text>
+</svg>

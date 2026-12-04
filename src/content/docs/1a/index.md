@@ -1,5 +1,5 @@
 ---
-title: "WordPress & Elementor · 1re année"
+title: WordPress & Elementor · 1re année
 sidebar:
   label: Présentation
   order: 0
@@ -31,7 +31,7 @@ Ce cours fonctionne en **classe inversée** :
 :::
 Le temps de TD est calculé pour que les exercices soient réalisables sur place. Si vous arrivez sans avoir consulté le support, vous perdrez un temps précieux à découvrir les notions au lieu de pratiquer.
 
-Il faudra régulièrement copier/coller l'URL de votre page dans le tableur partagé (cf. [ressources](/ressources/))
+Il faudra régulièrement copier/coller l'URL de votre page dans le tableur partagé (cf. [ressources](/1a/ressources/))
 
 Au cours de ce premier semestre, vous manipulerez 2 sites : 
 

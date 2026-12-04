@@ -1,5 +1,5 @@
 ---
-title: "Portfolio pro, avec WordPress & Elementor"
+title: Portfolio pro, avec WordPress & Elementor
 sidebar:
   label: Présentation
   order: 0

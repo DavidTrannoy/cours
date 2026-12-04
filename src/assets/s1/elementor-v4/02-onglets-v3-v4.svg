@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 470" width="920" height="470" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+  <rect width="920" height="470" rx="14" fill="#ffffff" stroke="#d9dee3"/>
+
+  <!-- ===== V3 ===== -->
+  <text x="235" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#33414f">Elementor 3</text>
+  <rect x="45" y="62" width="380" height="370" rx="10" fill="#f4f6f9" stroke="#b9c3ce"/>
+  <!-- tabs -->
+  <rect x="45" y="62" width="127" height="44" rx="10" fill="#6b8cae"/>
+  <rect x="172" y="62" width="127" height="44" fill="#e3e8ee"/>
+  <rect x="299" y="62" width="126" height="44" rx="10" fill="#e3e8ee"/>
+  <text x="108" y="90" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Contenu</text>
+  <text x="235" y="90" text-anchor="middle" font-size="16" fill="#33414f">Style</text>
+  <text x="362" y="90" text-anchor="middle" font-size="16" fill="#33414f">Avancé</text>
+
+  <text x="65" y="148" font-size="15" font-weight="700" fill="#33506e">3 onglets</text>
+  <text x="65" y="180" font-size="14" fill="#33414f">• Contenu : texte, lien, options du widget</text>
+  <text x="65" y="208" font-size="14" fill="#33414f">• Style : couleurs, typographie, ombres</text>
+  <text x="65" y="236" font-size="14" fill="#33414f">• Avancé : marges, fond, bordure,</text>
+  <text x="77" y="256" font-size="14" fill="#33414f">position, responsive</text>
+  <text x="65" y="300" font-size="14" fill="#5b6773">Les options varient d'un widget à l'autre.</text>
+  <text x="65" y="324" font-size="14" fill="#5b6773">Le responsive n'existe que sur certaines</text>
+  <text x="65" y="344" font-size="14" fill="#5b6773">options (petite icône d'appareil).</text>
+
+  <!-- ===== V4 ===== -->
+  <text x="685" y="40" text-anchor="middle" font-size="20" font-weight="700" fill="#1f6b3e">Elementor 4 (éditeur V4)</text>
+  <rect x="495" y="62" width="380" height="390" rx="10" fill="#f3faf6" stroke="#9fd2b3"/>
+  <rect x="495" y="62" width="190" height="44" rx="10" fill="#e3f1e8"/>
+  <rect x="685" y="62" width="190" height="44" rx="10" fill="#2e9e5b"/>
+  <text x="590" y="90" text-anchor="middle" font-size="16" fill="#33414f">Général</text>
+  <text x="780" y="90" text-anchor="middle" font-size="16" font-weight="700" fill="#ffffff">Style</text>
+
+  <g font-size="14" fill="#33414f">
+    <rect x="513" y="122" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="140">Layout <tspan fill="#7a8591">(mise en page)</tspan></text>
+    <rect x="513" y="154" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="172">Spacing <tspan fill="#7a8591">(espacement)</tspan></text>
+    <rect x="513" y="186" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="204">Size <tspan fill="#7a8591">(taille)</tspan></text>
+    <rect x="513" y="218" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="236">Position</text>
+    <rect x="513" y="250" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="268">Typography <tspan fill="#7a8591">(typographie)</tspan></text>
+    <rect x="513" y="282" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="300">Background <tspan fill="#7a8591">(arrière-plan)</tspan></text>
+    <rect x="513" y="314" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="332">Border <tspan fill="#7a8591">(bordure)</tspan></text>
+    <rect x="513" y="346" width="344" height="26" rx="5" fill="#ffffff" stroke="#cfe5d8"/><text x="527" y="364">Effects <tspan fill="#7a8591">(effets)</tspan></text>
+  </g>
+  <text x="515" y="402" font-size="14" font-weight="700" fill="#1f6b3e">2 onglets</text>
+  <text x="515" y="424" font-size="13" fill="#5b6773">Général : propre à chaque élément. Style : identique</text>
+  <text x="515" y="442" font-size="13" fill="#5b6773">pour tous les éléments, avec les 8 mêmes sections.</text>
+
+  <line x1="460" y1="50" x2="460" y2="440" stroke="#d9dee3" stroke-dasharray="6 6"/>
+</svg>

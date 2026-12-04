@@ -1,17 +1,18 @@
 ---
-title: "Méthode de création de page avec WordPress"
+title: Méthode de création de page avec WordPress
 description: Composer une page avec l'éditeur de blocs de WordPress (Gutenberg), la publier et la relier aux autres pages.
-sidebar:
-  order: 3
 objectifs:
-  - Créer une page et choisir entre composition et page vierge
-  - Structurer une page en colonnes avec des blocs
-  - Personnaliser l'apparence d'un bloc (couleurs, typographie, largeur)
-  - Publier une page, définir sa page parente et créer des liens internes
+- Créer une page et choisir entre composition et page vierge
+- Structurer une page en colonnes avec des blocs
+- Personnaliser l'apparence d'un bloc (couleurs, typographie, largeur)
+- Publier une page, définir sa page parente et créer des liens internes
 duree: 2 séances
 prerequis:
-  - "[Les pages](/1a/wordpress/pages/) : différence page / article"
+- '[Les pages](/1a/wordpress/pages/) : différence page / article'
 livrable: Une page + deux sous-pages publiées, URL reportée dans le tableur
+sidebar:
+  label: Méthode de création de page
+  order: 3
 ---
 
 Avant de passer à Elementor, il est utile de savoir composer une page avec l'**éditeur natif de WordPress** (l'éditeur de blocs, aussi appelé Gutenberg). C'est la base commune à toute page WordPress, que vous utilisiez un page builder ou non.
@@ -151,7 +152,7 @@ Exemple de page : [https://davidtrannoy8.wordpress.com/infocom-besancon/](https:
 ![Page à reproduire : Infocom Besançon, présentation des parcours PUB et COM](../../../../assets/s1/creation-pages/page-exo-03.png)
 
 :::tip[Publiez la page]
-N'oubliez pas de "Publier", puis de copier/coller l'URL de la page dans le tableur ([ressources](/ressources/))
+N'oubliez pas de "Publier", puis de copier/coller l'URL de la page dans le tableur ([ressources](/1a/ressources/))
 :::
 
 Ensuite, créez 1 nouvelle page avec :
@@ -186,5 +187,5 @@ Modifiez la 1° page pour ajouter des liens vers ces nouvelles pages sur les bou
 - Une première page avec des contenus généralistes
 - Deux sous-pages avec des contenus plus précis et avec une hiérarchie de pages cohérente (page parente/enfant).
 
-- L'URL de la première page créée doit être ajoutée dans la colonne correspondante dans le tableur partagé (voir [ressources](/ressources/))
+- L'URL de la première page créée doit être ajoutée dans la colonne correspondante dans le tableur partagé (voir [ressources](/1a/ressources/))
 :::

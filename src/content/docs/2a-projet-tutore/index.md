@@ -1,5 +1,5 @@
 ---
-title: "Refonte du site infocombesancon.fr"
+title: Refonte du site infocombesancon.fr
 sidebar:
   label: Présentation
   order: 0

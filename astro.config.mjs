@@ -2,10 +2,16 @@
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
 import starlightAutoSidebar from 'starlight-auto-sidebar';
+import starlightLinksValidator from 'starlight-links-validator';
+import rehypeExternalLinks from 'rehype-external-links';
 
 // https://astro.build/config
 export default defineConfig({
 	site: 'https://umlp.trannoy.fr',
+	markdown: {
+		// Les liens externes s'ouvrent dans un nouvel onglet (comme l'ancien plugin MkDocs open-in-new-tab).
+		rehypePlugins: [[rehypeExternalLinks, { target: '_blank', rel: ['noopener'] }]],
+	},
 	integrations: [
 		starlight({
 			title: 'Web · BUT Info-Com',
@@ -43,9 +49,15 @@ export default defineConfig({
 				SiteTitle: './src/components/SiteTitle.astro',
 				// Titre de page + bloc pédagogique facultatif (objectifs, durée, livrable…).
 				PageTitle: './src/components/PageTitle.astro',
+				// Pied de page + checklists cochables (état mémorisé dans le navigateur).
+				Footer: './src/components/Footer.astro',
 			},
 			// Libellés et ordre des sous-dossiers du menu : fichiers _meta.yml dans chaque dossier.
-			plugins: [starlightAutoSidebar()],
+			plugins: [
+				starlightAutoSidebar(),
+				// Vérifie tous les liens internes au build : un lien cassé fait échouer la construction.
+				starlightLinksValidator({ errorOnLocalLinks: false }),
+			],
 			lastUpdated: true,
 			sidebar: [
 				{
@@ -68,7 +80,6 @@ export default defineConfig({
 					collapsed: true,
 					items: [{ autogenerate: { directory: 'boite-a-outils' } }],
 				},
-				{ label: 'Ressources', slug: 'ressources' },
 			],
 		}),
 	],

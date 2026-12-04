@@ -1,10 +1,10 @@
 ---
-title: "Maquette de la page d'accueil"
+title: Maquette de la page d'accueil
 description: Passer du wireframe à une maquette haute-fidélité de la page d'accueil de votre portfolio.
-sidebar:
-  order: 1
 livrable: Maquette haute-fidélité de la page d'accueil (PDF, JPG ou PNG)
 echeance: 2026-10-18
+sidebar:
+  order: 1
 ---
 
 Le wireframe (Phase 1) a validé la structure. Place maintenant à la maquette : un rendu visuel proche du résultat final, qui applique votre identité visuelle (moodboard, palette, typographies) à la page d'accueil.

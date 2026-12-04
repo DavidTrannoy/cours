@@ -8,6 +8,8 @@ sidebar:
 
 Les fiches de cette rubrique ne suivent pas un ordre de séance : elles sont faites pour être **consultées au moment où vous en avez besoin**, en 1re comme en 2e année.
 
-:::note[En construction]
-Les fiches seront ajoutées lors de la migration des contenus (Elementor, SEO, responsive, mentions légales, hébergement…).
-:::
+## Hébergement Infomaniak
+
+- [Offre étudiante Infomaniak](/boite-a-outils/hebergement-infomaniak/offre-etudiante/) : souscrire à l'offre
+- [Activation de l'offre](/boite-a-outils/hebergement-infomaniak/activation/) : activer l'hébergement et le nom de domaine
+- [Installation de WordPress](/boite-a-outils/hebergement-infomaniak/installation-wordpress/) : installer WordPress sur votre hébergement

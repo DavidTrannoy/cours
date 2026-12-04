@@ -218,3 +218,39 @@ h1#_top {
 		max-width: 14rem;
 	}
 }
+
+/* ---------- Checklists interactives (- [ ] dans le Markdown) ---------- */
+.sl-markdown-content .contains-task-list {
+	list-style: none;
+	padding-inline-start: 0;
+}
+.sl-markdown-content .task-list-item,
+.sl-markdown-content .task-list-item + .task-list-item {
+	margin-top: 0.1rem;
+}
+.sl-markdown-content .task-list-item {
+	padding: 0.35rem 0.6rem;
+	border-radius: 0.4rem;
+}
+.sl-markdown-content .task-list-item:hover {
+	background: var(--sl-color-gray-6);
+}
+.sl-markdown-content .task-label {
+	display: flex;
+	gap: 0.6rem;
+	align-items: baseline;
+	cursor: pointer;
+}
+.sl-markdown-content .task-list-item input[type='checkbox'] {
+	flex: none;
+	width: 1.05rem;
+	height: 1.05rem;
+	accent-color: var(--sl-color-accent);
+	cursor: pointer;
+	translate: 0 0.15rem;
+}
+.sl-markdown-content .task-list-item.is-done > .task-label {
+	color: var(--sl-color-gray-3);
+	text-decoration: line-through;
+	text-decoration-color: var(--sl-color-gray-4);
+}

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 360" width="920" height="360" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+  <defs>
+    <marker id="a2" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill="#5b6773"/></marker>
+  </defs>
+  <rect width="920" height="360" rx="14" fill="#ffffff" stroke="#d9dee3"/>
+  <text x="460" y="38" text-anchor="middle" font-size="20" font-weight="700" fill="#33414f">De la valeur à l'élément : trois niveaux de réutilisation</text>
+
+  <!-- 1 -->
+  <rect x="30" y="66" width="250" height="220" rx="12" fill="#eef3f8" stroke="#6b8cae" stroke-width="2"/>
+  <text x="155" y="98" text-anchor="middle" font-size="17" font-weight="700" fill="#33506e">1. Variables</text>
+  <text x="155" y="122" text-anchor="middle" font-size="13" fill="#5b6773">des valeurs nommées</text>
+  <rect x="48" y="140" width="214" height="30" rx="6" fill="#ffffff" stroke="#6b8cae"/>
+  <text x="58" y="160" font-size="13" fill="#33414f" font-family="Consolas, monospace">couleur-principale</text>
+  <circle cx="246" cy="155" r="8" fill="#1f7a4a"/>
+  <rect x="48" y="178" width="214" height="30" rx="6" fill="#ffffff" stroke="#6b8cae"/>
+  <text x="58" y="198" font-size="13" fill="#33414f" font-family="Consolas, monospace">police-titres</text>
+  <text x="246" y="198" text-anchor="end" font-size="13" font-weight="700" fill="#33414f">Aa</text>
+  <rect x="48" y="216" width="214" height="30" rx="6" fill="#ffffff" stroke="#6b8cae"/>
+  <text x="58" y="236" font-size="13" fill="#33414f" font-family="Consolas, monospace">couleur-texte</text>
+  <circle cx="246" cy="231" r="8" fill="#26323f"/>
+  <text x="155" y="272" text-anchor="middle" font-size="12" fill="#5b6773">police, couleur (taille : version Pro)</text>
+
+  <line x1="285" y1="176" x2="335" y2="176" stroke="#5b6773" stroke-width="2.5" marker-end="url(#a2)"/>
+
+  <!-- 2 -->
+  <rect x="340" y="66" width="250" height="220" rx="12" fill="#eaf6ef" stroke="#2e9e5b" stroke-width="2"/>
+  <text x="465" y="98" text-anchor="middle" font-size="17" font-weight="700" fill="#1f6b3e">2. Classes globales</text>
+  <text x="465" y="122" text-anchor="middle" font-size="13" fill="#5b6773">des styles réutilisables</text>
+  <rect x="358" y="140" width="214" height="30" rx="15" fill="#2e9e5b"/>
+  <text x="465" y="160" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">titre-section</text>
+  <rect x="358" y="178" width="214" height="30" rx="15" fill="#2e9e5b"/>
+  <text x="465" y="198" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">bouton-principal</text>
+  <rect x="358" y="216" width="214" height="30" rx="15" fill="#2e9e5b"/>
+  <text x="465" y="236" text-anchor="middle" font-size="13" font-weight="700" fill="#ffffff">carte</text>
+  <text x="465" y="272" text-anchor="middle" font-size="12" fill="#5b6773">peuvent utiliser des variables</text>
+
+  <line x1="595" y1="176" x2="645" y2="176" stroke="#5b6773" stroke-width="2.5" marker-end="url(#a2)"/>
+
+  <!-- 3 -->
+  <rect x="650" y="66" width="240" height="220" rx="12" fill="#fdf0f6" stroke="#d63384" stroke-width="2"/>
+  <text x="770" y="98" text-anchor="middle" font-size="17" font-weight="700" fill="#a3205f">3. Éléments</text>
+  <text x="770" y="122" text-anchor="middle" font-size="13" fill="#5b6773">de la page</text>
+  <rect x="668" y="140" width="204" height="30" rx="6" fill="#ffffff" stroke="#d63384"/>
+  <text x="680" y="160" font-size="13" fill="#33414f">Heading + titre-section</text>
+  <rect x="668" y="178" width="204" height="30" rx="6" fill="#ffffff" stroke="#d63384"/>
+  <text x="680" y="198" font-size="13" fill="#33414f">Button + bouton-principal</text>
+  <rect x="668" y="216" width="204" height="30" rx="6" fill="#ffffff" stroke="#d63384"/>
+  <text x="680" y="236" font-size="13" fill="#33414f">Div Block + carte</text>
+  <text x="770" y="272" text-anchor="middle" font-size="12" fill="#5b6773">+ « local » pour les exceptions</text>
+
+  <text x="460" y="326" text-anchor="middle" font-size="15" font-weight="700" fill="#33414f">Modifier un niveau met à jour tout ce qui en dépend, partout sur le site.</text>
+</svg>
