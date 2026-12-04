@@ -8,7 +8,7 @@ WordPress + Elementor est un excellent compromis, mais ce n'est pas une solution
 
 ## Maintenance et mises à jour
 
-WordPress, ses thèmes et ses extensions doivent être **régulièrement mis à jour**. Ce n'est pas automatique par défaut, et négliger cette étape expose le site à des failles de sécurité connues.
+WordPress, ses thèmes et ses extensions doivent être **régulièrement mis à jour**. Par défaut, WordPress n'installe automatiquement que les mises à jour mineures et de sécurité de son cœur : les nouvelles versions majeures, les thèmes et les extensions restent à mettre à jour vous-même (ou à passer en mise à jour automatique, extension par extension). Négliger cette étape expose le site à des failles de sécurité connues.
 
 :::caution[Un site abandonné est un site vulnérable]
 Un site WordPress jamais mis à jour devient rapidement une cible facile : les failles de sécurité des anciennes versions sont largement documentées et exploitées par des robots malveillants.

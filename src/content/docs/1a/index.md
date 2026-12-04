@@ -44,4 +44,4 @@ Au cours de ce premier semestre, vous manipulerez 2 sites :
 - N'hésitez pas à prendre des notes.
 :::
 
-Nous allons travailler tout le semestre en ligne, votre ordinateur n'est pas indispensable, les écrans de l'IUT apportent plus de confort que ceux d'un labtop.
+Nous allons travailler tout le semestre en ligne, votre ordinateur n'est pas indispensable, les écrans de l'IUT apportent plus de confort que ceux d'un ordinateur portable.

@@ -44,7 +44,7 @@ Trouver des images pour un roman n’est pas nécessairement plus compliqué, ca
 
 Réalisez une maquette de page d’accueil web dans laquelle vous mettrez en forme les contenus produits à l’étape précédente de manière à donner envie aux internautes de l’acheter (ou de l’offrir).
 
-Pour réaliser la maquette, vous pouvez utiliser un outil de prototypage (Marvel App, Canva, Figma…) ou de PAO (Adobe Xd, Illustrator, Photoshop, Affinity Designer…).
+Pour réaliser la maquette, vous pouvez utiliser un outil de prototypage (Marvel App, Canva, Figma…) ou de PAO (Illustrator, Photoshop, Affinity…).
 Vous devrez accompagner votre maquette d’un document (150 mots minimum) justifiant vos choix graphiques en fonction du produit à vendre, soyez pertinents !
 
 Faites attention aux points suivants :

@@ -21,7 +21,7 @@ C'est le même principe qu'une bibliothèque : vous demandez un livre au comptoi
 
 ## Le nom de domaine
 
-Chaque serveur a en réalité une adresse numérique (une **adresse IP**, ex : `192.168.1.1`) — impossible à retenir. Le **nom de domaine** (ex : `univ-fcomte.fr`) sert justement à remplacer ce numéro par quelque chose de lisible. Un système appelé **DNS** fait la traduction entre les deux, en coulisses, à chaque fois que vous tapez une adresse.
+Chaque serveur a en réalité une adresse numérique (une **adresse IP**, ex : `203.0.113.42`) — impossible à retenir. Le **nom de domaine** (ex : `univ-fcomte.fr`) sert justement à remplacer ce numéro par quelque chose de lisible. Un système appelé **DNS** fait la traduction entre les deux, en coulisses, à chaque fois que vous tapez une adresse.
 
 :::note[Plusieurs noms de domaine, une seule adresse]
 Un même serveur (une seule adresse IP) peut héberger **plusieurs sites différents**, chacun avec son propre nom de domaine. C'est ce qui permet à un hébergeur comme Infomaniak de faire tourner des milliers de sites de clients différents sur un nombre limité de serveurs.

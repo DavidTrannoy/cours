@@ -10,6 +10,10 @@ Votre portfolio est un site public, avec un formulaire de contact : quelques obl
 
 Toute page web accessible publiquement doit comporter des mentions légales : identité de l'éditeur du site (vous), hébergeur (Infomaniak), et éventuellement directeur de publication. Une page dédiée, discrète, accessible depuis le pied de page suffit.
 
+:::tip[Site personnel non professionnel]
+Si vous éditez votre portfolio à titre personnel (et non comme auto-entrepreneur), la loi vous permet de ne pas publier votre adresse personnelle : il suffit alors d'indiquer le nom et les coordonnées de l'hébergeur, à qui vous avez communiqué votre identité.
+:::
+
 ## RGPD
 
 Dès que vous collectez une donnée personnelle (formulaire de contact avec un email par exemple), vous devez :

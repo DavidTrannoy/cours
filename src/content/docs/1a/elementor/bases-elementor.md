@@ -106,7 +106,7 @@ De la même façon, chaque colonne dispose de sa propre poignée...
 
 :::note[Retenez cette logique à 3 niveaux]
 Conteneur > Colonne > Widget. C'est la structure que vous manipulerez sur toutes vos pages : on commence toujours par poser la structure (conteneurs/colonnes) avant d'y glisser du contenu (widgets).
-Pour faciliter l'intégration "reponsive" (mobile), il est préférable de créer une zone avec 2 colonnes, puis d'en supprimer une pour créer une zone d'une seule colonne, mais avec des marges sur mobile.
+Pour faciliter l'intégration "responsive" (mobile), il est préférable de créer une zone avec 2 colonnes, puis d'en supprimer une pour créer une zone d'une seule colonne, mais avec des marges sur mobile.
 :::
 
 ## 7. Personnaliser un widget : Contenu, Style, Avancé

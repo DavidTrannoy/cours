@@ -12,7 +12,7 @@ prerequis:
 livrable: Une page + deux sous-pages publiées, URL reportée dans le tableur
 sidebar:
   label: Méthode de création de page
-  order: 3
+  order: 4
 ---
 
 Avant de passer à Elementor, il est utile de savoir composer une page avec l'**éditeur natif de WordPress** (l'éditeur de blocs, aussi appelé Gutenberg). C'est la base commune à toute page WordPress, que vous utilisiez un page builder ou non.

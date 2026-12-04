@@ -21,7 +21,7 @@ Dans une stratégie de communication bien construite, le site web fonctionne com
 
 On parle parfois de logique **hub and spoke** (le moyeu et les rayons) : le site est le centre (le hub), les autres canaux sont des rayons qui y ramènent le visiteur.
 
-![Page d'accueil actuelle du site infocombesancon.fr](../../../../assets/s1/website-digital-hub-2.jpg)
+![Le site web au centre : le SEO, les réseaux sociaux (SMO) et les IA génératives (GEO) y ramènent les visiteurs](../../../../assets/s1/website-digital-hub-2.jpg)
 *<sup><sup>Image générée par IA</sup></sup>*
 ## Ce qu'un site apporte que les réseaux sociaux n'apportent pas
 

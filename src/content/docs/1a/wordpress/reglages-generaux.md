@@ -1,7 +1,7 @@
 ---
 title: Réglages généraux
 sidebar:
-  order: 6
+  order: 2
 ---
 
 Avant de vous lancer dans le contenu, quelques réglages doivent être vérifiés et ajustés dans l'administration WordPress. On les trouve dans le menu **Réglages**, généralement en bas du menu latéral.

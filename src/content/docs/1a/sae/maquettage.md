@@ -53,6 +53,8 @@ La règle de base : **une police pour les titres** (qui porte la personnalité),
 
 :::caution[Attention aux licences]
 Toutes les polices ne sont pas libres de droits pour un usage commercial. Privilégiez [Google Fonts](https://fonts.google.com/), qui propose exclusivement des polices web gratuites et utilisables sans restriction.
+
+Pour respecter le RGPD, faites en sorte que les polices soient hébergées sur votre site plutôt que chargées depuis les serveurs de Google : dans Elementor, activez l'option de chargement local des polices Google (*Elementor > Réglages*).
 :::
 
 ## Le choix des couleurs

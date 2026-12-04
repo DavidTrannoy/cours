@@ -1,7 +1,7 @@
 ---
 title: Les pages
 sidebar:
-  order: 2
+  order: 3
 ---
 
 ## Une page, l'ossature du site

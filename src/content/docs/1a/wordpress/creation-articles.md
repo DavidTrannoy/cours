@@ -1,7 +1,7 @@
 ---
 title: Création d'articles
 sidebar:
-  order: 5
+  order: 6
 ---
 
 Après avoir vu ce qu'est un article dans la page [Les articles](/1a/wordpress/articles/), voici comment les créer, les organiser et les afficher concrètement dans WordPress.
@@ -50,13 +50,13 @@ On retrouve toutefois quelques différences dans le panneau latéral **Article**
 
 S'il n'est pas affiché par défaut, le panneau latéral s'ouvre via le bouton suivant  ![Bouton](../../../../assets/s1/creation-articles/articles-010.png)
 
-Il est fortement conseiller d'ajouter une "Image mise en avant" pour chaque article.
-En effet, celle-ci peut-être récupérée automatiquement lors de la création d'une boucle de requête (voir plus loin).
+Il est fortement conseillé d'ajouter une "Image mise en avant" pour chaque article.
+En effet, celle-ci peut être récupérée automatiquement lors de la création d'une boucle de requête (voir plus loin).
 
 ![Bouton pour définir l'image mise en avant](../../../../assets/s1/creation-articles/articles-007.png)
 
 Le **Récapitulatif** contrôle : la visibilité, la date de publication, l'auteur et l'URL de l'article.
-Pour modifier un paramètre, vous devez cliquer sur les liens bleu.
+Pour modifier un paramètre, vous devez cliquer sur les liens bleus.
 
 ![Récapitulatif de publication](../../../../assets/s1/creation-articles/articles-008.png)
 
@@ -64,13 +64,13 @@ Cochez les catégories concernées, et ajoutez vos étiquettes (avec autocomplé
 
 ![Sélection des catégories et ajout d'étiquettes](../../../../assets/s1/creation-articles/articles-009.png)
 
-## 5. Comprendre l'architecture globale du site
+## 4. Comprendre l'architecture globale du site
 
 Pages, catégories, articles et étiquettes s'articulent ensemble pour former la structure de votre site. Exemple d'arborescence illustrant la structure d'un site :
 
 ![Schéma d'architecture : pages, catégories, articles, étiquettes](../../../../assets/s1/creation-articles/articles-013.png)
 
-## 6. Afficher une liste d'articles sur une page
+## 5. Afficher une liste d'articles sur une page
 
 Il est fréquent de vouloir : 
 
@@ -103,7 +103,7 @@ En ciblant le « Modèle de publication », vous pouvez passer la vue en grill
 
 ![Structure du modèle de publication et rendu d'un article](../../../../assets/s1/creation-articles/articles-016.png)
 
-Et choisir le nombre de colonne de la grille, via les « Réglages » du bloc (panneau latéral de droite)
+Et choisir le nombre de colonnes de la grille, via les « Réglages » du bloc (panneau latéral de droite)
 
 Le résultat final combine souvent une mise en colonnes avec la boucle de requête, pour obtenir une grille d'articles :
 
@@ -119,7 +119,7 @@ D'autres blocs dynamiques sont disponibles pour enrichir vos gabarits (auteur, d
 
 ![Liste complète des blocs dynamiques disponibles](../../../../assets/s1/creation-articles/articles-019.png)
 
-## 7. Réutiliser une mise en page : les compositions
+## 6. Réutiliser une mise en page : les compositions
 
 Une fois une mise en page satisfaisante créée (par exemple votre grille d'articles), vous pouvez la sauvegarder comme **composition réutilisable** via le menu contextuel (clic droit ou menu ⋮ sur le groupe de blocs sélectionné).
 
@@ -130,10 +130,10 @@ Vos compositions personnelles, comme celles proposées par défaut, sont ensuite
 ![Bibliothèque de compositions](../../../../assets/s1/creation-articles/compositions-003.png)
 
 :::note[Et Elementor dans tout ça ?]
-Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'administration : les deux éditeurs peuvent coexister sur un même site. Nous approfondirons Elementor dans la [Phase 3](/1a/elementor/).
+Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'administration : les deux éditeurs peuvent coexister sur un même site. Nous approfondirons Elementor dans la partie [Structure & Elementor](/1a/elementor/).
 :::
 
-## 8. Mise en pratique
+## 7. Mise en pratique
 
 - Créez 2 catégories d’articles :
 	- Catégories possibles : Actualités, événements, conseils, lifestyle, art, culture, autres…
@@ -150,7 +150,7 @@ Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'admi
 	- Modifiez les dates des articles
 	- Ajoutez des étiquettes spécifiques à chaque article.
 
-- Générez des contenus pertinents et cohérent avec votre sujet. Aidez vous d’une IA, utilisez de jolis prompts complets que vous collerez dans une zone dédiée sur votre article.
+- Générez des contenus pertinents et cohérents avec votre sujet. Aidez vous d’une IA, utilisez de jolis prompts complets que vous collerez dans une zone dédiée sur votre article.
 
 - Travaillez une mise en page (composition – non synchronisée) que vous reprendrez pour l’ensemble des articles (à minima : image à la une, titre, 2§, et une image additionnelle, le prompt).
 - Varier tout de même les compositions, avec au moins une galerie d’images dans un article.

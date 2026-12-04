@@ -45,8 +45,8 @@ SEO + SEA forment ce qu'on appelle le **SEM** (Search Engine Marketing) : l'ense
 
 L'objectif du SEO est simple : **attirer des utilisateurs sur votre site sans payer pour chaque visite**. Cela repose sur trois piliers : une analyse préalable, une sélection de mots-clés pertinents, et une rédaction de qualité.
 
-:::tip[Le contenu est ROI]
-En webmarketing, on dit que "le contenu est ROI" (*Return On Investment*) : un contenu bien écrit continue à attirer des visiteurs des mois, voire des années après sa publication — contrairement à une publicité payante qui s'arrête dès que le budget est épuisé.
+:::tip[Le contenu est roi]
+En webmarketing, on dit que « le contenu est roi » (*Content is king*) : un contenu bien écrit continue à attirer des visiteurs des mois, voire des années après sa publication — contrairement à une publicité payante qui s'arrête dès que le budget est épuisé.
 :::
 
 ### Prérequis : l'analyse
@@ -73,12 +73,12 @@ Des outils comme [SpyFu](https://www-fr.spyfu.com/) ou [Ubersuggest](https://app
 
 ## Rédiger un contenu optimisé
 
-Le SEO accorde une importance différente selon l'endroit où se trouve un mot-clé dans la page. Par ordre d'importance décroissant :
+Les moteurs de recherche accordent plus de poids à certains emplacements de la page. Placez vos mots-clés en priorité dans :
 
-1. `<h1>` et balise `<title>`
-2. `<h2>` à `<h6>` (hiérarchie des titres)
-3. texte en **gras** (`<strong>`)
-4. attributs `alt` des images et `title` des liens
+1. la balise `<title>` (le titre affiché dans l'onglet et dans les résultats de recherche) et le titre `<h1>`
+2. les intertitres `<h2>` à `<h6>` (hiérarchie des titres)
+3. le début du texte et l'adresse de la page (URL)
+4. les attributs `alt` des images (qui servent aussi à l'accessibilité)
 
 ### Étape 1 : rédiger les titres
 
@@ -86,11 +86,12 @@ Vos titres doivent contenir vos mots-clés et structurer le plan de votre page c
 
 ### Étape 2 : rédiger les paragraphes
 
-- mettez en gras vos mots-clés dans le texte (sans excès)
+- employez vos mots-clés naturellement, avec leurs synonymes : on écrit d'abord pour le lecteur
+- mettez en gras les idées importantes pour faciliter la lecture en diagonale (le gras aide le lecteur, pas le classement)
 - illustrez vos contenus avec des visuels pertinents, et intégrez vos mots-clés dans les attributs `alt`
 
 :::note[Longueur minimale]
-Une page a besoin d'un minimum de **300 mots** pour être correctement indexée par les moteurs de recherche. En dessous, elle est souvent jugée trop pauvre en contenu.
+Les moteurs de recherche n'imposent pas de nombre de mots minimum : une page est jugée sur la qualité de la réponse qu'elle apporte. En pratique, une page trop courte développe rarement un sujet assez bien pour se positionner. Pour la SAÉ, la consigne est donc de **300 mots minimum**.
 :::
 
 ## Argumenter pour convaincre

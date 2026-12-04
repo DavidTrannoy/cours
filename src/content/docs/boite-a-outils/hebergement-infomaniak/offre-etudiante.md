@@ -23,16 +23,16 @@ L'offre est réservée aux étudiants inscrits dans un établissement d'enseigne
 
 - votre **carte étudiante** de l'année en cours
 - une **pièce d'identité** (carte nationale d'identité)
-- une adresse mail @edu.ulmp.fr ou @edu.univ-fcomte.fr
+- une adresse mail @edu.umlp.fr ou @edu.univ-fcomte.fr
 
-![Page d'accueil actuelle du site infocombesancon.fr](../../../../assets/s1/souscription-infomaniak/step-01.png)
+![Infomaniak : documents à fournir pour adhérer au programme éducation](../../../../assets/s1/souscription-infomaniak/step-01.png)
 
 :::note[Prochaine étape]
 Souscrire à l'offre : <a href="https://welcome.infomaniak.com/signup/student" target="_blank">https://welcome.infomaniak.com/signup/student</a>
 :::
 
 :::caution[Un renouvellement chaque année]
-Cette offre doit être **renouvelée chaque année** en fournissant un justificatif à jour, sans quoi votre hébergement et vos sites peuvent être suspendu. Un rappel vous sera envoyé périodiquement par Infomaniak — mais la responsabilité du renouvellement vous revient.
+Cette offre doit être **renouvelée chaque année** en fournissant un justificatif à jour, sans quoi votre hébergement et vos sites peuvent être suspendus. Un rappel vous sera envoyé périodiquement par Infomaniak — mais la responsabilité du renouvellement vous revient.
 :::
 ## Et après vos études ?
 

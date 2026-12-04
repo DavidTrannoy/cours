@@ -21,7 +21,7 @@ Un site lent perd des visiteurs avant même d'être vu. Quelques réflexes :
 
 - vérifiez le poids de vos images (déjà compressées en phase de rédaction, mais recontrôlez après intégration)
 - limitez le nombre de plugins actifs au strict nécessaire
-- Pour allez plus loin : testez votre site avec un outil comme PageSpeed Insights et notez les points d'amélioration prioritaires
+- Pour aller plus loin : testez votre site avec un outil comme PageSpeed Insights et notez les points d'amélioration prioritaires
 
 :::tip[Ne visez pas la perfection]
 Un score de performance parfait n'est pas l'objectif. Repérez surtout les éléments qui ralentissent nettement le chargement (images trop lourdes en général).

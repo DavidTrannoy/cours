@@ -1,7 +1,7 @@
 ---
 title: Les articles
 sidebar:
-  order: 4
+  order: 5
 ---
 
 ## Article ou page ? Une distinction fondamentale

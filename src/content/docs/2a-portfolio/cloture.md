@@ -16,6 +16,7 @@ Avant de considérer votre site terminé, vérifiez point par point :
 - [ ] La page "Mentions légales" est présente et accessible
 - [ ] La mention RGPD apparaît bien à côté du formulaire de contact
 - [ ] Le formulaire de contact a été testé avec un envoi réel
+- [ ] La case « Décourager les moteurs de recherche d'indexer ce site » est **décochée** (*Réglages > Lecture*) : votre portfolio doit pouvoir être trouvé
 - [ ] Le CV est téléchargeable
 - [ ] L'affichage est vérifié sur mobile, tablette et bureau
 - [ ] La charte graphique (couleurs, typographies) est respectée sur toutes les pages
