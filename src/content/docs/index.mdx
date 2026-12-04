@@ -1,0 +1,63 @@
+---
+title: Web · BUT Info-Com
+description: Supports de cours web pour le BUT Information-Communication — IUT Besançon-Vesoul-Dole.
+template: splash
+hero:
+  title: Créer, publier, faire vivre un site web
+  tagline: Supports de cours web du BUT Information-Communication — WordPress, Elementor, référencement et gestion de projet.
+  image:
+    file: ../../assets/logos/logo-infocom.png
+    alt: Logo Info-Com
+  actions:
+    - text: Je suis en 1re année
+      link: /1a/
+      icon: right-arrow
+    - text: Je suis en 2e année
+      link: /2a-portfolio/
+      icon: right-arrow
+      variant: secondary
+---
+
+import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+
+## Par où commencer ?
+
+<CardGrid>
+	<LinkCard
+		title="1A · WordPress & Elementor"
+		description="Comprendre le web, découvrir WordPress, structurer un site avec Elementor, puis la SAÉ."
+		href="/1a/"
+	/>
+	<LinkCard
+		title="2A · Portfolio pro"
+		description="Concevoir, rédiger et réaliser votre portfolio professionnel en autonomie, phase par phase."
+		href="/2a-portfolio/"
+	/>
+	<LinkCard
+		title="2A · Projet tutoré"
+		description="Refonte du site infocombesancon.fr : cadrage, analyse préalable, livrables."
+		href="/2a-projet-tutore/"
+	/>
+	<LinkCard
+		title="Boîte à outils"
+		description="Fiches de référence à consulter à tout moment : Elementor, SEO, responsive, mentions légales…"
+		href="/boite-a-outils/"
+	/>
+</CardGrid>
+
+## Comment utiliser ce site
+
+<CardGrid>
+	<Card title="Cherchez" icon="magnifier">
+		La recherche (raccourci <kbd>Ctrl</kbd> + <kbd>K</kbd>) parcourt toutes les pages, toutes années confondues.
+	</Card>
+	<Card title="Naviguez" icon="bars">
+		Le bouton **Menu** en haut à gauche ouvre le plan complet du site. Sur grand écran, il reste affiché.
+	</Card>
+	<Card title="Repérez-vous" icon="list-format">
+		En haut de chaque page : objectifs, durée, livrable et échéance quand il y en a.
+	</Card>
+	<Card title="Adaptez" icon="puzzle">
+		En 2e année, les fiches de la boîte à outils sont là pour être adaptées à votre projet, pas recopiées.
+	</Card>
+</CardGrid>

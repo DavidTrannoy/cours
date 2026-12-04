@@ -1,0 +1,74 @@
+---
+/**
+ * Bouton « Menu » qui ouvre le tiroir de navigation.
+ * Placé à gauche de l'en-tête, visible sous 1500 px (voir PageFrame.astro).
+ */
+import { Icon } from '@astrojs/starlight/components';
+---
+
+<button popovertarget="starlight__sidebar" class="menu-button print:hidden" aria-label="Ouvrir ou fermer le menu">
+	<Icon name="bars" class="open-menu" />
+	<Icon name="close" class="close-menu" />
+	<span class="label">Menu</span>
+</button>
+
+<style>
+	@layer starlight.core {
+		.menu-button {
+			position: fixed;
+			top: calc((var(--sl-nav-height) - 2.5rem) / 2);
+			inset-inline-start: var(--sl-nav-pad-x);
+			z-index: var(--sl-z-index-navbar);
+			display: inline-flex;
+			align-items: center;
+			gap: 0.4rem;
+			height: 2.5rem;
+			width: var(--menu-button-width);
+			padding: 0 0.75rem;
+			border: 1px solid var(--sl-color-hairline-light);
+			border-radius: 0.5rem;
+			background-color: var(--sl-color-bg-nav);
+			color: var(--sl-color-white);
+			font: inherit;
+			font-size: var(--sl-text-sm);
+			font-weight: 600;
+			cursor: pointer;
+		}
+		.menu-button:hover {
+			border-color: var(--sl-color-accent);
+			color: var(--sl-color-text-accent);
+		}
+		.menu-button :global(svg) {
+			font-size: 1.25rem;
+			flex-shrink: 0;
+		}
+		.menu-button:has(~ :popover-open) {
+			background-color: var(--sl-color-accent);
+			border-color: var(--sl-color-accent);
+			color: #fff;
+		}
+		.menu-button:has(~ :popover-open) :global(.open-menu),
+		.menu-button:not(:has(~ :popover-open)) :global(.close-menu) {
+			display: none;
+		}
+
+		@media (min-width: 93.75rem) {
+			.menu-button {
+				display: none;
+			}
+		}
+	}
+</style>
+
+<style is:global>
+	@layer starlight.core {
+		body:has(#starlight__sidebar:popover-open) {
+			overflow: hidden;
+		}
+		@media (min-width: 93.75rem) {
+			body:has(#starlight__sidebar:popover-open) {
+				overflow: auto;
+			}
+		}
+	}
+</style>
