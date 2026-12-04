@@ -40,6 +40,8 @@ src/assets/                Images (optimisées automatiquement en WebP)
    ```
 
 3. Écrire le contenu en Markdown. La page apparaît automatiquement dans le menu.
+   Les liens vers d'autres pages commencent par `/cours/`, par ex. `[Les pages](/cours/1a/wordpress/pages/)`
+   (un lien cassé fait échouer `npm run build`).
 
 ### Bloc pédagogique (facultatif)
 
