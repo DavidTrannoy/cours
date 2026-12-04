@@ -1,0 +1,44 @@
+# Configuration Apache pour umlp.trannoy.fr (o2switch)
+
+# --- HTTPS obligatoire
+RewriteEngine On
+RewriteCond %{HTTPS} !=on
+RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# --- Page introuvable
+ErrorDocument 404 /404.html
+
+# --- Fichier technique du script de déploiement : jamais servi
+<Files ".deploy-manifest.json">
+	Require all denied
+</Files>
+
+# --- Pas de listing des dossiers
+Options -Indexes
+
+# --- Compression
+<IfModule mod_deflate.c>
+	AddOutputFilterByType DEFLATE text/html text/css text/plain application/javascript application/json image/svg+xml application/xml
+</IfModule>
+
+# --- Cache navigateur
+<IfModule mod_headers.c>
+	# Fichiers générés par Astro : leur nom change à chaque modification -> cache long
+	<If "%{REQUEST_URI} =~ m#^/_astro/#">
+		Header set Cache-Control "public, max-age=31536000, immutable"
+	</If>
+	# Pages HTML : toujours revalidées, pour voir les mises à jour du cours aussitôt
+	<FilesMatch "\.html$">
+		Header set Cache-Control "no-cache"
+	</FilesMatch>
+	# Sécurité de base
+	Header always set X-Content-Type-Options "nosniff"
+	Header always set Referrer-Policy "strict-origin-when-cross-origin"
+	Header always set X-Frame-Options "SAMEORIGIN"
+</IfModule>
+<IfModule mod_expires.c>
+	ExpiresActive On
+	ExpiresByType image/png "access plus 1 month"
+	ExpiresByType image/x-icon "access plus 1 month"
+	ExpiresByType font/woff2 "access plus 1 year"
+</IfModule>

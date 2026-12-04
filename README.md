@@ -79,3 +79,23 @@ order: 2
 Couleurs et typographies de la charte IUT BVD (oct. 2026) dans `src/styles/theme.css`.
 Police de titre **Lovelo Black** : déposer `Lovelo-Black.woff2` dans `public/fonts/`
 (téléchargement gratuit sur fontfabric.com) ; en attendant, les titres utilisent Poppins.
+
+## Mettre en ligne (o2switch)
+
+Une seule fois : copier `.env.example` en `.env` et y renseigner l'accès FTP du sous-domaine
+(compte FTP créé dans cPanel, limité au dossier de `umlp.trannoy.fr`). Ce fichier n'est jamais commité.
+
+```bash
+npm run deploy:simulation   # liste ce qui serait envoyé / supprimé, sans rien toucher
+npm run deploy              # construit le site et envoie uniquement les fichiers modifiés
+```
+
+Le script ne supprime que des fichiers qu'il a lui-même envoyés : les autres dossiers du
+serveur (par ex. l'ancien `/s1-wordpress/`) ne sont jamais touchés.
+
+Routine habituelle après une modification :
+
+```bash
+git add -A && git commit -m "Ajoute la page …" && git push
+npm run deploy
+```
