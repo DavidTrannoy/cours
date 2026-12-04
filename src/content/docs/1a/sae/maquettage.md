@@ -4,8 +4,6 @@ sidebar:
   order: 2
 ---
 
-🔗 Retrouvez cette page en ligne : [https://umlp.trannoy.fr/s1-wordpress/05-sae/maquettage-web.html](https://umlp.trannoy.fr/s1-wordpress/05-sae/maquettage-web.html)
-
 Avant de mettre en forme votre page d'accueil, deux choix structurent toute l'identité visuelle de votre site : la **typographie** et la **couleur**. Ce sont eux qui, en quelques secondes, donnent au visiteur une première impression — cohérente ou non avec votre produit.
 
 :::note[Avant les polices et les couleurs]

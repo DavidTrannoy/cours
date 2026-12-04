@@ -26,7 +26,7 @@ Assurez-vous d'avoir suffisamment de matière (visuels et textes) pour réaliser
 
 Ne mélangez pas marque et produit.
 
-###2. Veille & recherche
+### 2. Veille & recherche
 
 Créez un document d’au moins 300 mots : rédigé par vos soins et structuré via des paragraphes, des titres et sous-titres.
 Faites une recherche de contenus, d’images et d’éléments marketing qui vont vous permettre de promouvoir votre produit et en finalité qui vont donner envie de l’acheter.
@@ -40,7 +40,7 @@ Si vous dites que votre appareil photo pèse 3kg, je ne suis pas sûr que ça so
 
 Trouver des images pour un roman n’est pas nécessairement plus compliqué, car outre les classiques photo de l’auteur ou photo de couverture, il est possible d’illustrer le genre du livre, de trouver des images de l’environnement où l’histoire se déroule, de créer une atmosphère particulière qui peut susciter l’envie de lire le roman.
 
-###3. Maquette
+### 3. Maquette
 
 Réalisez une maquette de page d’accueil web dans laquelle vous mettrez en forme les contenus produits à l’étape précédente de manière à donner envie aux internautes de l’acheter (ou de l’offrir).
 

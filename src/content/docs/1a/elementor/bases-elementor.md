@@ -4,8 +4,6 @@ sidebar:
   order: 1
 ---
 
-🔗 Retrouvez cette page en ligne : [umlp.trannoy.fr/s1-wordpress/03-structure-elementor/bases-elementor.html](https://umlp.trannoy.fr/s1-wordpress/03-structure-elementor/bases-elementor.html)
-
 Elementor est un des  **"page builder"** les plus utilisés sur WordPress : il permet de composer visuellement une page par glisser-déposer, avec beaucoup plus de liberté de mise en page que l'éditeur natif (Gutenberg). Avant de construire vos propres pages, il faut comprendre comment il s'installe et comment son interface est organisée.
 
 ## 1. Un thème + une extension
@@ -15,8 +13,9 @@ Elementor fonctionne avec deux éléments complémentaires :
 - un **thème** léger et neutre, qui ne vient pas interférer avec la mise en page (le plus courant : **Hello Elementor**)
 - l'**extension (plugin) Elementor**, qui ajoute l'éditeur visuel et les widgets
 
-!!! note "Pourquoi un thème \"vide\" ?"
-    Un thème classique impose déjà ses propres styles (couleurs, espacements, typographies). Hello Elementor part d'une page blanche pour laisser Elementor gérer entièrement l'apparence du site.
+:::note[Pourquoi un thème « vide » ?]
+Un thème classique impose déjà ses propres styles (couleurs, espacements, typographies). Hello Elementor part d'une page blanche pour laisser Elementor gérer entièrement l'apparence du site.
+:::
 
 ## 2. Installer le thème Hello Elementor
 

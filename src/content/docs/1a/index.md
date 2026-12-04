@@ -26,10 +26,9 @@ Ce cours fonctionne en **classe inversée** :
 - avant chaque séance, vous consultez la page correspondante de ce support (les notions, explications, captures d'écran y sont détaillées)
 - en séance, le temps est entièrement consacré à la **pratique** : exercices, manipulation directe sur vos sites WordPress
 
-:::caution
-**Les exercices sont à terminer lors de la séance**
-:::
+:::caution[Les exercices sont à terminer lors de la séance]
 Le temps de TD est calculé pour que les exercices soient réalisables sur place. Si vous arrivez sans avoir consulté le support, vous perdrez un temps précieux à découvrir les notions au lieu de pratiquer.
+:::
 
 Il faudra régulièrement copier/coller l'URL de votre page dans le tableur partagé (cf. [ressources](/1a/ressources/))
 

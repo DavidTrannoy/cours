@@ -4,8 +4,6 @@ sidebar:
   order: 1
 ---
 
-🔗 Retrouvez cette page en ligne :  [https://umlp.trannoy.fr/s1-wordpress/05-sae/sae-redaction-web.html](https://umlp.trannoy.fr/s1-wordpress/05-sae/sae-redaction-web.html)
-
 Avant d'écrire le moindre mot pour votre site, il faut comprendre les grands leviers du webmarketing et la logique du référencement naturel : un bon contenu ne se rédige pas au hasard, il répond à une stratégie.
 
 ## Les 4 grands leviers du webmarketing
