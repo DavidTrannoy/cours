@@ -21,13 +21,7 @@ Cette section contient trois trames à compléter en équipe, dans l'ordre sugg�
 2. **[Audit du site existant](/cours/2a-projet-tutore/analyse-prealable/audit-existant/)** — Que contient le site actuel, qu'est-ce qui fonctionne, qu'est-ce qui ne fonctionne pas ?
 3. **[Benchmark](/cours/2a-projet-tutore/analyse-prealable/benchmark/)** — Comment d'autres sites comparables (autres départements/écoles, autres BUT info-com) traitent-ils ces mêmes enjeux ?
 
-```mermaid
-flowchart LR
-    A[Cibles et objectifs] --> D[Synthèse d'analyse]
-    B[Audit du site existant] --> D
-    C[Benchmark] --> D
-    D --> E[Arborescence cible + maquettes]
-```
+![Les trois analyses (cibles et objectifs, audit du site existant, benchmark) convergent vers une synthèse d'analyse, qui guide l'arborescence cible et les maquettes](../../../../assets/pt/analyse-prealable-schema.svg)
 
 :::tip[Méthodologie BUT Info-Com]
 Ce travail mobilise directement des compétences vues en cours (étude de public, sémiologie, communication digitale, UX). N'hésitez pas à réutiliser les outils et méthodes déjà vus en TD (personas, questionnaires, tris de cartes, etc.).
