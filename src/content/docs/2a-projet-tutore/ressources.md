@@ -13,7 +13,7 @@ sidebar:
 
 | Rôle | Nom | Contact |
 |---|---|---|
-| Tuteur de projet | À compléter | À compléter |
+| Tuteur de projet | David Trannoy | [david.trannoy@umlp.fr](mailto:david.trannoy@umlp.fr), le mardi sur le créneau des projets tutorés |
 | Commanditaire / référent du site actuel | À compléter | À compléter |
 
 ## Outils suggérés

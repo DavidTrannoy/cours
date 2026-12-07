@@ -32,4 +32,4 @@ Sur un projet de cette ampleur, il est normal que chacun·e contribue à plusieu
 
 ## Contact tuteur
 
-Tous les mardis lors du créneau réservé aux projets tutorés, et par mail à : david.trannoy@umlp.fr
+Tous les mardis lors du créneau réservé aux projets tutorés, et par mail à : [david.trannoy@umlp.fr](mailto:david.trannoy@umlp.fr)

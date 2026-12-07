@@ -12,7 +12,7 @@ sidebar:
 | #   | Étapes                               | Date       |
 | --- | ------------------------------------ | ---------- |
 | 1   | Brief, benchmark, arborescence et MC | 20/09/2026 |
-| 2   | Site installé                        | 27/09/2026 |
+| 2   | Site installé ([fiches Infomaniak](/cours/boite-a-outils/hebergement-infomaniak/offre-etudiante/)) | 27/09/2026 |
 | 3   | Moodboard + wireframe                | 11/10/2026 |
 | 4   | Maquettes                            | 18/10/2026 |
 | 5   | Tests croisés                        | 05/12/2026 |
@@ -23,6 +23,12 @@ sidebar:
 N'hésitez pas à prendre de l'avance lors des étapes que vous maitrisez de manière à gagner du temps pour celles qui pourraient vous mettre en difficulté.
 
 **Aucun retard ne sera toléré.**
+## Contact
+
+Par mail de préférence : [david.trannoy@umlp.fr](mailto:david.trannoy@umlp.fr)
+
+Présent à l'IUT le mardi uniquement.
+
 ## Usage de l'IA
 
 :::danger[Usage de l'intelligence artificielle : ce qui est interdit]

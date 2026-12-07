@@ -16,6 +16,6 @@ sidebar:
 - S3 : portfolio web (15h)
 
 ## Informations de contact
-Par mail de préférence : david.trannoy@univ-fcomte.fr ou @umlp.fr
+Par mail de préférence : [david.trannoy@umlp.fr](mailto:david.trannoy@umlp.fr)
 
-Présent à l'IUT le mardi uniquement
+Présent à l'IUT le mardi uniquement.
