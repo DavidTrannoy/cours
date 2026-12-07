@@ -1,5 +1,13 @@
 ---
 title: Exemple de création pour un pied de page
+description: Construire pas à pas un pied de page en deux parties (appel à l'action, puis liens et crédits) avec l'éditeur V4 d'Elementor.
+objectifs:
+- Construire une bande d'appel à l'action efficace
+- Répartir des éléments avec Espace entre et Retour à la ligne
+- Régler la taille flexible d'un élément (Grossir, Rétrécir, Base)
+- Afficher un second menu WordPress dans le pied de page
+prerequis:
+- '[Exemple de création pour un en-tête](/cours/1a/elementor/exemple-en-tete/)'
 sidebar:
   order: 6
 ---

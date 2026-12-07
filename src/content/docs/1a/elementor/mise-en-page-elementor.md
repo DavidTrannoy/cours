@@ -1,5 +1,13 @@
 ---
 title: Mise en page avec Elementor V4
+description: "Le nouvel éditeur d'Elementor (V4) : conteneurs, onglet Style, classes, états, variables et responsive."
+objectifs:
+- Comprendre le principe du style par classes
+- Utiliser les conteneurs Div Block, Flexbox et Grid
+- Créer et appliquer des classes globales et des variables
+- Régler les états (survol) et l'affichage responsive
+prerequis:
+- "[Bases d'Elementor](/cours/1a/elementor/bases-elementor/)"
 sidebar:
   order: 2
 ---
@@ -347,7 +355,22 @@ Pour une page ou un site propre, travaillez dans cet ordre :
 6. Passez en mode **Mobile** et réduisez la taille du titre.
 7. Modifiez la classe `titre-section` (changez la couleur) : tous les titres qui l'utilisent changent en même temps.
 
-## 11. À retenir
+## Voir un exemple en ligne
+
+Une page de démonstration, construite avec l'éditeur V4, est consultable ici : [Le mont Fuji](https://demo.david-trannoy.fr/le-mont-fuji/). Vous pouvez la parcourir comme un visiteur, puis la comparer avec ce que vous construisez : mise en page, titres, boutons, version mobile.
+
+## Pour aller plus loin
+
+La documentation officielle d'Elementor (en anglais) détaille chaque point :
+
+- [Différences entre l'éditeur V3 et V4](https://elementor.com/help/what-are-the-differences-between-the-elementor-editor-3-x-and-v4/)
+- [Classes dans Elementor](https://elementor.com/help/classes-in-elementor-2/)
+- [Le gestionnaire de classes](https://elementor.com/help/the-elementor-editor-class-manager/)
+- [Prioriser des styles en conflit](https://elementor.com/help/prioritize-conflicting-styles/)
+- [Les états des éléments](https://elementor.com/help/element-states/)
+- [Les variables](https://elementor.com/help/variables/)
+
+## À retenir
 
 :::note[L'essentiel]
 - L'éditeur V4 style les éléments avec des **classes**, comme en CSS.
@@ -366,18 +389,3 @@ Pour une page ou un site propre, travaillez dans cet ordre :
 - Il n'y a **pas de bouton de réinitialisation** : pour revenir en arrière, utilisez l'annulation (Ctrl+Z) ou l'historique de l'éditeur.
 - **Pas de HTML libre** dans les éléments V4.
 :::
-
-## Voir un exemple en ligne
-
-Une page de démonstration, construite avec l'éditeur V4, est consultable ici : [Le mont Fuji](https://demo.david-trannoy.fr/le-mont-fuji/). Vous pouvez la parcourir comme un visiteur, puis la comparer avec ce que vous construisez : mise en page, titres, boutons, version mobile.
-
-## Pour aller plus loin
-
-La documentation officielle d'Elementor (en anglais) détaille chaque point :
-
-- [Différences entre l'éditeur V3 et V4](https://elementor.com/help/what-are-the-differences-between-the-elementor-editor-3-x-and-v4/)
-- [Classes dans Elementor](https://elementor.com/help/classes-in-elementor-2/)
-- [Le gestionnaire de classes](https://elementor.com/help/the-elementor-editor-class-manager/)
-- [Prioriser des styles en conflit](https://elementor.com/help/prioritize-conflicting-styles/)
-- [Les états des éléments](https://elementor.com/help/element-states/)
-- [Les variables](https://elementor.com/help/variables/)

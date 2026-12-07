@@ -1,5 +1,13 @@
 ---
 title: Menus, thèmes & widgets
+description: Créer les menus dans WordPress, puis construire l'en-tête et le pied de page avec Ultimate Addons for Elementor (UAE).
+objectifs:
+- Créer et organiser un menu dans Apparence > Menus
+- Comprendre le rôle de l'en-tête et du pied de page
+- Créer un en-tête et un pied de page avec UAE, et choisir où ils s'affichent
+- Afficher un menu avec le widget Menu de navigation
+prerequis:
+- "[Bases d'Elementor](/cours/1a/elementor/bases-elementor/)"
 sidebar:
   order: 3
 ---
@@ -156,8 +164,17 @@ Le widget **Menu de navigation** fait le lien entre les deux parties de cette pa
 
 Cela permet par exemple de **créer un second menu** dans **Apparence > Menus** (liens légaux, contact…) et de l'afficher dans le **pied de page**, avec ce même widget.
 
-## En résumé
+## À retenir
 
-1. Créez et organisez vos menus dans **Apparence > Menus**.
-2. Créez un en-tête (et un pied de page) avec le **Constructeur d'en-tête et de pied de page** de UAE, et réglez leur affichage.
-3. Dans ce modèle, placez le widget **Menu de navigation** et sélectionnez le menu à afficher.
+:::note[L'essentiel]
+- **WordPress** gère le contenu du menu (**Apparence > Menus**), **Elementor** et UAE gèrent son affichage.
+- Un lien personnalisé `#` réserve la place d'une page qui n'existe pas encore.
+- L'en-tête et le pied de page sont **communs à tout le site** : on les construit dans un modèle UAE, pas dans une page.
+- Le widget **Menu de navigation** affiche, dans ce modèle, un menu créé dans WordPress.
+:::
+
+:::caution[Les pièges]
+- Oublier de cliquer sur **Enregistrer le menu**.
+- Chercher une page en brouillon dans la liste : seules les pages **publiées** sont proposées.
+- Laisser cochée **Ajouter automatiquement les pages de premier niveau** : chaque nouvelle page s'ajoute au menu sans que vous le décidiez.
+:::

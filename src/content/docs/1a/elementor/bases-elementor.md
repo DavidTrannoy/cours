@@ -1,5 +1,14 @@
 ---
 title: Bases d'Elementor
+description: Installer Elementor et son thème, découvrir l'interface, et organiser une page en conteneurs, colonnes et widgets.
+objectifs:
+- Installer le thème Hello Elementor et l'extension Elementor
+- Organiser une page en conteneurs, colonnes et widgets
+- Régler un élément avec les onglets Contenu, Style et Avancé
+- Gérer les marges internes et externes, et se repérer avec le Navigateur
+prerequis:
+- '[Méthode de création de page](/cours/1a/wordpress/creation-page/) : créer et publier une page'
+livrable: Une page sur un monument historique, URL reportée dans le tableur
 sidebar:
   order: 1
 ---
@@ -146,18 +155,23 @@ Le Navigateur affiche l'arborescence complète de la page : conteneurs, colonnes
 
 ![Panneau Navigateur affichant l'arborescence : Conteneur > Conteneur > Titre / Éditeur de texte, et un second Conteneur vide](../../../../assets/s1/elementor/021-menu-contextuel.png)
 
-:::note[À retenir]
-- Elementor = thème neutre (Hello Elementor) + extension (Elementor Website Builder)
-- Structure d'une page : **Conteneur > Colonne > Widget**
-- Chaque élément se règle en 3 onglets : **Contenu, Style, Avancé**
-- Le **Navigateur** est votre meilleur allié pour se repérer dans une page complexe
+## À retenir
+
+:::note[L'essentiel]
+- Elementor = un thème neutre (**Hello Elementor**) + une extension (**Elementor Website Builder**).
+- Structure d'une page : **Conteneur > Colonne > Widget**. On pose la structure avant le contenu.
+- Chaque élément se règle en 3 onglets : **Contenu, Style, Avancé**.
+- La **marge interne** (padding) est à l'intérieur de l'élément, la **marge externe** (margin) à l'extérieur.
+- Le **Navigateur** est votre meilleur allié pour se repérer dans une page complexe.
 :::
 
----
+:::caution[Les pièges]
+- Installer une extension tierce au lieu d'**Elementor Website Builder**, l'extension officielle.
+- Revenir à l'éditeur classique de WordPress sur une page composée avec Elementor : la mise en page est perdue.
+- Laisser le maillon des marges verrouillé quand on veut des valeurs différentes selon les côtés.
+:::
 
-## 9. MISE EN PRATIQUE
-
-### Exercice
+## Mise en pratique
 
 **Créez une page sur un monument historique de votre choix.**
 
@@ -182,6 +196,7 @@ Variez également les **widgets** utilisés, en testant par exemple :
 Repérez des sites qui vous plaisent (musées, offices de tourisme, sites patrimoniaux...) et essayez de reproduire certaines de leurs mises en page avec les widgets à votre disposition.
 :::
 
-:::tip[Publiez la page]
-N'oubliez pas de "Publier", puis de copier/coller l'URL de la page dans le tableur ([ressources](/cours/1a/ressources/))
+:::note[Livrable]
+- Une page publiée sur un monument historique, avec au moins 5 sections et des widgets variés.
+- **Dépôt** : l'adresse de la page, dans la colonne correspondante du tableur partagé (lien dans [Ressources & contact](/cours/1a/ressources/)).
 :::

@@ -1,5 +1,10 @@
 ---
 title: Réalisation
+description: Intégrer la maquette dans WordPress avec Hello Elementor et Elementor, puis publier le site.
+prerequis:
+- "[Installation de WordPress](/cours/boite-a-outils/hebergement-infomaniak/installation-wordpress/)"
+- "[Structure & Elementor](/cours/1a/elementor/)"
+livrable: Site WordPress publié (page d'accueil + 2 pages minimum), adresse déposée dans le tableur
 sidebar:
   order: 5
 ---
@@ -18,7 +23,7 @@ Installez ensuite l'extension **Elementor** (gratuite) pour construire vos pages
 
 - [Bases d'Elementor](/cours/1a/elementor/bases-elementor/) : installation, interface, conteneurs et widgets ;
 - [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/) : variables, classes, états et responsive ;
-- [Construire une page en lignes](/cours/boite-a-outils/construire-une-page/) : la structure section + conteneur de chaque ligne ;
+- [Construire une page en lignes](/cours/boite-a-outils/mise-en-page/construire-une-page/) : la structure section + conteneur de chaque ligne ;
 - [Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/) : le menu, l'en-tête et le pied de page ;
 - les exemples pas à pas : [zone hero](/cours/1a/elementor/exemple-zone-hero/), [en-tête](/cours/1a/elementor/exemple-en-tete/) et [pied de page](/cours/1a/elementor/exemple-pied-de-page/).
 
@@ -34,6 +39,23 @@ Le pied de page devra obligatoirement contenir la mention : *« Site réalisé d
 
 Il faudra, en plus de la page d'accueil, réaliser 2 autres pages (au minimum), dans lesquelles vous préciserez des points techniques, des avantages concurrentiels, ou d'autres éléments qui vous semblent intéressants à développer. Bien que n'ayant pas été conçues explicitement via une maquette, ces pages devront respecter la charte graphique définie, et être accessibles via un menu. Leurs contenus pourront être produits par une IA ou paraphraser des contenus existants.
 
-## Publication
+## À retenir
 
-Publiez le site avec WordPress et insérez son adresse dans le tableur.
+:::note[L'essentiel]
+- Un nouveau WordPress sur `sae.prenom-nom.fr` (prénom puis nom, en minuscules et sans accents), avec le thème **Hello Elementor**.
+- La page d'accueil reprend votre maquette ; les 2 pages supplémentaires respectent la même charte et sont accessibles par le menu.
+- Couleurs et polices passent par des **variables** et des **classes** Elementor.
+:::
+
+:::caution[Les pièges]
+- Oublier de décocher l'indexation (*Réglages > Lecture*).
+- Oublier la mention obligatoire dans le pied de page.
+- Ajouter de faux boutons « Ajouter au panier » : ce n'est pas un site e-commerce.
+:::
+
+## Livrable
+
+:::note[Livrable]
+- Le site publié : la page d'accueil et au moins 2 autres pages, accessibles par un menu.
+- **Dépôt** : l'adresse du site, dans la colonne correspondante du tableur partagé (liens dans [Planning](/cours/1a/sae/planning/), avec la date limite).
+:::

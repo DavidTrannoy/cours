@@ -1,5 +1,7 @@
 ---
 title: Rédaction
+description: Les leviers du webmarketing, le choix des mots-clés et la rédaction d'un contenu optimisé pour le référencement.
+livrable: Tableau de mots-clés + argumentation + page de contenu (300 mots min)
 sidebar:
   order: 2
 ---
@@ -121,20 +123,34 @@ Quelques différences avec le SEO classique :
 Contrairement au SEO, il n'existe pas encore de bonnes pratiques universellement stabilisées pour le GEO — c'est un domaine en évolution rapide. Retenez le principe : écrire pour être compris par une machine autant que par un humain.
 :::
 
-## Ce qui est attendu pour la SAÉ
+## À retenir
 
-- un tableau d'analyse de vos mots-clés
-- une argumentation justifiant le choix de vos 4 à 6 mots-clés
-- une page de contenu rédigée, de 300 mots minimum
+:::note[L'essentiel]
+- Le **SEO** attire des visiteurs sans payer chaque clic, mais demande du temps.
+- On sélectionne **4 à 6 mots-clés** en mêlant génériques et longue traîne, à partir d'un tableau d'analyse.
+- Les mots-clés se placent en priorité dans le `<title>`, le `<h1>`, les intertitres, le début du texte, l'URL et les attributs `alt`.
+- On écrit d'abord pour le lecteur : un contenu qui argumente et répond à ses questions.
+:::
 
-Exemple de début de tableau de MC
+:::caution[Les pièges]
+- Bourrer le texte de mots-clés : la lecture devient pénible, et le classement n'y gagne rien.
+- Viser uniquement des mots-clés génériques, où la concurrence est trop forte.
+- Copier-coller les textes d'un fournisseur : c'est interdit dans la SAÉ.
+:::
+
+## Livrable
+
+:::note[Livrable]
+- Un **tableau d'analyse** de vos mots-clés.
+- Une **argumentation** justifiant le choix de vos 4 à 6 mots-clés.
+- Une **page de contenu** rédigée, de 300 mots minimum.
+- **Dépôt** : dans la colonne correspondante du tableur partagé (liens dans [Planning](/cours/1a/sae/planning/), avec la date limite).
+:::
+
+Exemple de début de tableau de mots-clés :
 
 ![Exemple tableau MC](../../../../assets/s1/tableau-mc-exemple.png)
 
-Exemple de page avec 300 mots
+Exemple de page de 300 mots :
 
 ![Exemple page 300 mots](../../../../assets/s1/300-mots-exemple.png)
-
-:::note[Date de rendu]
-Voir la page [Planning](/cours/1a/sae/planning/) pour la deadline exacte et les modalités de dépôt.
-:::

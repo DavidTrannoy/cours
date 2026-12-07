@@ -1,5 +1,14 @@
 ---
 title: Exemple de création pour un en-tête
+description: Construire pas à pas un en-tête en 1/4 – 3/4 (logo et menu) avec l'éditeur V4 d'Elementor.
+objectifs:
+- Répartir deux zones en pourcentages (1/4 – 3/4)
+- Réutiliser la classe globale conteneur
+- Afficher un menu WordPress avec le widget Menu de navigation d'UAE
+- Régler les états du menu et sa version mobile
+prerequis:
+- '[Exemple de création pour une zone hero](/cours/1a/elementor/exemple-zone-hero/)'
+- '[Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/)'
 sidebar:
   order: 5
 ---

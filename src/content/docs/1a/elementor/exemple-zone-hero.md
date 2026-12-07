@@ -1,14 +1,20 @@
 ---
 title: Exemple de création pour une zone hero
+description: Construire pas à pas la zone hero d'une page d'accueil avec l'éditeur V4 d'Elementor.
+objectifs:
+- Structurer une zone en section pleine largeur + conteneur centré
+- Placer une image en arrière-plan, assombrie par un dégradé
+- Créer et réutiliser la classe globale conteneur
+- Adapter la zone au mobile
+prerequis:
+- '[Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/)'
 sidebar:
   order: 4
 ---
 
-[https://demo.david-trannoy.fr/tuto-zone-hero/](https://demo.david-trannoy.fr/tuto-zone-hero/)
-
 La **zone hero** est le grand bandeau qui ouvre une page d'accueil : une image forte, un titre, une phrase d'accroche et un ou deux boutons. C'est la première chose que voit le visiteur, et souvent la seule s'il ne fait pas défiler la page.
 
-Cette page reprend pas à pas la zone hero d'une page de démonstration consacrée au mont Fuji, construite avec l'**éditeur V4** d'Elementor (voir [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/)).
+Cette page reprend pas à pas la zone hero d'une page de démonstration consacrée au mont Fuji, construite avec l'**éditeur V4** d'Elementor (voir [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/)). Le résultat est visible en ligne : [tuto zone hero](https://demo.david-trannoy.fr/tuto-zone-hero/).
 
 ![La zone hero terminée, dans l'éditeur Elementor](../../../../assets/s1/zone-hero/14-resultat.png)
 
@@ -51,7 +57,7 @@ La zone hero repose sur **deux Flexbox, l'un dans l'autre** :
 Pourquoi deux niveaux ? Sur un écran très large, l'image doit occuper toute la largeur, mais le texte ne doit pas partir tout à gauche de l'écran. Le premier conteneur s'occupe du **fond**, le second du **contenu** : il limite sa largeur et reste centré. La classe `conteneur` pourra être réutilisée dans toutes les sections du site, pour que les contenus soient tous alignés sur la même largeur.
 
 :::note[Le principe en bref]
-Ce duo section pleine largeur + conteneur centré est résumé, captures à l'appui, dans la fiche [Construire une page en lignes](/cours/boite-a-outils/construire-une-page/).
+Ce duo section pleine largeur + conteneur centré est résumé, captures à l'appui, dans la fiche [Construire une page en lignes](/cours/boite-a-outils/mise-en-page/construire-une-page/).
 :::
 
 :::tip[Renommer les éléments]

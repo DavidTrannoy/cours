@@ -1,5 +1,6 @@
 ---
 title: Structurer une page
+description: Décider de l'ordre des blocs d'une page pour construire un argumentaire, avant de penser polices et couleurs.
 sidebar:
   order: 3
 ---
@@ -60,6 +61,17 @@ C'est un point de départ solide, pas un carcan. Adaptez l'ordre à votre produi
 - l'espace blanc (ou "espace négatif") n'est pas du vide à combler : c'est ce qui permet à l'œil de se reposer entre deux blocs d'information
 - résistez à la tentation de tout dire sur une seule page : mieux vaut une page synthétique et claire qu'une page qui déballe tout sans hiérarchie
 
-:::note[Ce qui est attendu]
-Avant l'intégration, votre wireframe/maquette doit refléter cette structure : un ordre de blocs pensé, pas une accumulation de contenu au fil de l'eau.
+## À retenir
+
+:::note[L'essentiel]
+- Une page web se **scanne** : titres, gras et visuels doivent porter l'essentiel.
+- La zone visible sans scroller (*above the fold*) contient l'accroche, le message principal et un premier appel à l'action.
+- **AIDA** (Attention, Intérêt, Désir, Action) donne un ordre de blocs qui argumente.
+- Votre maquette (étape 3) doit refléter cette structure : un ordre de blocs pensé, pas une accumulation de contenu au fil de l'eau.
+:::
+
+:::caution[Les pièges]
+- Tout dire sur une seule page, sans hiérarchie.
+- Mélanger plusieurs arguments dans un même paragraphe.
+- Finir la page sans appel à l'action.
 :::

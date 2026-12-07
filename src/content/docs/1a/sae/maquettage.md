@@ -1,5 +1,9 @@
 ---
 title: Maquettage
+description: Choisir et justifier les polices et les couleurs de la maquette de page d'accueil.
+prerequis:
+- "[Structurer une page](/cours/1a/sae/structure/) : l'ordre des blocs"
+livrable: Maquette de la page d'accueil + document de justification des choix graphiques (150 mots min)
 sidebar:
   order: 4
 ---
@@ -138,6 +142,25 @@ Vos couleurs doivent raconter la même histoire que votre produit. Quelques rep�
 - [Adobe Color](https://color.adobe.com/) : basé sur les règles d'harmonie chromatique (complémentaire, analogue...)
 - [Canva](https://www.canva.com/colors/color-palette-generator/) : génère une palette à partir d'une image (utile si vous partez d'une photo de votre produit)
 
-:::note[Ce qui est attendu]
-Vos choix de polices et de couleurs doivent être **justifiés**, pas esthétiques par hasard : dans le document accompagnant votre maquette, expliquez en quoi chaque choix sert la perception de votre produit.
+## À retenir
+
+:::note[L'essentiel]
+- **Deux polices maximum** : une pour les titres (la personnalité), une pour le texte courant (la lisibilité).
+- Corps de texte à **16 px minimum**, interlignage entre 1,4 et 1,6, lignes de 45 à 75 caractères.
+- Une palette à trois rôles : **principale, secondaire, accent**, répartis selon la règle 60-30-10.
+- Contraste d'au moins **4,5:1** entre le texte et son fond.
+:::
+
+:::caution[Les pièges]
+- Utiliser une police décorative pour un paragraphe.
+- Transmettre une information par la couleur seule.
+- Choisir polices et couleurs « parce que c'est joli » : chaque choix doit servir la perception du produit.
+:::
+
+## Livrable
+
+:::note[Livrable]
+- Une **maquette** de la page d'accueil.
+- Un **document de 150 mots minimum** qui justifie vos choix graphiques : expliquez en quoi chaque police et chaque couleur sert la perception de votre produit.
+- **Dépôt** : dans la colonne correspondante du tableur partagé (liens dans [Planning](/cours/1a/sae/planning/), avec la date limite).
 :::
