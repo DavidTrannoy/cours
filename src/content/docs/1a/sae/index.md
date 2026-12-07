@@ -34,7 +34,7 @@ Faites une recherche de contenus, d’images et d’éléments marketing qui von
 **Contenu texte :** Créer des contenus pertinents pour la vente de votre produit.
 Le copier/coller depuis des sites de fournisseurs est interdit. Il faut que vos contenus soient logiques et que les arguments mis en avant vous permettent de vendre votre produit. 
 
-Si vous dites que votre appareil photo pèse 3kg, je ne suis pas sûr que ça soit un avantage. A l’inverse, n’essayez pas de vendre un reflex qui pèse moins de 200g, ça n’existe pas !
+Si vous dites que votre appareil photo pèse 3 kg, je ne suis pas sûr que ça soit un avantage. À l’inverse, n’essayez pas de vendre un reflex qui pèse moins de 200 g, ça n’existe pas !
 
 **Images :** Il vous faudra suffisamment d’images pour mettre en avant votre produit : photo de face, de dos, côté, mise en situation lors de l’usage, point de détail innovant ou qualitatif, etc.
 

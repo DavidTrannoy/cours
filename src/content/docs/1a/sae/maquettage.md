@@ -101,7 +101,7 @@ Une palette efficace repose généralement sur 3 rôles :
 Prévoyez aussi des **nuances** (versions plus claires/plus foncées) de vos couleurs principales, utiles pour les effets de survol, les arrière-plans ou les états désactivés.
 
 :::tip[La règle 60-30-10]
-Une répartition classique et équilibrée : 60% de couleur dominante, 30% de couleur secondaire, 10% de couleur d'accent. Ça évite à la fois la monotonie et le chaos visuel.
+Une répartition classique et équilibrée : 60 % de couleur dominante, 30 % de couleur secondaire, 10 % de couleur d'accent. Ça évite à la fois la monotonie et le chaos visuel.
 :::
 
 ### Les harmonies de couleurs

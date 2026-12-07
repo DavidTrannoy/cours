@@ -47,11 +47,11 @@ Le site nécessite une réorganisation de ses contenus. Pistes à creuser par l'
 - Les contenus les plus importants (ex : candidater, contacter, programme de formation) sont-ils accessibles en 1-2 clics depuis l'accueil ?
 
 :::tip[Méthode suggérée]
-Faire un **inventaire de contenu**  : lister toutes les pages existantes dans un tableau, avec pour chacune son URL, son objectif supposé, et une proposition (garder / fusionner / supprimer / réécrire). Ce travail nourrit directement la page [Audit du site existant](/cours/2a-projet-tutore/analyse-prealable/audit-existant/).
+Faire un **inventaire de contenu** : lister toutes les pages existantes dans un tableau, avec pour chacune son URL, son objectif supposé, et une proposition (garder / fusionner / supprimer / réécrire). Ce travail nourrit directement la page [Audit du site existant](/cours/2a-projet-tutore/analyse-prealable/audit-existant/).
 :::
 
 :::caution[Site en production]
-Les contenus du site vont continuer à évoluer pendant votre refonte, les Team 2.0 et JPO devraient publier des informations sur le site cette année. Il faudra prendre contact avec ces 2 équipes de projet tuteuré pour mettre en place des process et éviter de perdre des informations.
+Les contenus du site vont continuer à évoluer pendant votre refonte, les Team 2.0 et JPO devraient publier des informations sur le site cette année. Il faudra prendre contact avec ces 2 équipes de projet tutoré pour mettre en place des process et éviter de perdre des informations.
 :::
 
 ### Aspect visuel / builder

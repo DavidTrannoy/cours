@@ -52,5 +52,5 @@ Déléguer entièrement la réalisation à un prestataire.
 
 ## Pourquoi WordPress + Elementor dans ce cours
 
-Ce choix combine plusieurs avantages : un contrôle réel sur votre site (contrairement à un site builder fermé), une prise en main accessible grâce à Elementor, et une compétence largement reconnue professionnellement — WordPress propulse plus de 40% des sites web dans le monde.
+Ce choix combine plusieurs avantages : un contrôle réel sur votre site (contrairement à un site builder fermé), une prise en main accessible grâce à Elementor, et une compétence largement reconnue professionnellement — WordPress propulse plus de 40 % des sites web dans le monde.
 Il est largement utilisé sur les lieux de stages des étudiants.

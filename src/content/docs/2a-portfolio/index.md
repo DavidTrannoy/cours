@@ -7,7 +7,7 @@ sidebar:
 
 Bienvenue sur le support de votre projet du semestre : la réalisation de votre portfolio professionnel, sous WordPress et Elementor, sur votre propre nom de domaine.
 
-Vous avez découvert WordPress et Elementor en 1ère année. 
+Vous avez découvert WordPress et Elementor en 1re année. 
 Ce semestre, on va plus loin : vous allez concevoir, rédiger et réaliser un vrai site, pensé pour vous représenter professionnellement — stage, alternance, poursuite d'études, premier emploi.
 
 ## Objectifs du cours

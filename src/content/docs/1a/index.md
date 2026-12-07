@@ -34,9 +34,9 @@ Il faudra régulièrement copier/coller l'URL de votre page dans le tableur part
 
 Au cours de ce premier semestre, vous manipulerez 2 sites : 
 
-| Site 1 ( sandbox )                                                          | Site 2 SAÉ                                                |
+| Site 1 (sandbox)                                                            | Site 2 SAÉ                                                |
 | --------------------------------------------------------------------------- | --------------------------------------------------------- |
-| - Apprentissage des notions<br>- Exemples TD / TP<br>- Tests<br>- Exercices | - Approfondissement des<br>notions<br>- Evaluation finale |
+| - Apprentissage des notions<br>- Exemples TD / TP<br>- Tests<br>- Exercices | - Approfondissement des<br>notions<br>- Évaluation finale |
 | [https://demo.prenom-nom.fr](https://demo.prenom-nom.fr)                    | [https://sae.prenom-nom.fr](https://sae.prenom-nom.fr)    |
 
 :::danger[Tout ne sera pas écrit.]

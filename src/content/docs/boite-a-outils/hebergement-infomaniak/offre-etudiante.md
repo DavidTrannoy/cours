@@ -10,7 +10,7 @@ Pour héberger vos sites tout au long de votre BUT, vous utiliserez l'**offre é
 
 - un **hébergement web** gratuit, valable pour la durée de vos études
 - l'**installation automatisée de WordPress** en quelques clics, sans configuration technique
-- la possibilité de gérer  **plusieurs sous-domaines**, et donc plusieurs sites web
+- la possibilité de gérer **plusieurs sous-domaines**, et donc plusieurs sites web
 - un ***dashboard*** (tableau de bord) similaire à celui des autres hébergeurs professionnels
 
 :::caution[Nom de domaine à acheter]

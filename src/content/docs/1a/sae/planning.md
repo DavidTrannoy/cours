@@ -5,7 +5,7 @@ sidebar:
   order: 5
 ---
 
-A chaque étape, vous devrez renseigner la colonne correspondante dans le tableur partagé : 
+À chaque étape, vous devrez renseigner la colonne correspondante dans le tableur partagé : 
 
 Liens vers le tableur : 
 

@@ -13,9 +13,9 @@ Pour chaque réalisation retenue en phase de conception, structurez votre texte 
 - **le résultat** : ce que ça a produit, ce que vous en retenez
 
 :::caution[Attention au jargon]
-Un recruteur pressé doit comprendre votre projet en 15 secondes. Évitez le jargon d'école, expliquez comme à quelqu'un hors du BUT Info-com.
+Un recruteur pressé doit comprendre votre projet en 15 secondes. Évitez le jargon d'école, expliquez comme à quelqu'un hors du BUT Info-Com.
 
-Néanmoins vous vous adressez tout de même à des professionnels de la communication qui ont des attentes et qui souhaitent trouver des concepts et éléments de langage en accord avec vos compétences profesionnelles.
+Néanmoins vous vous adressez tout de même à des professionnels de la communication qui ont des attentes et qui souhaitent trouver des concepts et éléments de langage en accord avec vos compétences professionnelles.
 :::
 
 ## Écrire pour le web

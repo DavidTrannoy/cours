@@ -8,12 +8,12 @@ Une fois le contenu structuré : place à la direction artistique. C'est elle qu
 
 ## Moodboard
 
-Rassemblez des références visuelles (couleurs, typographies, mises en page, ambiances) qui correspondent au message que vous voulez faire passer. Un moodboard n'est pas décoratif : chaque référence doit être justifiable ("ce bleu inspire la rigueur", "cette typo evoque le digital", etc).
+Rassemblez des références visuelles (couleurs, typographies, mises en page, ambiances) qui correspondent au message que vous voulez faire passer. Un moodboard n'est pas décoratif : chaque référence doit être justifiable ("ce bleu inspire la rigueur", "cette typo évoque le digital", etc.).
 
-N'hésitez pas à élargir les sources d'inspirations avec des sites web, CV, affiches, liens Behance, tableau Pinterest. Attention toutefois, à ne pas tomber dans un moodboard type décorateur d’intérieur, vlog ou autres assez répandus sur ces plateformes.
+N'hésitez pas à élargir les sources d'inspiration avec des sites web, CV, affiches, liens Behance, tableau Pinterest. Attention toutefois à ne pas tomber dans un moodboard type décorateur d’intérieur, vlog ou autres assez répandus sur ces plateformes.
 ## Palette & typographie
 
-A définir avant de commencer l'intégration :
+À définir avant de commencer l'intégration :
 
 - 1 couleur principale, 1 couleur secondaire, 1 couleur d'accent
 - des déclinaisons plus claires et plus foncées de vos couleurs pour les effets de survol, des arrière-plans, des mises en valeur ou minimisation de l'importance

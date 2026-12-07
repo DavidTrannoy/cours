@@ -14,7 +14,7 @@ Un travail similaire est attendu pour toutes les étapes. Plus vous serez préci
 
 Dates de passage d'une phase à l'autre / points de validation avec le tuteur.
 
-:::caution[Fin de votre 2° année]
+:::caution[Fin de votre 2e année]
 - Fin des cours de deuxième année en semaine 13 de l'année 2027
 - Soutenance de projet durant cette semaine
 - Précédée d'une semaine de challenge et d'une semaine spéciale pour les COM

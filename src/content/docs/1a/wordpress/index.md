@@ -5,7 +5,7 @@ sidebar:
   order: 0
 ---
 
-WordPress est le **système de gestion de contenu** (CMS) le plus utilisé au monde : il propulse plus de 40% des sites web existants. Concrètement, c'est un logiciel qui vous permet de créer et gérer un site sans écrire de code, via une interface d'administration.
+WordPress est le **système de gestion de contenu** (CMS) le plus utilisé au monde : il propulse plus de 40 % des sites web existants. Concrètement, c'est un logiciel qui vous permet de créer et gérer un site sans écrire de code, via une interface d'administration.
 
 ## Une confusion fréquente : WordPress.org vs WordPress.com
 

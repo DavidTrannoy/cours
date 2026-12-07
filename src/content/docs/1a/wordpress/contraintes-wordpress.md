@@ -16,7 +16,7 @@ Un site WordPress jamais mis à jour devient rapidement une cible facile : les f
 
 ## Sécurité
 
-Sa popularité (plus de 40% des sites du web) en fait une **cible privilégiée** pour les attaques automatisées. Un mot de passe faible, une extension mal codée ou un thème obsolète suffisent à ouvrir une brèche.
+Sa popularité (plus de 40 % des sites du web) en fait une **cible privilégiée** pour les attaques automatisées. Un mot de passe faible, une extension mal codée ou un thème obsolète suffisent à ouvrir une brèche.
 
 Quelques réflexes indispensables : mots de passe robustes, sauvegardes régulières, mises à jour suivies, extensions issues de sources fiables uniquement.
 

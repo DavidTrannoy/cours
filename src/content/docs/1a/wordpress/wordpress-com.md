@@ -48,7 +48,7 @@ Allez sur [wordpress.com](https://wordpress.com) et cliquez sur **Commencer**, e
 
 ## 2. Choisir (ou non) un nom de domaine
 
-WordPress.com vous propose de réserver un nom de domaine personnalisé (`.blog`, `.com`...), payant à partir de la 2ème année.
+WordPress.com vous propose de réserver un nom de domaine personnalisé (`.blog`, `.com`...), payant à partir de la 2e année.
 
 ![Choix d'un nom de domaine personnalisé](../../../../assets/s1/compte-wp.com/02-step-2.png)
 

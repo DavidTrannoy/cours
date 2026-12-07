@@ -35,7 +35,7 @@ WordPress propose des **compositions** (patterns) prêtes à l'emploi pour déma
 
 ![Choix d'une composition de départ](../../../../assets/s1/creation-pages/page-003.png)
 
-Fermer cette fenêtre pour composer entièrement à la main.
+Fermez cette fenêtre pour composer entièrement à la main.
 ## 3. Ajouter des blocs
 
 Tout, dans l'éditeur, est un **bloc** : un paragraphe, une image, un titre, des colonnes, etc.
@@ -60,7 +60,7 @@ Exemple d'ajout de 2 colonnes (50/50)
 
 ![Options-1](../../../../assets/s1/creation-pages/page-007.png)
 
-Au clic sur le +, Wordpress vous propose d'ajouter des widgets : 
+Au clic sur le +, WordPress vous propose d'ajouter des widgets : 
 
 ![Options-1](../../../../assets/s1/creation-pages/page-008.png)
 
@@ -130,7 +130,7 @@ Pour créer un lien vers une autre page de votre site (par exemple, un bouton "P
 
 ### Exercice
 
-**Créez une 1° page** avec au minimum :
+**Créez une 1re page** avec au minimum :
 
  - 1 titre
  - 2 zones sur 2 colonnes avec pour chacune :
@@ -159,18 +159,18 @@ Ensuite, créez 1 nouvelle page avec :
 
 - 1 titre de niveau 2 sur un fond de couleur de votre choix (modifier la couleur de fond des colonnes)
 - 1 zone de colonnes avec :
-	- En 1° colonne :
+	- En 1re colonne :
 		- des paragraphes de contenus
 		- 1 titre de niveau 3 (dans la couleur de votre charte graphique)
 		- une liste à puce
-	- En 2° colonne :
+	- En 2e colonne :
 		- une image avec des bordures de la couleur de votre choix
 		- des icônes de réseaux sociaux dans une zone avec un fond de couleur (vous devez renseigner une URL pour vos icônes RS, mettez #).
 - Faites en sorte que les colonnes soient en « grande largeur »
 
 Reprenez des contenus et images en rapport avec votre première page, pensez à publier vos sous-pages.
 
-Puis, dupliquer cette page (depuis la liste des pages), et modifiez ses contenus (textes et images).
+Puis dupliquez cette page (depuis la liste des pages), et modifiez ses contenus (textes et images).
 
 Exemple de pages :
 
@@ -179,9 +179,9 @@ Exemple de pages :
 
 ![Exemple de page de destination : Le parcours COM](../../../../assets/s1/creation-pages/page-exo-06.png)
 
-N'oubliez de définir la première page créée comme "parente" à ces 2 nouvelles sous-pages.
+N'oubliez pas de définir la première page créée comme "parente" à ces 2 nouvelles sous-pages.
 
-Modifiez la 1° page pour ajouter des liens vers ces nouvelles pages sur les boutons.
+Modifiez la 1re page pour ajouter des liens vers ces nouvelles pages sur les boutons.
 
 :::note[Récap : livrable de l'exercice]
 - Une première page avec des contenus généralistes

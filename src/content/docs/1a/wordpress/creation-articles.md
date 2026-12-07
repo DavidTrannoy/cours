@@ -22,7 +22,7 @@ Les catégories structurent vos articles par grands thèmes, et peuvent être hi
 Une structure de catégories cohérente, pensée dès le départ, évite d'avoir à tout réorganiser plus tard. Exemple pour un site d'école : des catégories qui reflètent les options, les types de contenus (JPO, diplômés, stages...).
 :::
 
-Il est préférable d'associer un article à au moins une catégorie. Sinon, celui-ci se retrouvera dans la catégorie par défaut: "Non classé", ce qui n'est pas optimal.
+Il est préférable d'associer un article à au moins une catégorie. Sinon, celui-ci se retrouvera dans la catégorie par défaut : « Non classé », ce qui n'est pas optimal.
 
 ## 2. Compléter avec des étiquettes
 
@@ -140,7 +140,7 @@ Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'admi
 - Créez entre 4 et 7 étiquettes liées à votre contenu
 	- Sport : sport, foot, basket….
 	- Beauté : maquillage, soin, bio, healthy….
-- Culture : musique, son, loisirs…
+	- Culture : musique, son, loisirs…
 
 - Créez au moins 2 articles pour chacune de vos catégories :
 	- Inventez :
@@ -150,10 +150,10 @@ Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'admi
 	- Modifiez les dates des articles
 	- Ajoutez des étiquettes spécifiques à chaque article.
 
-- Générez des contenus pertinents et cohérents avec votre sujet. Aidez vous d’une IA, utilisez de jolis prompts complets que vous collerez dans une zone dédiée sur votre article.
+- Générez des contenus pertinents et cohérents avec votre sujet. Aidez-vous d’une IA, utilisez de jolis prompts complets que vous collerez dans une zone dédiée sur votre article.
 
-- Travaillez une mise en page (composition – non synchronisée) que vous reprendrez pour l’ensemble des articles (à minima : image à la une, titre, 2§, et une image additionnelle, le prompt).
-- Varier tout de même les compositions, avec au moins une galerie d’images dans un article.
+- Travaillez une mise en page (composition – non synchronisée) que vous reprendrez pour l’ensemble des articles (a minima : image à la une, titre, 2§, et une image additionnelle, le prompt).
+- Variez tout de même les compositions, avec au moins une galerie d’images dans un article.
 
 - Créez une nouvelle page avec :
 	- Un titre

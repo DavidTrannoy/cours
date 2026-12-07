@@ -7,10 +7,10 @@ sidebar:
 
 Document de cadrage du projet tutoré **refonte du site infocombesancon.fr**.
 
-Vous retrouverez des informations vous permettant de vous poser les bonnes questions, et de réaliser votre projet tuteuré dans de bonnes conditions.
+Vous retrouverez des informations vous permettant de vous poser les bonnes questions, et de réaliser votre projet tutoré dans de bonnes conditions.
 
 :::caution[Attention au planning]
-A priori, vous avez le temps de réaliser votre projet, mais avec les challenges, les semaines spéciales et vos cours, il n'est pas rare de voir les étudiants prendre du retard et manquer de temps pour terminer leur projet tuteuré.
+A priori, vous avez le temps de réaliser votre projet, mais avec les challenges, les semaines spéciales et vos cours, il n'est pas rare de voir les étudiants prendre du retard et manquer de temps pour terminer leur projet tutoré.
 :::
 
 :::tip[Comment utiliser ce document]
