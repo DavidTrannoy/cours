@@ -50,6 +50,10 @@ La zone hero repose sur **deux Flexbox, l'un dans l'autre** :
 
 Pourquoi deux niveaux ? Sur un écran très large, l'image doit occuper toute la largeur, mais le texte ne doit pas partir tout à gauche de l'écran. Le premier conteneur s'occupe du **fond**, le second du **contenu** : il limite sa largeur et reste centré. La classe `conteneur` pourra être réutilisée dans toutes les sections du site, pour que les contenus soient tous alignés sur la même largeur.
 
+:::note[Le principe en bref]
+Ce duo section pleine largeur + conteneur centré est résumé, captures à l'appui, dans la fiche [Construire une page en lignes](/cours/boite-a-outils/construire-une-page/).
+:::
+
 :::tip[Renommer les éléments]
 Dans le panneau **Structure** (icône en haut de l'éditeur), double-cliquez sur le nom d'un élément pour le renommer : *Hero*, *Conteneur*, *Titre H1*… Sur une page longue, on s'y retrouve beaucoup plus vite.
 :::
