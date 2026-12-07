@@ -8,12 +8,25 @@ sidebar:
 
 Les fiches de cette rubrique ne suivent pas un ordre de séance : elles sont faites pour être **consultées au moment où vous en avez besoin**, en 1re comme en 2e année.
 
-## Mise en page
-
-- [Construire une page en lignes](/cours/boite-a-outils/construire-une-page/) : la notion de layout, et le duo section pleine largeur + conteneur centré de 1500 px
-
 ## Hébergement Infomaniak
 
 - [Offre étudiante Infomaniak](/cours/boite-a-outils/hebergement-infomaniak/offre-etudiante/) : souscrire à l'offre
 - [Activation de l'offre](/cours/boite-a-outils/hebergement-infomaniak/activation/) : activer l'hébergement et le nom de domaine
 - [Installation de WordPress](/cours/boite-a-outils/hebergement-infomaniak/installation-wordpress/) : installer WordPress sur votre hébergement
+
+## Mise en page & Elementor
+
+- [Construire une page en lignes](/cours/boite-a-outils/mise-en-page/construire-une-page/) : la notion de layout, et le duo section pleine largeur + conteneur centré de 1500 px
+- [Variables & classes](/cours/boite-a-outils/mise-en-page/variables-classes/) : définir sa charte une fois (couleurs, polices) et réutiliser ses styles
+- [En-tête, pied de page & menus](/cours/boite-a-outils/mise-en-page/en-tete-pied-menus/) : les menus WordPress, puis l'en-tête et le pied de page avec UAE
+- [Le responsive](/cours/boite-a-outils/mise-en-page/responsive/) : adapter une page au mobile et à la tablette, et la tester
+
+## Contenus
+
+- [Images pour le web](/cours/boite-a-outils/contenus/images-web/) : format, dimensions, compression, nom de fichier, texte alternatif et droits
+- [SEO de base](/cours/boite-a-outils/contenus/seo-de-base/) : titre SEO, méta description, titres H1-H3, adresse, liens internes et indexation
+- [Mentions légales & RGPD](/cours/boite-a-outils/contenus/mentions-legales-rgpd/) : la page mentions légales, la mention sous le formulaire de contact et les cookies
+
+## Mise en ligne
+
+- [Checklist de mise en ligne](/cours/boite-a-outils/checklist-mise-en-ligne/) : les vérifications indispensables avant de publier, puis les bonnes pratiques d'un projet professionnel
