@@ -26,9 +26,16 @@ Assurez-vous d'avoir suffisamment de matière (visuels et textes) pour réaliser
 
 Ne mélangez pas marque et produit.
 
-### 2. Veille & recherche
+### 2. Veille & rédaction
 
-Créez un document d’au moins 300 mots : rédigé par vos soins et structuré via des paragraphes, des titres et sous-titres.
+Livrable de cette étape :
+
+- un **tableau d'analyse de vos mots-clés** ;
+- une **argumentation** justifiant le choix de vos 4 à 6 mots-clés ;
+- une **page de contenu de 300 mots minimum**, rédigée par vos soins et structurée par des titres, des sous-titres et des paragraphes.
+
+La méthode (types de mots-clés, outils, rédaction optimisée) est détaillée sur la page [Rédaction](/cours/1a/sae/redaction/).
+
 Faites une recherche de contenus, d’images et d’éléments marketing qui vont vous permettre de promouvoir votre produit et en finalité qui vont donner envie de l’acheter.
 
 **Contenu texte :** Créer des contenus pertinents pour la vente de votre produit.
@@ -41,6 +48,8 @@ Si vous dites que votre appareil photo pèse 3 kg, je ne suis pas sûr que ça s
 Trouver des images pour un roman n’est pas nécessairement plus compliqué, car outre les classiques photo de l’auteur ou photo de couverture, il est possible d’illustrer le genre du livre, de trouver des images de l’environnement où l’histoire se déroule, de créer une atmosphère particulière qui peut susciter l’envie de lire le roman.
 
 ### 3. Maquette
+
+Commencez par décider de l'ordre des blocs de votre page ([Structurer une page](/cours/1a/sae/structure/)), puis choisissez polices et couleurs ([Maquettage](/cours/1a/sae/maquettage/)).
 
 Réalisez une maquette de page d’accueil web dans laquelle vous mettrez en forme les contenus produits à l’étape précédente de manière à donner envie aux internautes de l’acheter (ou de l’offrir).
 

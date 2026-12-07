@@ -37,7 +37,13 @@ Au cours de ce premier semestre, vous manipulerez 2 sites :
 | Site 1 (sandbox)                                                            | Site 2 SAÉ                                                |
 | --------------------------------------------------------------------------- | --------------------------------------------------------- |
 | - Apprentissage des notions<br>- Exemples TD / TP<br>- Tests<br>- Exercices | - Approfondissement des<br>notions<br>- Évaluation finale |
-| [https://demo.prenom-nom.fr](https://demo.prenom-nom.fr)                    | [https://sae.prenom-nom.fr](https://sae.prenom-nom.fr)    |
+| `demo.prenom-nom.fr`                                                        | `sae.prenom-nom.fr`                                       |
+
+Remplacez `prenom-nom` par vos prénom et nom, dans cet ordre, en minuscules et **sans accents** (par exemple `sae.helene-leveque.fr`).
+
+:::note[En attendant votre hébergement]
+La validation de l'offre étudiante Infomaniak prend un peu de temps. En attendant, votre site 1 démarre sur **WordPress.com**, à une adresse du type `votrenom.wordpress.com` (voir [WordPress.com](/cours/1a/wordpress/wordpress-com/)). Il passera sur `demo.prenom-nom.fr` dès que votre hébergement sera validé.
+:::
 
 :::danger[Tout ne sera pas écrit.]
 - Soyez attentif, certaines consignes ne seront données qu'à l'oral.

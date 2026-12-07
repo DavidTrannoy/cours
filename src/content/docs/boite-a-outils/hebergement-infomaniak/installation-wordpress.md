@@ -54,8 +54,8 @@ Deux options proposées par défaut : **Divi** (éditeur visuel, plutôt pour d�
 
 ![Choix du thème](../../../../assets/s1/install-wp-infomaniak/step-09.png)
 
-:::tip[Peu importe ce thème]
-Nous installerons Elementor par-dessus, qui prendra le contrôle de la mise en page. Le choix du thème à cette étape n'est pas définitif.
+:::tip[Peu importe ce thème : il sera remplacé]
+Choisissez l'un ou l'autre, sans le personnaliser : dès la première connexion, vous le remplacerez par **Hello Elementor**, le thème utilisé dans ce cours (voir [Bases d'Elementor](/cours/1a/elementor/bases-elementor/#2-installer-le-thème-hello-elementor)).
 :::
 
 ## 7. Extensions Premium (facultatif)
@@ -79,7 +79,3 @@ L'installation se lance automatiquement.
 Une fois l'installation terminée, vous pouvez directement vous connecter à l'administration WordPress.
 
 ![Installation terminée avec succès](../../../../assets/s1/install-wp-infomaniak/step-13.png)
-
-:::note[Prochaine étape]
-Rendez-vous sur la page [Les pages](/cours/1a/wordpress/pages/) pour découvrir la structure de votre site.
-:::

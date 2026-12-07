@@ -1,7 +1,7 @@
 ---
 title: Maquettage
 sidebar:
-  order: 2
+  order: 4
 ---
 
 Avant de mettre en forme votre page d'accueil, deux choix structurent toute l'identité visuelle de votre site : la **typographie** et la **couleur**. Ce sont eux qui, en quelques secondes, donnent au visiteur une première impression — cohérente ou non avec votre produit.

@@ -2,7 +2,7 @@
 title: Planning & modalités
 sidebar:
   label: Planning
-  order: 5
+  order: 1
 ---
 
 À chaque étape, vous devrez renseigner la colonne correspondante dans le tableur partagé : 
@@ -15,7 +15,7 @@ Liens vers le tableur :
 | Étape                    | Livrable attendu                                                                          | Date de rendu |
 | ------------------------ | ----------------------------------------------------------------------------------------- | ------------- |
 | 1. Choix du sujet        | Produit validé                                                                            | 28/09/2026    |
-| 2. Veille & rédaction    | Document de mots-clés + page de contenu (300 mots min)                                    | 19/10/2026    |
+| 2. Veille & rédaction    | Tableau de mots-clés + argumentation + page de contenu (300 mots min)                     | 19/10/2026    |
 | 3. Maquette              | Maquette + document de justification des choix graphiques (150 mots min)                  | 16/11/2026    |
 | 4. Réalisation technique | Site WordPress publié (page d'accueil + 2 pages minimum), adresse déposée dans le tableur | 17/12/2026    |
 

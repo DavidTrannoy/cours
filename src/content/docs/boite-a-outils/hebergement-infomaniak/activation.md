@@ -38,8 +38,8 @@ Recherchez le nom de domaine souhaité. S'il est déjà pris, Infomaniak vous pr
 Si le nom est disponible, il s'ajoute au panier avec son tarif annuel.
 
 :::tip[Choix de votre nom de domaine]
-- **prenom-nom.fr**
-- sans accents, ni chiffres, ni caractères spéciaux
+- **prenom-nom.fr** : vos prénom et nom, dans cet ordre, séparés par un tiret (par exemple `helene-leveque.fr`)
+- en minuscules, sans accents, ni chiffres, ni caractères spéciaux
 :::
 	
 

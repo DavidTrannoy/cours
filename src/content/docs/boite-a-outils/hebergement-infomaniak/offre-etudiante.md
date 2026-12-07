@@ -27,8 +27,8 @@ L'offre est réservée aux étudiants inscrits dans un établissement d'enseigne
 
 ![Infomaniak : documents à fournir pour adhérer au programme éducation](../../../../assets/s1/souscription-infomaniak/step-01.png)
 
-:::note[Prochaine étape]
-Souscrire à l'offre : <a href="https://welcome.infomaniak.com/signup/student" target="_blank">https://welcome.infomaniak.com/signup/student</a>
+:::note[Souscrire à l'offre]
+<a href="https://welcome.infomaniak.com/signup/student" target="_blank">https://welcome.infomaniak.com/signup/student</a>
 :::
 
 :::caution[Un renouvellement chaque année]
