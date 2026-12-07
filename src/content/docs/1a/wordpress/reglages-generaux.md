@@ -40,6 +40,12 @@ Cet onglet gère les commentaires : qui peut en laisser, s'ils doivent être val
 Si vous conservez les commentaires activés, cochez l'option de **modération obligatoire avant publication** : sans elle, votre site peut rapidement être envahi de commentaires publicitaires automatisés (spam).
 :::
 
-:::note[À vérifier avant chaque mise en ligne]
-Ces réglages ne se configurent pas qu'une fois pour toutes : reprenez-les à chaque nouvelle installation WordPress, et surtout, n'oubliez pas de réactiver l'indexation par les moteurs de recherche au moment où votre site devient définitif.
+## À retenir
+
+:::note[L'essentiel]
+- **Général** : titre, slogan, adresse mail d'administration, fuseau horaire. Ne touchez jamais aux deux adresses du site.
+- **Lecture** : la page d'accueil, et la case qui décourage les moteurs de recherche, cochée tant que le site est en construction.
+- **Permaliens** : toujours la structure **Titre de la publication**.
+- **Discussion** : commentaires désactivés, ou modérés avant publication.
+- Reprenez ces réglages à **chaque nouvelle installation**, et réactivez l'indexation quand le site devient définitif.
 :::

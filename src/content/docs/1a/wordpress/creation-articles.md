@@ -1,5 +1,15 @@
 ---
 title: Création d'articles
+description: Organiser les articles avec des catégories et des étiquettes, les publier, puis les afficher sur une page avec la boucle de requête.
+objectifs:
+- Créer des catégories et des étiquettes cohérentes
+- Rédiger et publier un article complet (catégories, étiquettes, image mise en avant)
+- Afficher une liste d'articles sur une page avec la boucle de requête
+- Réutiliser une mise en page grâce aux compositions
+prerequis:
+- '[Les articles](/cours/1a/wordpress/articles/) : rôle des articles'
+- '[Méthode de création de page](/cours/1a/wordpress/creation-page/) : éditeur de blocs'
+livrable: Des articles classés et une page d'accueil qui les liste, URL reportée dans le tableur
 sidebar:
   order: 6
 ---
@@ -12,11 +22,11 @@ Les catégories structurent vos articles par grands thèmes, et peuvent être hi
 
 ![Liste des catégories, avec hiérarchie parent/enfant](../../../../assets/s1/creation-articles/articles-002.png)
 
-<sup><sup>Liste des catégories, via Admin > Articles > Catégories</sup></sup>
+*Liste des catégories, via Admin > Articles > Catégories*
 
 ![Formulaire d'ajout d'une nouvelle catégorie](../../../../assets/s1/creation-articles/articles-003.png)
 
-<sup><sup>Formulaire d'ajout d'une catégorie</sup></sup>
+*Formulaire d'ajout d'une catégorie*
 
 :::tip[Pensez votre arborescence de catégories à l'avance]
 Une structure de catégories cohérente, pensée dès le départ, évite d'avoir à tout réorganiser plus tard. Exemple pour un site d'école : des catégories qui reflètent les options, les types de contenus (JPO, diplômés, stages...).
@@ -133,35 +143,50 @@ Vos compositions personnelles, comme celles proposées par défaut, sont ensuite
 Vous avez peut-être remarqué le bouton **Modifier avec Elementor** dans l'administration : les deux éditeurs peuvent coexister sur un même site. Nous approfondirons Elementor dans la partie [Structure & Elementor](/cours/1a/elementor/).
 :::
 
-## 7. Mise en pratique
+## À retenir
 
-- Créez 2 catégories d’articles :
-	- Catégories possibles : Actualités, événements, conseils, lifestyle, art, culture, autres…
-- Créez entre 4 et 7 étiquettes liées à votre contenu
-	- Sport : sport, foot, basket….
-	- Beauté : maquillage, soin, bio, healthy….
-	- Culture : musique, son, loisirs…
+:::note[L'essentiel]
+- Les **catégories** sont peu nombreuses et hiérarchisées ; les **étiquettes** sont nombreuses et transversales, comme des hashtags.
+- Un article se range toujours dans au moins une catégorie, sinon il tombe dans « Non classé ».
+- L'**image mise en avant** est réutilisée automatiquement dans les listes d'articles.
+- La **boucle de requête** affiche une liste d'articles sur une page ; son **modèle de publication** se répète pour chaque article.
+- Une mise en page réussie se sauvegarde en **composition** pour être réutilisée.
+:::
 
-- Créez au moins 2 articles pour chacune de vos catégories :
-	- Inventez :
-		- une soirée de lancement
-		- un test, un comparatif
-		- développez une partie de votre contenu (avantages concurrentiels…)
-	- Modifiez les dates des articles
-	- Ajoutez des étiquettes spécifiques à chaque article.
+:::caution[Les pièges]
+- Oublier l'**image mise en avant** : la grille d'articles affiche des cases vides.
+- Oublier d'activer **Créer un lien sur le titre** : on ne peut pas ouvrir l'article depuis la liste.
+- Multiplier les catégories : elles doivent rester peu nombreuses et structurantes.
+:::
 
-- Générez des contenus pertinents et cohérents avec votre sujet. Aidez-vous d’une IA, utilisez de jolis prompts complets que vous collerez dans une zone dédiée sur votre article.
+## Mise en pratique
 
-- Travaillez une mise en page (composition – non synchronisée) que vous reprendrez pour l’ensemble des articles (a minima : image à la une, titre, 2§, et une image additionnelle, le prompt).
-- Variez tout de même les compositions, avec au moins une galerie d’images dans un article.
+Gardez le sujet de votre page principale, et produisez des contenus cohérents avec lui.
 
-- Créez une nouvelle page avec :
-	- Un titre
-	- Un paragraphe de présentation générale
-	- Un second titre
-	- Une boucle de requête qui va récupérer les articles avec leur titre, leur image mise en avant, leur date, et leurs étiquettes, avec la possibilité d’accéder à l’article en cliquant sur le titre ou l’image.
-- Cette page sera définie en tant que page d’accueil.
+### Étape 1 : catégories et étiquettes
 
-:::tip[N'oubliez pas de me partager votre travail]
-cf. le lien vers le tableur dans [ressources](/cours/1a/ressources/)
+- Créez **2 catégories** d'articles (par exemple : actualités, événements, conseils, lifestyle, art, culture…).
+- Créez **4 à 7 étiquettes** liées à votre contenu (par exemple pour le sport : sport, foot, basket ; pour la beauté : maquillage, soin, bio ; pour la culture : musique, son, loisirs).
+
+### Étape 2 : les articles
+
+- Créez **au moins 2 articles par catégorie**. Inventez par exemple une soirée de lancement, un test ou un comparatif, ou développez une partie de votre contenu (avantages concurrentiels…).
+- Modifiez les dates des articles, et ajoutez à chacun des étiquettes spécifiques.
+- Vous pouvez vous aider d'une IA : rédigez des prompts complets, et collez-les dans une zone dédiée de chaque article.
+- Travaillez une mise en page (composition **non synchronisée**) que vous reprendrez pour tous les articles : au minimum une image mise en avant, un titre, 2 paragraphes, une image supplémentaire et le prompt.
+- Variez tout de même les compositions, avec au moins une **galerie d'images** dans un article.
+
+### Étape 3 : la page d'accueil
+
+Créez une nouvelle page avec :
+
+- un titre, et un paragraphe de présentation générale ;
+- un second titre ;
+- une **boucle de requête** qui affiche les articles avec leur titre, leur image mise en avant, leur date et leurs étiquettes, et qui ouvre l'article au clic sur le titre ou sur l'image.
+
+Définissez cette page comme **page d'accueil** (**Réglages > Lecture**).
+
+:::note[Livrable]
+- Au moins 4 articles classés dans 2 catégories, avec leurs étiquettes, et une page d'accueil qui les liste.
+- **Dépôt** : l'adresse de la page d'accueil, dans la colonne correspondante du tableur partagé (lien dans [Ressources & contact](/cours/1a/ressources/)).
 :::

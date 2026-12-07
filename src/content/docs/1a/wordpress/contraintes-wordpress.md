@@ -44,6 +44,14 @@ L'hébergement de base et WordPress lui-même sont gratuits, mais certaines fonc
 
 Créer une page simple avec Elementor est rapide à apprendre. Aller plus loin (personnalisation poussée, résolution de bugs, optimisation technique) demande davantage de temps et de pratique.
 
-:::note[Ce que ça signifie pour vous]
-Posséder un site WordPress, c'est aussi en être responsable : mises à jour, sauvegardes, sécurité. Ce sont des compétences à part entière, que ce cours vous permettra de commencer à acquérir.
+## À retenir
+
+:::note[L'essentiel]
+Posséder un site WordPress, c'est aussi en être responsable. Ce sont des compétences à part entière, que ce cours vous permettra de commencer à acquérir :
+
+- **mettre à jour** WordPress, le thème et les extensions ;
+- **sécuriser** : mots de passe robustes, sauvegardes, extensions de sources fiables ;
+- **limiter les extensions** au strict nécessaire, et vérifier leur dernière mise à jour ;
+- **surveiller la performance** : thème, extensions, poids des images ;
+- anticiper les **coûts cachés** (thèmes et extensions premium).
 :::

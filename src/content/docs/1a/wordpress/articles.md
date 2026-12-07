@@ -23,7 +23,7 @@ Aujourd'hui, cette option est quasiment toujours remplacée par une page statiqu
 
 ![Réglages de lecture : derniers articles ou page statique](../../../../assets/s1/creation-articles/articles-001.png)
 
-<sup><sup>*Réglages > Lecture*</sup></sup>
+*Réglages > Lecture*
 
 Beaucoup de sites professionnels choisissent d'ailleurs de dédier une section "Actualités" ou "Blog" en page d'accueil, ou une page dédiée listant les derniers articles.
 
@@ -48,13 +48,12 @@ Publier des articles n'est pas qu'un exercice technique, c'est un véritable out
 - alimenter vos autres canaux (réseaux sociaux, newsletter) avec du contenu à partager, plutôt que de produire du contenu à part pour chaque canal
 - créer une relation dans la durée avec votre audience, au-delà d'une simple visite ponctuelle
 
-## Bonnes pratiques à retenir
+## À retenir
 
-- publier avec une certaine **régularité** (un calendrier éditorial, même simple, vaut mieux qu'une publication au hasard)
-- un article = **un sujet, un mot-clé ou une question précise**
-- respecter une longueur suffisante pour être bien indexé (voir la page [Rédaction](/cours/1a/sae/redaction/))
-- utiliser des **catégories et étiquettes** cohérentes pour garder un blog lisible et structuré
-
-:::note[Prochaine étape]
-A venir
+:::note[L'essentiel]
+- Un **article** est daté, classé par catégories et étiquettes : c'est la brique de base du blog.
+- Les articles nourrissent le **SEO** : fraîcheur, nouveaux points d'entrée, maillage interne.
+- Publiez avec **régularité** : un calendrier éditorial, même simple, vaut mieux qu'une publication au hasard.
+- Un article = **un sujet, un mot-clé ou une question précise**, avec une longueur suffisante pour être bien indexé (voir [Rédaction](/cours/1a/sae/redaction/)).
+- Des **catégories et étiquettes** cohérentes gardent le blog lisible et structuré.
 :::

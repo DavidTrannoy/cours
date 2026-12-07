@@ -1,5 +1,9 @@
 ---
 title: WordPress.com
+objectifs:
+- Créer un site gratuit sur WordPress.com, sans carte bancaire
+- Publier le site pour qu'il soit accessible en ligne
+- Repérer le tableau de bord et ses sections
 sidebar:
   order: 1
 ---
@@ -20,7 +24,7 @@ Le temps que votre hébergement Infomaniak soit validé, vous allez démarrer su
 - un contrôle technique complet sur le site (base de données, fichiers...)
 
 :::note[Pourquoi cette limite ne pose pas de problème ici]
-L'objectif de cette étape n'est pas de construire votre portfolio final sur WordPress.com : c'est de vous familiariser avec l'administration WordPress (articles, pages, médias) en attendant votre hébergement définitif, sur lequel vous retrouverez tout ce que WordPress.com ne permet pas.
+L'objectif de cette étape n'est pas de construire votre site définitif sur WordPress.com : c'est de vous familiariser avec l'administration WordPress (articles, pages, médias) en attendant votre hébergement définitif, sur lequel vous retrouverez tout ce que WordPress.com ne permet pas.
 :::
 
 ## Ce que vous allez pratiquer ici
@@ -34,11 +38,7 @@ Ces manipulations resteront **identiques** une fois basculé sur votre hébergem
 
 ## Créer un compte
 
-Suivez ces étapes pour créer votre site temporaire sur [wordpress.com](https://wordpress.com), créez un compte avec votre adresse mail étudiante, et choisissez l'offre **gratuite** (Free) — largement suffisante pour découvrir l'interface.
-
-:::caution[N'entrez aucune carte bancaire]
-WordPress.com essaiera de vous orienter vers des offres payantes pendant la création du compte. Restez sur l'offre gratuite : aucune carte bancaire n'est nécessaire.
-:::
+Suivez ces étapes pour créer votre site temporaire sur [wordpress.com](https://wordpress.com) : créez un compte avec votre adresse mail étudiante, et choisissez l'offre **gratuite** (Free), largement suffisante pour découvrir l'interface.
 
 ## 1. Se rendre sur WordPress.com
 
@@ -63,7 +63,7 @@ Plusieurs formules sont proposées (Gratuit, Personnel, Premium, Business...). S
 ![Comparatif des plans WordPress.com](../../../../assets/s1/compte-wp.com/03-step-3.png)
 
 :::caution[N'entrez aucune carte bancaire]
-Seul le plan Gratuit doit être utilisé pour ce cours. Les autres plans sont payants et ne sont pas nécessaires pour les exercices demandés.
+WordPress.com essaiera de vous orienter vers des offres payantes pendant la création du compte. Seul le plan Gratuit est utilisé dans ce cours : aucune carte bancaire n'est nécessaire.
 :::
 
 ## 4. Découvrir le tableau de bord
@@ -73,8 +73,9 @@ Une fois le site créé, vous arrivez sur **Mon accueil** : un tableau de bord q
 ![Tableau de bord WordPress.com après création du site](../../../../assets/s1/compte-wp.com/04-step-4.png)
 
 :::caution[Lancer le site]
-Pour que votre site soit publié et qu'il soit accessible, il faut "Lancer le site" en ligne, en cliquant sur le bouton correspondant, en haut de cette page
+Pour que votre site soit publié et accessible, cliquez sur le bouton **Lancer le site**, en haut de cette page.
 :::
+
 ## 5. Votre site est en ligne
 
 Une confirmation s'affiche avec l'adresse de votre site gratuit (`votrenom.wordpress.com`).
@@ -85,6 +86,16 @@ Une confirmation s'affiche avec l'adresse de votre site gratuit (`votrenom.wordp
 Le bouton "Obtenez votre propre domaine" mène vers une offre payante. Fermez simplement cette fenêtre pour continuer à explorer votre site gratuit.
 :::
 
-:::note[Prochaine étape]
-[Les réglages généraux](/cours/1a/wordpress/reglages-generaux/), à vérifier avant de créer vos premiers contenus.
+## À retenir
+
+:::note[L'essentiel]
+- WordPress.com sert de site d'entraînement, le temps que votre hébergement Infomaniak soit validé.
+- La version gratuite permet pages, articles et médias, mais pas Elementor ni les extensions.
+- Les manipulations apprises ici restent identiques sur votre hébergement définitif.
+:::
+
+:::caution[Les pièges]
+- Ajouter un nom de domaine au panier : cliquez sur **Ignorer l'achat**.
+- Choisir un autre plan que **Gratuit**, ou saisir une carte bancaire.
+- Oublier de cliquer sur **Lancer le site** : il reste invisible pour les autres.
 :::

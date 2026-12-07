@@ -46,12 +46,12 @@ Les pages structurent l'offre (ce que vous faites), les articles nourrissent la 
 - elles portent votre **crédibilité** : une page "À propos" bien écrite ou une page "Mentions légales" complète rassurent un visiteur hésitant
 - elles sont le point d'arrivée de la plupart de vos actions marketing (publicité, réseaux sociaux, cartes de visite avec QR code...)
 
-## Bonnes pratiques à retenir
+## À retenir
 
-- une page = **une intention claire** (que doit faire le visiteur en arrivant dessus ?)
-- limitez la profondeur de votre arborescence (3 niveaux maximum en règle générale)
-- n'oubliez pas les pages "obligatoires" d'un site professionnel : mentions légales, contact, politique de confidentialité si formulaire
-
-:::note[Prochaine étape]
-Rendez-vous sur la page [Créer des pages](/cours/1a/wordpress/creation-page/) pour la prise en main pratique dans l'administration WordPress.
+:::note[L'essentiel]
+- Une **page** est un contenu statique et structurel : elle compose le squelette de navigation du site.
+- Les pages s'organisent en **arborescence** (parent / enfant), pas en catégories.
+- Une page = **une intention claire** : que doit faire le visiteur en arrivant dessus ?
+- Limitez la profondeur de l'arborescence : 3 niveaux maximum, chaque page importante à 1 à 3 clics de l'accueil.
+- N'oubliez pas les pages obligatoires d'un site professionnel : mentions légales, contact, politique de confidentialité si formulaire.
 :::
