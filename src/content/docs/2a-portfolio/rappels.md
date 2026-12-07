@@ -1,7 +1,7 @@
 ---
 title: 'Rappels : structure & Elementor'
 sidebar:
-  label: Vue d'ensemble
+  label: Rappels 1re année
   order: 1
 ---
 

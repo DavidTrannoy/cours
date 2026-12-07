@@ -23,13 +23,13 @@ Il existe en réalité **deux façons bien différentes** d'utiliser WordPress, 
 :::
 
 :::note[Pourquoi on démarre sur WordPress.com]
-La validation de votre hébergement Infomaniak (justificatif étudiant) prend un peu de temps et n'est pas synchronisée pour tout le monde. Pour ne pas perdre de séances à attendre, vous démarrerez sur WordPress.com — puis basculerez sur votre hébergement définitif dès qu'il sera validé.
+La validation de votre hébergement Infomaniak (justificatif étudiant) prend un peu de temps et n'est pas synchronisée pour tout le monde. Pour ne pas perdre de séances à attendre, vous démarrerez sur WordPress.com — puis basculerez sur votre hébergement définitif dès qu'il sera validé. Pour demander l'offre étudiante dès maintenant, voir [Offre étudiante Infomaniak](/cours/boite-a-outils/hebergement-infomaniak/offre-etudiante/).
 :::
 
 ## Ce que vous allez apprendre
 
 - la différence concrète avec WordPress.com, et comment démarrer dessus en attendant votre hébergement définitif
-- installer WordPress via Infomaniak
+- installer WordPress via Infomaniak (fiches de la boîte à outils : [offre étudiante](/cours/boite-a-outils/hebergement-infomaniak/offre-etudiante/), [activation](/cours/boite-a-outils/hebergement-infomaniak/activation/), [installation de WordPress](/cours/boite-a-outils/hebergement-infomaniak/installation-wordpress/))
 - prendre en main l'interface d'administration
 - comprendre la différence entre articles et pages, et gérer vos médias
 - configurer les réglages essentiels d'un site
