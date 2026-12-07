@@ -248,6 +248,10 @@ Un clic sur ☰ déroule les liens sous le bouton ; l'icône devient une croix p
 Dans **Style**, la section **Liste déroulante** règle les couleurs des liens du menu ouvert, et la section **Icône de déclenchement et de fermeture du menu** la couleur et la taille du bouton ☰.
 :::
 
+:::tip[Et en 2e année ?]
+Ce menu mobile suffit pour un premier site. En 2e année, on ira plus loin sur le responsive avec une extension dédiée, **Responsive Menu** (voir [Responsive & performance](/cours/2a-portfolio/realisation/responsive-performance/#menu-responsive)).
+:::
+
 ## 9. Vérifier
 
 Enregistrez, puis prévisualisez la page. Vérifiez :

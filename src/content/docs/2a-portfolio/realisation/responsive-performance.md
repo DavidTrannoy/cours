@@ -13,7 +13,14 @@ Elementor permet de prévisualiser et d'ajuster l'affichage par taille d'écran 
 - testez la navigation (menu, boutons) au doigt, pas qu'à la souris
 
 ## Menu responsive
-La version responsive du menu Elementor étant plus que perfectible, utilisez l'extension "Responsive menu" pour générer un menu optimisé pour mobile.
+
+En 1re année, le menu mobile reposait sur le bouton ☰ du widget **Menu de navigation** d'UAE (voir l'[exemple de création pour un en-tête](/cours/1a/elementor/exemple-en-tete/#8-adapter-au-mobile)) : une solution simple, pour ne pas multiplier les notions en découvrant Elementor.
+
+Cette année, on va plus loin sur le responsive. Ce menu de base reste perfectible sur mobile : utilisez l'extension **Responsive Menu** pour générer un menu réellement optimisé pour les petits écrans.
+
+:::note[Pas une contradiction, une progression]
+La méthode de 1re année n'est pas fausse : elle suffit pour un premier site. L'extension Responsive Menu permet simplement un résultat plus abouti, attendu pour un portfolio professionnel.
+:::
 
 ## Performance
 
