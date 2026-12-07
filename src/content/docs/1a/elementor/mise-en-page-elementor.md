@@ -301,7 +301,7 @@ Les variables prennent en charge la **police** (*font family*) et la **couleur d
 Une classe peut utiliser des variables. Par exemple, la classe `titre-section` utilise la variable `police-titres`. Changer la variable met à jour la classe, et donc tous les titres du site.
 :::
 
-Les couleurs et polices globales de l'éditeur classique (voir les [réglages globaux du site](/cours/1a/elementor/bases-elementor/#5-les-réglages-globaux-du-site)) existent toujours. Pour un travail en V4, privilégiez les variables et les classes.
+Dans ce cours, les couleurs et les polices de votre charte se définissent **uniquement** avec des variables et des classes.
 
 ## 9. Le responsive
 

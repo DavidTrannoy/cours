@@ -11,7 +11,7 @@ Créez un nouveau site dans votre hébergement Infomaniak en effectuant une nouv
 **Thème à utiliser : Hello Elementor.** C'est le thème officiel d'Elementor : volontairement minimaliste, il ne contient quasiment aucun style par défaut, pour laisser Elementor gérer entièrement la mise en page sans conflit ni surcharge inutile.
 
 :::tip[Pourquoi Hello Elementor plutôt que Divi ou un autre thème]
-Un thème "vide" évite les mauvaises surprises (styles imposés qui entrent en conflit avec vos choix de maquette). Toute la mise en page, les couleurs et les polices seront gérées depuis les réglages globaux d'Elementor — cohérent avec le travail de maquettage déjà réalisé.
+Un thème "vide" évite les mauvaises surprises (styles imposés qui entrent en conflit avec vos choix de maquette). Toute la mise en page, les couleurs et les polices seront gérées dans Elementor, avec des **variables** et des **classes** qui reprennent les choix de votre maquette.
 :::
 
 Installez ensuite l'extension **Elementor** (gratuite) pour construire vos pages. Les bases de l'outil (containers, widgets, styles globaux, responsive) seront vues en séance — reportez-vous à vos notes de cours et n'hésitez pas à demander de l'aide en TD si vous êtes bloqué·e.

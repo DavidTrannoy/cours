@@ -13,7 +13,7 @@ Elementor est un **constructeur de pages** : il permet de composer visuellement 
 
 | Page | Ce que vous y retrouvez |
 |---|---|
-| [Bases d'Elementor](/cours/1a/elementor/bases-elementor/) | Installer Elementor et son thème, repérer les éléments de l'interface (conteneurs, widgets, onglets), régler les couleurs et polices du site. |
+| [Bases d'Elementor](/cours/1a/elementor/bases-elementor/) | Installer Elementor et son thème, repérer les éléments de l'interface (conteneurs, widgets, onglets). |
 | [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/) | Le nouvel éditeur V4 : conteneurs, classes, variables, états, responsive. C'est la page de référence pour tout ce qui concerne le style. |
 | [Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/) | Créer le menu de navigation dans WordPress, puis construire l'en-tête et le pied de page avec Ultimate Addons for Elementor. |
 | [Exemple de création pour une zone hero](/cours/1a/elementor/exemple-zone-hero/) | Construire pas à pas le grand bandeau d'une page d'accueil, avec image de fond, texte, boutons et version mobile. |

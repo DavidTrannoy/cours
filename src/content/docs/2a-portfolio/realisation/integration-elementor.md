@@ -6,10 +6,17 @@ sidebar:
 
 ## Mise en place du thème
 
-Installez et configurez le thème Hello Elementor. Réglez en priorité : couleurs globales, typographies globales, et les réglages de site (logo, favicon) dans Elementor.
+Installez et configurez le thème Hello Elementor, puis les réglages de site (logo, favicon) dans Elementor.
 
-:::tip[Réglages globaux d'abord]
-Configurez vos styles globaux (couleurs, polices) avant de construire vos pages : chaque page héritera automatiquement de cette base, et vous éviterez d'avoir à tout reprendre à la fin.
+## Variables et classes d'abord
+
+Avant de construire vos pages, traduisez votre identité visuelle dans l'éditeur V4 (voir [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/)) :
+
+- des **variables** pour les couleurs de votre palette et vos deux polices ;
+- des **classes globales** pour tout ce qui se répète : titres de section, texte courant, boutons, cartes projet, et la classe `conteneur` qui aligne le contenu de toutes les sections (voir l'[exemple de la zone hero](/cours/1a/elementor/exemple-zone-hero/#7-le-conteneur-intérieur)).
+
+:::tip[Pourquoi commencer par là]
+Chaque page réutilisera ces variables et ces classes : si vous changez une couleur ou un style de bouton, tout le site suit, sans avoir à reprendre chaque page à la main.
 :::
 
 ## Page d'accueil

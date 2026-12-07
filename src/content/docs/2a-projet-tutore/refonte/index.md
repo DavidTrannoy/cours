@@ -26,11 +26,11 @@ Elementor propose des réglages spécifiques par appareil (desktop / tablette / 
 Bonnes pratiques à appliquer :
 
 - Tester réellement sur un téléphone, pas seulement avec l'aperçu responsive du navigateur
-- Faire attention au poids des images (installer des plugins de gestion d'image : FIleBird, ewww optimizer)
+- Faire attention au poids des images (installer des plugins de gestion d'image : FileBird, EWWW Image Optimizer)
 
 ### Cohérence graphique
 
-- Définir une charte de styles globale dans Elementor (Réglages du site : couleurs, typographies) plutôt que de régler chaque élément manuellement page par page
+- Traduire la charte graphique en **variables** (couleurs, polices) et en **classes globales** (titres, boutons, cartes…) avec l'éditeur V4 d'Elementor, plutôt que de régler chaque élément manuellement page par page (voir [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/))
 - Réutiliser des blocs/templates Elementor pour les éléments récurrents (en-tête, pied de page, blocs d'appel à l'action)
 
 ### Performance

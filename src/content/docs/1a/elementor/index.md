@@ -13,7 +13,7 @@ Cette partie vous amène de la découverte de l'outil jusqu'à la construction d
 
 | Page | Ce que vous y apprenez |
 |---|---|
-| [Bases d'Elementor](/cours/1a/elementor/bases-elementor/) | Installer Elementor et son thème, repérer les éléments de l'interface (conteneurs, widgets, onglets), régler les couleurs et polices du site. Se termine par un exercice. |
+| [Bases d'Elementor](/cours/1a/elementor/bases-elementor/) | Installer Elementor et son thème, repérer les éléments de l'interface (conteneurs, widgets, onglets). Se termine par un exercice. |
 | [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/) | Comprendre le nouvel éditeur V4 : conteneurs, classes, variables, états, responsive. C'est la page de référence pour tout ce qui concerne le style. |
 | [Exemple de création pour une zone hero](/cours/1a/elementor/exemple-zone-hero/) | Mettre en pratique la V4 pas à pas : construire le grand bandeau d'une page d'accueil, avec image de fond, texte, boutons et version mobile. |
 | [Exemple de création pour un en-tête](/cours/1a/elementor/exemple-en-tete/) | Construire un en-tête en 1/4 – 3/4 : le logo à gauche, le menu à droite, des liens avec un état au survol, et la version mobile. |

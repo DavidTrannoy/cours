@@ -4,7 +4,7 @@ sidebar:
   order: 1
 ---
 
-Elementor est un des  **"page builder"** les plus utilisés sur WordPress : il permet de composer visuellement une page par glisser-déposer, avec beaucoup plus de liberté de mise en page que l'éditeur natif (Gutenberg). Avant de construire vos propres pages, il faut comprendre comment il s'installe et comment son interface est organisée.
+Elementor est l'un des **page builders** les plus utilisés sur WordPress : il permet de composer visuellement une page par glisser-déposer, avec beaucoup plus de liberté de mise en page que l'éditeur natif (Gutenberg). Avant de construire vos propres pages, il faut comprendre comment il s'installe et comment son interface est organisée.
 
 ## 1. Un thème + une extension
 
@@ -63,17 +63,7 @@ Il bascule vers l'éditeur visuel d'Elementor, avec son panneau de widgets à ga
 Une fois une page composée avec Elementor, il est déconseillé de revenir à l'éditeur classique : la mise en page ne serait pas correctement conservée.
 :::
 
-## 5. Les réglages globaux du site
-
-L'icône ⚙️ en haut du panneau ouvre les **réglages du site** : couleurs globales, polices, styles par défaut des titres, boutons, images... C'est ici que se définit la **charte graphique** réutilisée automatiquement sur toutes vos pages.
-
-![Panneau des réglages du site : couleurs globales, polices globales, styles du thème](../../../../assets/s1/elementor/008-menu-elementor-settings.png)
-
-:::tip[Toujours passer par le global]
-Définissez vos couleurs et polices ici plutôt qu'en réglant chaque widget individuellement : un changement global se répercute alors partout, sans tout reprendre à la main.
-:::
-
-## 6. L'architecture d'une page : conteneurs, colonnes, widgets
+## 5. L'architecture d'une page : conteneurs, colonnes, widgets
 
 Une page Elementor s'organise selon une hiérarchie à trois niveaux :
 
@@ -109,7 +99,7 @@ Conteneur > Colonne > Widget. C'est la structure que vous manipulerez sur toutes
 Pour faciliter l'intégration "responsive" (mobile), il est préférable de créer une zone avec 2 colonnes, puis d'en supprimer une pour créer une zone d'une seule colonne, mais avec des marges sur mobile.
 :::
 
-## 7. Personnaliser un widget : Contenu, Style, Avancé
+## 6. Personnaliser un widget : Contenu, Style, Avancé
 
 Chaque widget déposé dans une colonne s'édite via un panneau à trois onglets, identique dans son principe à ceux des conteneurs et colonnes :
 
@@ -129,7 +119,7 @@ Chaque widget déposé dans une colonne s'édite via un panneau à trois onglets
 Pour n'importe quel élément (conteneur, colonne ou widget), le contenu se règle dans **Contenu**, l'apparence dans **Style**, et tout le reste (espacements fins, effets, comportement responsive) dans **Avancé**.
 :::
 
-## 8. Le "box model" : marges internes et externes
+## 7. Le "box model" : marges internes et externes
 
 Comme en CSS, chaque élément Elementor est entouré de marges qui contrôlent son espacement :
 
@@ -146,7 +136,7 @@ Ces marges se règlent dans l'onglet **Avancé**, avec un réglage indépendant 
 Cliquez sur le maillon à droite des 4 champs pour lier les valeurs entre elles : une seule saisie s'applique alors aux 4 côtés en même temps. Pratique pour un espacement uniforme.
 :::
 
-## 9. Se repérer dans sa page : le Navigateur
+## 8. Se repérer dans sa page : le Navigateur
 
 En bas du panneau de gauche, une série d'icônes donne accès à des outils transversaux, dont le **Navigateur** (icône empilée) :
 
@@ -160,13 +150,12 @@ Le Navigateur affiche l'arborescence complète de la page : conteneurs, colonnes
 - Elementor = thème neutre (Hello Elementor) + extension (Elementor Website Builder)
 - Structure d'une page : **Conteneur > Colonne > Widget**
 - Chaque élément se règle en 3 onglets : **Contenu, Style, Avancé**
-- Les couleurs et polices se définissent une fois pour toutes dans les **réglages globaux du site**
 - Le **Navigateur** est votre meilleur allié pour se repérer dans une page complexe
 :::
 
 ---
 
-## 10. MISE EN PRATIQUE
+## 9. MISE EN PRATIQUE
 
 ### Exercice
 
