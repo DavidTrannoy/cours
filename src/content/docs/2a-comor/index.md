@@ -6,7 +6,7 @@ sidebar:
   order: 0
 ---
 
-Ce semestre, vous allez réaliser **votre portfolio professionnel** avec WordPress et Elementor, sur votre propre hébergement. Le projet est présenté dès la première séance, pour que vous puissiez l'anticiper. Deux séances vous permettent ensuite de reprendre les bases d'Elementor sur un exercice complet.
+Ce semestre, vous allez réaliser **votre portfolio professionnel** avec WordPress et Elementor, sur votre propre hébergement. Le projet est présenté dès la première séance, pour que vous puissiez l'anticiper. Les trois séances suivantes vous permettent de reprendre les bases d'Elementor sur un exercice complet : une page pour un monument, avec son formulaire de billetterie.
 
 ## Le déroulé
 
@@ -35,7 +35,7 @@ Trois travaux sont notés :
 
 1. la **page monument**, à l'issue de la séance 3 ;
 2. le **formulaire de billetterie** de la page monument, qui envoie un e-mail de pré-réservation, à l'issue de la séance 4. Vous rendez la **capture d'écran du score Mail Tester** de cet e-mail **avant la fin de la séance** (pas de score minimum) ;
-3. le **portfolio**, à la fin du semestre.
+3. le **portfolio**, à la fin de la séance 9.
 
 Les adresses de vos travaux se déposent dans le tableur de suivi (lien dans [Ressources & contact](/cours/2a-comor/ressources/)).
 
