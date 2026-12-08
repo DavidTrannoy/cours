@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 846" width="830" height="846" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+<rect width="830" height="846" rx="14" fill="#fff" stroke="#d9dee3"/>
+<text x="20" y="34" font-size="19" font-weight="700" fill="#33414f">Gabarit 2 · Projets d&#x27;abord</text>
+<rect x="20" y="48" width="600" height="22" rx="6" fill="#e9ecef" stroke="#adb5bd"/>
+<circle cx="34" cy="59" r="4" fill="#adb5bd"/><circle cx="48" cy="59" r="4" fill="#adb5bd"/><circle cx="62" cy="59" r="4" fill="#adb5bd"/>
+<g transform="translate(0 70)">
+<rect x="20" y="0" width="600" height="746" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/>
+<rect x="20" y="0" width="600" height="52" rx="0" fill="#fff"/>
+<line x1="20" y1="52" x2="620" y2="52" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="50" y="32" font-size="16" font-weight="700" fill="#212529" text-anchor="start">Prénom Nom</text>
+<text x="517.6" y="31" font-size="13" font-weight="400" fill="#212529" text-anchor="start">Contact</text>
+<text x="438.0" y="31" font-size="13" font-weight="400" fill="#212529" text-anchor="start">À propos</text>
+<text x="365.6" y="31" font-size="13" font-weight="400" fill="#212529" text-anchor="start">Projets</text>
+<rect x="20" y="52" width="600" height="120" rx="0" fill="#fff"/>
+<line x1="20" y1="172" x2="620" y2="172" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="320.0" y="107" font-size="18" font-weight="700" fill="#212529" text-anchor="middle">Prénom Nom, chargé de communication visuelle</text>
+<rect x="190" y="127" width="260" height="5" rx="2" fill="#ced4da"/>
+<rect x="20" y="172" width="600" height="390" rx="0" fill="#fff"/>
+<line x1="20" y1="562" x2="620" y2="562" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<rect x="50.0" y="202" width="170.0" height="105" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M50.0 202L220.0 307M220.0 202L50.0 307" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="108.2" y="243.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="135.0" y="258.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Projet</text>
+<text x="50.0" y="326" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Titre · catégorie</text>
+<rect x="235.0" y="202" width="170.0" height="105" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M235.0 202L405.0 307M405.0 202L235.0 307" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="293.2" y="243.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="320.0" y="258.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Projet</text>
+<text x="235.0" y="326" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Titre · catégorie</text>
+<rect x="420.0" y="202" width="170.0" height="105" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M420.0 202L590.0 307M590.0 202L420.0 307" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="478.2" y="243.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="505.0" y="258.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Projet</text>
+<text x="420.0" y="326" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Titre · catégorie</text>
+<rect x="50.0" y="352" width="170.0" height="105" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M50.0 352L220.0 457M220.0 352L50.0 457" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="108.2" y="393.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="135.0" y="408.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Projet</text>
+<text x="50.0" y="476" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Titre · catégorie</text>
+<rect x="235.0" y="352" width="170.0" height="105" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M235.0 352L405.0 457M405.0 352L235.0 457" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="293.2" y="393.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="320.0" y="408.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Projet</text>
+<text x="235.0" y="476" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Titre · catégorie</text>
+<rect x="420.0" y="352" width="170.0" height="105" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M420.0 352L590.0 457M590.0 352L420.0 457" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="478.2" y="393.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="505.0" y="408.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Projet</text>
+<text x="420.0" y="476" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Titre · catégorie</text>
+<rect x="240.0" y="507" width="160" height="28" rx="4" fill="#fff" stroke="#6c757d" stroke-width="1.5"/>
+<text x="320.0" y="525" font-size="12" font-weight="600" fill="#212529" text-anchor="middle">Voir tous les projets</text>
+<rect x="20" y="562" width="600" height="120" rx="0" fill="#f1f3f5"/>
+<line x1="20" y1="682" x2="620" y2="682" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<rect x="50" y="582" width="80" height="80" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M50 582L130 662M130 582L50 662" stroke="#adb5bd" stroke-width="1.2"/>
+<text x="150" y="607" font-size="15" font-weight="700" fill="#212529" text-anchor="start">En quelques mots</text>
+<rect x="150" y="620" width="300" height="5" rx="2" fill="#ced4da"/>
+<rect x="150" y="631" width="180.0" height="5" rx="2" fill="#ced4da"/>
+<text x="150" y="658" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Mon parcours →</text>
+<rect x="20" y="682" width="600" height="64" rx="0" fill="#495057"/>
+<line x1="20" y1="746" x2="620" y2="746" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="50" y="712" font-size="13" font-weight="700" fill="#fff" text-anchor="start">Prénom Nom</text>
+<rect x="50" y="722" width="120" height="5" rx="2" fill="#868e96"/>
+<text x="590" y="712" font-size="12" font-weight="400" fill="#dee2e6" text-anchor="end">LinkedIn · Contact · Mentions légales</text>
+<rect x="20" y="0" width="600" height="746" fill="none" stroke="#adb5bd" stroke-width="1.5"/>
+</g>
+<path d="M638 76v40" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="101.0" font-size="14" font-weight="600" fill="#33414f">En-tête</text>
+<path d="M638 128v108" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="187.0" font-size="14" font-weight="600" fill="#33414f">Accroche courte</text>
+<path d="M638 248v378" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="442.0" font-size="14" font-weight="600" fill="#33414f">Grille de projets</text>
+<path d="M638 638v108" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="697.0" font-size="14" font-weight="600" fill="#33414f">À propos en bref</text>
+<path d="M638 758v52" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="789.0" font-size="14" font-weight="600" fill="#33414f">Pied de page</text>
+
+</svg>

@@ -14,6 +14,10 @@ Les fiches de cette rubrique ne suivent pas un ordre de séance : elles sont fai
 - [Activation de l'offre](/cours/boite-a-outils/hebergement-infomaniak/activation/) : activer l'hébergement et le nom de domaine
 - [Installation de WordPress](/cours/boite-a-outils/hebergement-infomaniak/installation-wordpress/) : installer WordPress sur votre hébergement
 
+## Conception
+
+- [Le wireframe](/cours/boite-a-outils/conception/wireframe/) : dessiner le plan détaillé d'une page, avec cinq gabarits de page d'accueil
+
 ## Mise en page & Elementor
 
 - [Construire une page en lignes](/cours/boite-a-outils/mise-en-page/construire-une-page/) : la notion de layout, et le duo section pleine largeur + conteneur centré de 1500 px

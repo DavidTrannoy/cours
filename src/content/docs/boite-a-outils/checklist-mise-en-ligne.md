@@ -3,7 +3,7 @@ title: Checklist de mise en ligne
 description: "Les vérifications à faire avant de publier un site : les indispensables, puis les bonnes pratiques d'un projet professionnel."
 sidebar:
   label: Checklist de mise en ligne
-  order: 4
+  order: 5
 ---
 
 Avant d'annoncer qu'un site est terminé, on le vérifie point par point. Un lien mort, une faute ou un formulaire qui ne part pas suffisent à donner une impression de travail bâclé, même si le reste est réussi.

@@ -92,7 +92,7 @@ Il se renseigne dans la **médiathèque** de WordPress (champ **Texte alternatif
 - Une image **purement décorative** n'a pas besoin de texte alternatif : laissez le champ vide.
 
 :::note[Les images d'arrière-plan]
-Une image placée en arrière-plan d'une section n'a pas de texte alternatif : réservez-la aux images d'ambiance, et faites porter l'information par le texte (voir l'[exemple de la zone hero](/cours/1a/elementor/exemple-zone-hero/)).
+Une image placée en arrière-plan d'une section n'a pas de texte alternatif : réservez-la aux images d'ambiance, et faites porter l'information par le texte : un titre qui dit de quoi parle la section. Si l'image est elle-même une information (un produit, un plan, un schéma), placez-la avec un élément **Image**, qui a un texte alternatif.
 :::
 
 ## 7. Les droits

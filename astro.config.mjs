@@ -70,9 +70,14 @@ export default defineConfig({
 					items: [{ autogenerate: { directory: '1a' } }],
 				},
 				{
-					label: '2A · Portfolio pro',
+					label: '2A · S3 PUB',
 					collapsed: true,
 					items: [{ autogenerate: { directory: '2a-portfolio' } }],
+				},
+				{
+					label: '2A · S4 COMOR',
+					collapsed: true,
+					items: [{ autogenerate: { directory: '2a-comor' } }],
 				},
 				{
 					label: '2A · Projet tutoré',

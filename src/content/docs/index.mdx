@@ -6,14 +6,19 @@ hero:
   title: Créer, publier, faire vivre un site web
   tagline: Supports de cours web du BUT Information-Communication — WordPress, Elementor, référencement et gestion de projet.
   image:
-    file: ../../assets/logos/logo-infocom.png
+    light: ../../assets/logos/logo-infocom.svg
+    dark: ../../assets/logos/logo-infocom-blanc.svg
     alt: Logo Info-Com
   actions:
     - text: Je suis en 1re année
       link: /cours/1a/
       icon: right-arrow
-    - text: Je suis en 2e année
+    - text: 2e année · PUB
       link: /cours/2a-portfolio/
+      icon: right-arrow
+      variant: secondary
+    - text: 2e année · COMOR
+      link: /cours/2a-comor/
       icon: right-arrow
       variant: secondary
 ---
@@ -29,9 +34,14 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 		href="/cours/1a/"
 	/>
 	<LinkCard
-		title="2A · Portfolio pro"
-		description="Concevoir, rédiger et réaliser votre portfolio professionnel en autonomie, phase par phase."
+		title="2A · S3 PUB"
+		description="Parcours Publicité : concevoir, rédiger et réaliser votre portfolio professionnel en autonomie, phase par phase."
 		href="/cours/2a-portfolio/"
+	/>
+	<LinkCard
+		title="2A · S4 COMOR"
+		description="Parcours Communication des organisations : une page complète pour un monument, puis votre portfolio professionnel."
+		href="/cours/2a-comor/"
 	/>
 	<LinkCard
 		title="2A · Projet tutoré"
@@ -40,7 +50,7 @@ import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
 	/>
 	<LinkCard
 		title="Boîte à outils"
-		description="Fiches de référence à consulter à tout moment : construire une page, hébergement Infomaniak…"
+		description="Fiches de référence à consulter à tout moment : hébergement, mise en page, responsive, images, SEO, mentions légales…"
 		href="/cours/boite-a-outils/"
 	/>
 </CardGrid>

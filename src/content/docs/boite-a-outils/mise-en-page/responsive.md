@@ -82,8 +82,8 @@ Sur un écran étroit et haut, une image de fond panoramique est fortement recad
 
 Sur un téléphone, les liens du menu ne tiennent pas sur une ligne : ils sont remplacés par un bouton **☰** (le menu « hamburger ») qui ouvre la liste des pages.
 
-- En **1re année**, on utilise le bouton ☰ du widget **Menu de navigation** d'UAE : voir l'[exemple de création pour un en-tête](/cours/1a/elementor/exemple-en-tete/#8-adapter-au-mobile).
-- En **2e année**, l'extension **Responsive Menu** donne un menu plus abouti : voir [Responsive & performance](/cours/2a-portfolio/realisation/responsive-performance/#menu-responsive).
+- **La solution simple** : le bouton ☰ du widget **Menu de navigation** d'UAE. Dans son onglet **Contenu**, réglez le **Point de rupture** sur **Mobile** : sous 767 px, les liens sont remplacés par le bouton. Réglez aussi l'alignement du bouton et la couleur de l'icône (voir [En-tête, pied de page & menus](/cours/boite-a-outils/mise-en-page/en-tete-pied-menus/)).
+- **La solution plus aboutie** : l'extension gratuite **Responsive Menu**, qui génère un menu pensé pour les petits écrans (panneau qui glisse, sous-menus dépliables, grande zone de clic). Elle demande plus de réglages, mais donne un résultat plus professionnel.
 
 ## 6. Tester
 

@@ -55,7 +55,7 @@ Deux options proposées par défaut : **Divi** (éditeur visuel, plutôt pour d�
 ![Choix du thème](../../../../assets/s1/install-wp-infomaniak/step-09.png)
 
 :::tip[Peu importe ce thème : il sera remplacé]
-Choisissez l'un ou l'autre, sans le personnaliser : dès la première connexion, vous le remplacerez par **Hello Elementor**, le thème utilisé dans ce cours (voir [Bases d'Elementor](/cours/1a/elementor/bases-elementor/#2-installer-le-thème-hello-elementor)).
+Choisissez l'un ou l'autre, sans le personnaliser : dès la première connexion, vous le remplacerez par **Hello Elementor**, le thème utilisé dans ce cours : **Apparence > Thèmes > Ajouter un thème**, recherchez *Hello Elementor*, puis **Installer** et **Activer**.
 :::
 
 ## 7. Extensions Premium (facultatif)

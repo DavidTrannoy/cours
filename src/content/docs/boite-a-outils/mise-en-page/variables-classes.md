@@ -10,7 +10,7 @@ sidebar:
 
 Une charte graphique, c'est quelques couleurs et deux polices, utilisées partout sur le site. Avec l'éditeur V4 d'Elementor, on les **définit une seule fois**, puis on les **réutilise**. Si la charte change, on modifie une valeur, et tout le site suit.
 
-Cette fiche donne l'essentiel. Le détail de chaque réglage est dans la page [Mise en page avec Elementor V4](/cours/1a/elementor/mise-en-page-elementor/#6-les-classes).
+Cette fiche donne l'essentiel pour une charte simple : quelques variables, quelques classes, et l'état de survol.
 
 ## 1. Trois niveaux
 
@@ -96,7 +96,13 @@ Une classe peut changer d'apparence quand la souris la survole :
 
 Pour un changement en douceur, réglez une **Transition** dans la section **Effets**.
 
-## 5. Enregistrer sans rien perdre
+## 5. Et les widgets classiques ?
+
+Les widgets des extensions (UAE, Essential Addons…) sont des widgets **classiques** : ils n'ont pas de champ **Classes**, et n'utilisent pas les variables V4. Ils utilisent les **couleurs globales** et la **typographie globale** d'Elementor (menu Elementor > **Réglages du site**), que l'on choisit avec l'icône en forme de globe à côté de chaque champ.
+
+Si vous utilisez des widgets classiques, recréez-y vos couleurs et vos polices avec **les mêmes valeurs** que vos variables. Ces deux réglages ne sont pas reliés : un changement de charte se fait aux deux endroits.
+
+## 6. Enregistrer sans rien perdre
 
 - Une **variable** est enregistrée dès que vous cliquez sur **Save**.
 - Une **classe globale** n'est enregistrée qu'au moment où vous **publiez** la page (ou cliquez sur **Mettre à jour**). **Enregistrer le brouillon** (Ctrl+S) ne suffit pas : si vous quittez l'éditeur avant de publier, la classe est perdue.

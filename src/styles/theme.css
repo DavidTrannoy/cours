@@ -81,19 +81,20 @@
 /* ---------- Seuil de la barre latérale : 1500 px ----------
    Starlight réserve la place de la barre latérale dès 800 px ;
    on l'annule entre 800 et 1500 px, où le menu est un tiroir. */
+/* :root:root renforce la priorité : la règle de Starlight (même poids) est chargée après celle-ci. */
 @media (min-width: 50em) and (max-width: 93.74rem) {
-	:root[data-has-sidebar] {
+	:root:root[data-has-sidebar] {
 		--sl-content-inline-start: 0rem;
 	}
 }
 @media (min-width: 93.75rem) {
-	:root[data-has-sidebar] {
+	:root:root[data-has-sidebar] {
 		--sl-content-inline-start: var(--sl-sidebar-width);
 	}
 }
 /* Entre 1150 et 1500 px (sommaire à droite, menu en tiroir) : on centre la colonne de texte. */
 @media (min-width: 72rem) and (max-width: 93.74rem) {
-	:root[data-has-sidebar][data-has-toc] .main-pane {
+	:root:root[data-has-sidebar][data-has-toc] .main-pane {
 		--sl-content-margin-inline: auto;
 	}
 }
@@ -208,6 +209,33 @@ h1#_top {
 .card {
 	border-radius: 0.75rem;
 }
+
+/* ---------- Boutons (accueil et LinkButton) : un état de survol visible ---------- */
+.sl-link-button {
+	transition: background-color 0.2s, border-color 0.2s, color 0.2s, transform 0.2s;
+}
+.sl-link-button.primary:hover {
+	background-color: color-mix(in srgb, var(--sl-color-accent) 82%, black);
+	border-color: color-mix(in srgb, var(--sl-color-accent) 82%, black);
+}
+.sl-link-button.secondary:hover {
+	border-color: var(--sl-color-accent);
+	color: var(--sl-color-accent);
+}
+.sl-link-button:hover {
+	transform: translateY(-2px);
+}
+.sl-link-button:focus-visible {
+	outline: 2px solid var(--sl-color-accent);
+	outline-offset: 3px;
+}
+@media (prefers-reduced-motion: reduce) {
+	.sl-link-button,
+	.sl-link-button:hover {
+		transition: none;
+		transform: none;
+	}
+}
 [data-has-hero] .hero > img,
 [data-has-hero] .hero img {
 	max-width: min(9rem, 40vw);
@@ -236,13 +264,14 @@ h1#_top {
 	background: var(--sl-color-gray-6);
 }
 .sl-markdown-content .task-label {
-	display: flex;
-	gap: 0.6rem;
-	align-items: baseline;
+	display: block;
+	/* Retrait suspendu : les lignes suivantes s'alignent sur le texte, pas sous la case. */
+	padding-inline-start: 1.65rem;
 	cursor: pointer;
 }
 .sl-markdown-content .task-list-item input[type='checkbox'] {
-	flex: none;
+	margin: 0 0.35rem 0 -1.65rem;
+	vertical-align: baseline;
 	width: 1.05rem;
 	height: 1.05rem;
 	accent-color: var(--sl-color-accent);

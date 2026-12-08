@@ -11,8 +11,6 @@ sidebar:
 
 L'en-tête et le pied de page sont les deux zones **communes à toutes les pages** du site. On les construit une seule fois, et elles s'affichent partout. Le menu, lui, se prépare dans WordPress, puis s'affiche dans l'en-tête.
 
-Cette fiche donne la méthode en bref. Pour le pas-à-pas complet, voir la page [Menus, thèmes & widgets](/cours/1a/elementor/menus-themes-widgets/) et les exemples de création d'un [en-tête](/cours/1a/elementor/exemple-en-tete/) et d'un [pied de page](/cours/1a/elementor/exemple-pied-de-page/).
-
 ## 1. Trois zones par page
 
 ![Haut de page, zone principale et pied de page sur un site existant](../../../../assets/s1/menus-uae/06-header-footer-zones.png)
@@ -79,7 +77,7 @@ Le pied de page suit le même principe : une ou deux lignes, chacune faite d'une
 | **Pied de page** (balise **Footer**) | Le nom du site, le second menu (widget **Menu de navigation**), les crédits sur leur propre ligne |
 
 :::note[Ce que le pied de page doit contenir]
-Un lien vers la page **mentions légales** est obligatoire sur un site public. Dans la SAÉ de 1re année, le pied de page contient aussi la mention imposée (voir [Réalisation](/cours/1a/sae/realisation/#points-de-vigilance)).
+Un lien vers la page **mentions légales** est obligatoire sur un site public (voir [Mentions légales & RGPD](/cours/boite-a-outils/contenus/mentions-legales-rgpd/)). Pour un exercice, ajoutez la mention demandée dans les consignes.
 :::
 
 ## 6. Sur mobile
@@ -87,7 +85,7 @@ Un lien vers la page **mentions légales** est obligatoire sur un site public. D
 - Dans l'en-tête, le bouton **☰** remplace les liens sous le point de rupture choisi. Vérifiez qu'il s'ouvre, se ferme et mène aux bonnes pages.
 - Dans le pied de page, passez la **Direction** des conteneurs en **colonne** pour empiler les éléments.
 
-Le détail des réglages est dans la fiche [Le responsive](/cours/boite-a-outils/mise-en-page/responsive/#5-le-menu-sur-mobile). En 2e année, on remplace le menu ☰ d'UAE par l'extension **Responsive Menu**, plus aboutie.
+Le détail des réglages est dans la fiche [Le responsive](/cours/boite-a-outils/mise-en-page/responsive/#5-le-menu-sur-mobile).
 
 ## À retenir
 

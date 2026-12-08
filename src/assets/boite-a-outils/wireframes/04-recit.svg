@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 830 946" width="830" height="946" font-family="'Segoe UI', Roboto, Arial, sans-serif">
+<rect width="830" height="946" rx="14" fill="#fff" stroke="#d9dee3"/>
+<text x="20" y="34" font-size="19" font-weight="700" fill="#33414f">Gabarit 4 · Récit</text>
+<rect x="20" y="48" width="600" height="22" rx="6" fill="#e9ecef" stroke="#adb5bd"/>
+<circle cx="34" cy="59" r="4" fill="#adb5bd"/><circle cx="48" cy="59" r="4" fill="#adb5bd"/><circle cx="62" cy="59" r="4" fill="#adb5bd"/>
+<g transform="translate(0 70)">
+<rect x="20" y="0" width="600" height="846" fill="#fff" stroke="#adb5bd" stroke-width="1.5"/>
+<rect x="20" y="0" width="600" height="52" rx="0" fill="#fff"/>
+<line x1="20" y1="52" x2="620" y2="52" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="50" y="32" font-size="16" font-weight="700" fill="#212529" text-anchor="start">Prénom Nom</text>
+<text x="517.6" y="31" font-size="13" font-weight="400" fill="#212529" text-anchor="start">Contact</text>
+<text x="438.0" y="31" font-size="13" font-weight="400" fill="#212529" text-anchor="start">À propos</text>
+<text x="365.6" y="31" font-size="13" font-weight="400" fill="#212529" text-anchor="start">Projets</text>
+<rect x="20" y="52" width="600" height="170" rx="0" fill="#fff"/>
+<line x1="20" y1="222" x2="620" y2="222" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="320.0" y="112" font-size="22" font-weight="700" fill="#212529" text-anchor="middle">Mon parcours, de la fac au terrain</text>
+<rect x="170" y="132" width="300" height="5" rx="2" fill="#ced4da"/>
+<rect x="170" y="143" width="180.0" height="5" rx="2" fill="#ced4da"/>
+<text x="320.0" y="192" font-size="22" font-weight="400" fill="#6c757d" text-anchor="middle">↓</text>
+<rect x="20" y="222" width="600" height="165" rx="0" fill="#fff"/>
+<line x1="20" y1="387" x2="620" y2="387" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<rect x="50" y="247" width="250.0" height="115" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M50 247L300.0 362M300.0 247L50 362" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="148.2" y="293.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="175.0" y="308.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Visuel</text>
+<text x="340.0" y="270" font-size="12" font-weight="700" fill="#6c757d" text-anchor="start">01</text>
+<text x="340.0" y="294" font-size="16" font-weight="700" fill="#212529" text-anchor="start">Les débuts</text>
+<rect x="340.0" y="310" width="250.0" height="5" rx="2" fill="#ced4da"/>
+<rect x="340.0" y="321" width="250.0" height="5" rx="2" fill="#ced4da"/>
+<rect x="340.0" y="332" width="150.0" height="5" rx="2" fill="#ced4da"/>
+<text x="340.0" y="358" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Voir le projet →</text>
+<rect x="20" y="387" width="600" height="165" rx="0" fill="#f1f3f5"/>
+<line x1="20" y1="552" x2="620" y2="552" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<rect x="340.0" y="412" width="250.0" height="115" rx="3" fill="#e9ecef" stroke="#adb5bd" stroke-width="1.5"/>
+<path d="M340.0 412L590.0 527M590.0 412L340.0 527" stroke="#adb5bd" stroke-width="1.2"/>
+<rect x="438.2" y="458.5" width="53.599999999999994" height="22" rx="0" fill="#e9ecef"/>
+<text x="465.0" y="473.5" font-size="12" font-weight="600" fill="#6c757d" text-anchor="middle">Visuel</text>
+<text x="50" y="435" font-size="12" font-weight="700" fill="#6c757d" text-anchor="start">02</text>
+<text x="50" y="459" font-size="16" font-weight="700" fill="#212529" text-anchor="start">Le stage qui a tout changé</text>
+<rect x="50" y="475" width="250.0" height="5" rx="2" fill="#ced4da"/>
+<rect x="50" y="486" width="250.0" height="5" rx="2" fill="#ced4da"/>
+<rect x="50" y="497" width="150.0" height="5" rx="2" fill="#ced4da"/>
+<text x="50" y="523" font-size="12" font-weight="600" fill="#212529" text-anchor="start">Voir le projet →</text>
+<rect x="20" y="552" width="600" height="100" rx="0" fill="#fff"/>
+<line x1="20" y1="652" x2="620" y2="652" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="320.0" y="600" font-size="17" font-weight="600" fill="#212529" text-anchor="middle" font-style="italic">« Une phrase qui résume votre démarche. »</text>
+<rect x="270.0" y="616" width="100" height="5" rx="2" fill="#ced4da"/>
+<rect x="20" y="652" width="600" height="130" rx="0" fill="#dee2e6"/>
+<line x1="20" y1="782" x2="620" y2="782" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="320.0" y="694" font-size="16" font-weight="700" fill="#212529" text-anchor="middle">03 · Aujourd&#x27;hui</text>
+<rect x="180" y="708" width="280" height="5" rx="2" fill="#ced4da"/>
+<rect x="180" y="719" width="168.0" height="5" rx="2" fill="#ced4da"/>
+<rect x="255.0" y="737" width="130" height="28" rx="4" fill="#6c757d" stroke="#6c757d" stroke-width="1.5"/>
+<text x="320.0" y="755" font-size="12" font-weight="600" fill="#fff" text-anchor="middle">Me contacter</text>
+<rect x="20" y="782" width="600" height="64" rx="0" fill="#495057"/>
+<line x1="20" y1="846" x2="620" y2="846" stroke="#adb5bd" stroke-dasharray="4 4"/>
+<text x="50" y="812" font-size="13" font-weight="700" fill="#fff" text-anchor="start">Prénom Nom</text>
+<rect x="50" y="822" width="120" height="5" rx="2" fill="#868e96"/>
+<text x="590" y="812" font-size="12" font-weight="400" fill="#dee2e6" text-anchor="end">LinkedIn · Contact · Mentions légales</text>
+<rect x="20" y="0" width="600" height="846" fill="none" stroke="#adb5bd" stroke-width="1.5"/>
+</g>
+<path d="M638 76v40" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="101.0" font-size="14" font-weight="600" fill="#33414f">En-tête</text>
+<path d="M638 128v158" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="212.0" font-size="14" font-weight="600" fill="#33414f">Introduction</text>
+<path d="M638 298v153" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="379.5" font-size="14" font-weight="600" fill="#33414f">Chapitre 1</text>
+<path d="M638 463v153" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="544.5" font-size="14" font-weight="600" fill="#33414f">Chapitre 2</text>
+<path d="M638 628v88" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="677.0" font-size="14" font-weight="600" fill="#33414f">Citation</text>
+<path d="M638 728v118" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="792.0" font-size="14" font-weight="600" fill="#33414f">Aujourd&#x27;hui + contact</text>
+<path d="M638 858v52" stroke="#6c757d" stroke-width="2"/>
+<text x="648" y="889.0" font-size="14" font-weight="600" fill="#33414f">Pied de page</text>
+
+</svg>

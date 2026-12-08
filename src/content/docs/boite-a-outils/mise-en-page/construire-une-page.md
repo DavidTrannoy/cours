@@ -23,7 +23,7 @@ Chaque ligne est **homogène** :
 - elle a **sa propre structure** à l'intérieur (une colonne, deux colonnes, une grille…).
 
 :::tip[Le rythme de la page]
-Changer de ligne, c'est souvent changer de fond : blanc, puis image, puis gris clair, puis couleur… Cette alternance donne du rythme et aide le visiteur à comprendre qu'il passe à une autre idée (voir [Aérer et rythmer la page](/cours/1a/sae/structure/#aérer-et-rythmer-la-page)).
+Changer de ligne, c'est souvent changer de fond : blanc, puis image, puis gris clair, puis couleur… Cette alternance donne du rythme et aide le visiteur à comprendre qu'il passe à une autre idée.
 :::
 
 ## 2. Une ligne = une section + un conteneur
@@ -68,7 +68,7 @@ Pour chaque ligne de la page :
 3. **Le contenu** : placez vos titres, textes, images et boutons **dans le conteneur**, jamais directement dans la section.
 
 :::note[Le pas-à-pas complet]
-La création de la classe `conteneur` et le réglage d'une section avec image de fond sont détaillés dans l'[exemple de création pour une zone hero](/cours/1a/elementor/exemple-zone-hero/#3-la-structure--deux-conteneurs-imbriqués). L'[en-tête](/cours/1a/elementor/exemple-en-tete/) et le [pied de page](/cours/1a/elementor/exemple-pied-de-page/) suivent exactement le même principe.
+La création de la classe `conteneur` est détaillée dans la fiche [Variables & classes](/cours/boite-a-outils/mise-en-page/variables-classes/). L'en-tête et le pied de page suivent exactement le même principe (voir [En-tête, pied de page & menus](/cours/boite-a-outils/mise-en-page/en-tete-pied-menus/)).
 :::
 
 ## À retenir

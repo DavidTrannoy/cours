@@ -13,7 +13,7 @@ Dès qu'un site est **public**, quelques obligations légales s'appliquent, mêm
 3. le **consentement aux cookies**, seulement si le site utilise des cookies de suivi.
 
 :::note[Les sites d'exercice]
-Les sites d'exercice et de SAÉ ne sont pas indexés et ne sont pas de vrais sites publics. Ils portent seulement la mention pédagogique demandée (voir [Réalisation](/cours/1a/sae/realisation/#points-de-vigilance)). Cette fiche concerne les sites réels, comme votre portfolio.
+Les sites d'exercice et de SAÉ ne sont pas indexés et ne sont pas de vrais sites publics. Ils portent seulement la mention pédagogique demandée dans les consignes de l'exercice. Cette fiche concerne les sites réels, comme votre portfolio.
 :::
 
 ## 1. La page mentions légales

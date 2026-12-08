@@ -1,8 +1,6 @@
 ---
 title: SEO de base
 description: "Les réglages de référencement naturel à faire sur chaque page d'un site WordPress : titre, méta description, titres, adresse, images, liens et indexation."
-prerequis:
-- "[Rédaction](/cours/1a/sae/redaction/) : choisir ses mots-clés"
 sidebar:
   label: SEO de base
   order: 2
@@ -10,7 +8,7 @@ sidebar:
 
 Le **SEO** (*Search Engine Optimization*, ou **référencement naturel**) regroupe tout ce qui aide une page à apparaître, gratuitement, dans les résultats des moteurs de recherche.
 
-Les moteurs de recherche **parcourent** les sites (le *crawl*), **enregistrent** leurs pages (l'*indexation*), puis les **classent** pour chaque recherche. Cette fiche liste les réglages à faire sur chaque page pour qu'elle soit bien comprise et bien présentée. La stratégie (choisir ses mots-clés, rédiger pour convaincre) est détaillée dans la page [Rédaction](/cours/1a/sae/redaction/).
+Les moteurs de recherche **parcourent** les sites (le *crawl*), **enregistrent** leurs pages (l'*indexation*), puis les **classent** pour chaque recherche. Cette fiche liste les réglages à faire sur chaque page pour qu'elle soit bien comprise et bien présentée.
 
 ## 1. Une page, un sujet, un mot-clé
 
@@ -21,6 +19,12 @@ Chaque page répond à **une** intention de recherche et cible **un mot-clé pri
 | Accueil d'un portfolio | *graphiste Besançon* |
 | Page d'un projet | *identité visuelle festival* |
 | Page « À propos » | *parcours BUT Information-Communication* |
+
+Pour choisir ce mot-clé :
+
+- partez des mots que votre visiteur taperait dans Google, pas de votre jargon ;
+- préférez une expression précise de 3 mots ou plus (*identité visuelle festival* plutôt que *graphisme*) : moins de concurrence, et des visiteurs qui cherchent exactement ce que vous proposez ;
+- vérifiez qu'il est réellement recherché, en tapant le début de l'expression dans Google : ses suggestions montrent ce que les internautes cherchent.
 
 Ce mot-clé se retrouve ensuite aux emplacements que les moteurs lisent en priorité : les sections 2 à 5 de cette fiche.
 
@@ -63,7 +67,7 @@ L'adresse doit être **courte**, **lisible** et contenir le mot-clé.
 | `monsite.fr/?page_id=123` | `monsite.fr/identite-visuelle-festival/` |
 | `monsite.fr/mon-projet-de-refonte-de-l-identite-visuelle-du-festival-2026/` | `monsite.fr/identite-visuelle-festival/` |
 
-1. Une fois par site : **Réglages > Permaliens**, structure **Titre de la publication** (voir [Réglages généraux](/cours/1a/wordpress/reglages-generaux/#réglages--permaliens)).
+1. Une fois par site : **Réglages > Permaliens**, structure **Titre de la publication**. Sans ce réglage, WordPress peut produire des adresses du type `?p=123`.
 2. Pour chaque page : raccourcissez le **slug** (la fin de l'adresse) dans les réglages de la page ou dans l'encart Yoast. En minuscules, sans accents, mots séparés par des tirets.
 
 :::caution[Changer l'adresse d'une page publiée]
