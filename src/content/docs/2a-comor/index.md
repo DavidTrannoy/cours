@@ -21,8 +21,7 @@ Le cours compte **9 séances de 2 heures**.
 | **5** | Charte simple et justifiée, wireframe détaillé de la page d'accueil du portfolio |
 | **6** | Création du site du portfolio, puis intégration de la page d'accueil |
 | | *2 semaines de vacances* |
-| **7** | Pages projets et À propos, mentions légales, SEO et images |
-| **8** | Responsive, finitions et revue croisée |
+| **7 et 8** | Pages projets et À propos, formulaire de contact, mentions légales, images et SEO, responsive et finitions |
 | | *1 semaine sans séance* |
 | **9** | Vérifications finales et rendu du portfolio |
 
@@ -45,6 +44,7 @@ Les adresses de vos travaux se déposent dans le tableur de suivi (lien dans [Re
 Les notions utiles tout au long du semestre sont rassemblées dans la [boîte à outils](/cours/boite-a-outils/). Vous y reviendrez à chaque séance :
 
 - [Installation de WordPress](/cours/boite-a-outils/hebergement-infomaniak/installation-wordpress/) ;
+- [Le wireframe](/cours/boite-a-outils/conception/wireframe/), [Structurer une page projet](/cours/boite-a-outils/conception/page-projet/) ;
 - [Construire une page en lignes](/cours/boite-a-outils/mise-en-page/construire-une-page/), [Variables & classes](/cours/boite-a-outils/mise-en-page/variables-classes/), [En-tête, pied de page & menus](/cours/boite-a-outils/mise-en-page/en-tete-pied-menus/), [Le responsive](/cours/boite-a-outils/mise-en-page/responsive/) ;
 - [Images pour le web](/cours/boite-a-outils/contenus/images-web/), [SEO de base](/cours/boite-a-outils/contenus/seo-de-base/), [Mentions légales & RGPD](/cours/boite-a-outils/contenus/mentions-legales-rgpd/) ;
 - [Checklist de mise en ligne](/cours/boite-a-outils/checklist-mise-en-ligne/).

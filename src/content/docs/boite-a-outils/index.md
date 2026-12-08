@@ -17,6 +17,7 @@ Les fiches de cette rubrique ne suivent pas un ordre de séance : elles sont fai
 ## Conception
 
 - [Le wireframe](/cours/boite-a-outils/conception/wireframe/) : dessiner le plan détaillé d'une page, avec cinq gabarits de page d'accueil
+- [Structurer une page projet](/cours/boite-a-outils/conception/page-projet/) : ce que contient une page projet, quatre structures possibles, et la page qui liste les projets
 
 ## Mise en page & Elementor
 

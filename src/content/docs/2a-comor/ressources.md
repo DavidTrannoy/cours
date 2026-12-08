@@ -22,6 +22,7 @@ L'utilisation d'outils d'IA générative est **interdite** pour :
 
 - la rédaction du **document de brief** ;
 - la création de l'**arborescence** du site ;
+- la création de la **charte** (couleurs, polices et leur justification) ;
 - la création du **wireframe** ;
 - la création de la **maquette**.
 
