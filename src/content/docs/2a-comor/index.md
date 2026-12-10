@@ -21,7 +21,8 @@ Le cours compte **9 séances de 2 heures**.
 | **5** | Charte simple et justifiée, wireframe détaillé de la page d'accueil du portfolio |
 | **6** | Création du site du portfolio, puis intégration de la page d'accueil |
 | | *2 semaines de vacances* |
-| **7 et 8** | Pages projets et À propos, formulaire de contact, mentions légales, images et SEO, responsive et finitions |
+| **7** | Le responsive : adapter le portfolio à la tablette et au mobile |
+| **8** | Pages projets et À propos, formulaire de contact, mentions légales, images et SEO, finitions |
 | | *1 semaine sans séance* |
 | **9** | Vérifications finales et rendu du portfolio |
 

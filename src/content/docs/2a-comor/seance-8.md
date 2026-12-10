@@ -1,29 +1,31 @@
 ---
-title: "Séances 7 et 8 · Compléter le portfolio"
-description: "Construire les pages projets et À propos, le formulaire de contact et les mentions légales, puis soigner les images, le SEO, le responsive et les finitions."
+title: "Séance 8 · Compléter le portfolio"
+description: "Construire les pages projets et À propos, le formulaire de contact et les mentions légales, puis soigner les images, le SEO et les finitions."
 objectifs:
 - Présenter ses projets avec du contexte, son rôle et ses résultats
 - Construire la page À propos et le formulaire de contact
 - Rédiger les mentions légales et la mention sous le formulaire
 - Optimiser les images et le référencement de chaque page
-- Adapter toutes les pages au mobile et à la tablette
+- Adapter ses nouvelles pages au mobile et à la tablette
 prerequis:
-- "Votre page d'accueil intégrée ([Séance 6](/cours/2a-comor/seance-6/))"
+- "Votre page d'accueil, adaptée au mobile ([Séance 7](/cours/2a-comor/seance-7/))"
+- "Vos pages projets commencées, vos textes, vos images et votre CV en PDF"
 - "[Structurer une page projet](/cours/boite-a-outils/conception/page-projet/)"
 livrable: "Portfolio complet, toutes pages intégrées et adaptées au mobile, avant la séance 9"
 sidebar:
-  label: "Séances 7 et 8 · Compléter le portfolio"
-  order: 7
+  label: "Séance 8 · Compléter le portfolio"
+  order: 8
 ---
 
-Votre page d'accueil est en place. Pendant ces deux séances, vous construisez **toutes les autres pages** de votre portfolio, puis vous le **finalisez** : images, référencement, version mobile. À la fin de la séance 8, votre site doit être complet.
+Votre page d'accueil est en place, sur ordinateur comme sur mobile. Il reste à construire **toutes les autres pages** de votre portfolio, puis à le **finaliser**.
 
-Vous organisez votre temps comme vous le souhaitez, mais l'ordre conseillé est le suivant :
+Le programme est dense : tout ne tient pas dans la séance. Profitez de la présence de l'enseignant pour ce qui est **technique**, et terminez le reste en travail personnel.
 
-| Séance | Ce que vous faites |
+| Quand | Ce que vous faites |
 |---|---|
-| **7** | Les pages projets et la page Projets, la page À propos, le formulaire de contact |
-| **8** | Les mentions légales, les images et le SEO, le responsive, les finitions |
+| **Avant la séance** | Commencer les pages projets, préparer les textes, les images et le CV |
+| **Pendant la séance** | Le formulaire de contact, la page Projets et la page À propos, les mentions légales |
+| **Après la séance** | Terminer les pages, les images et le SEO, vérifier le mobile, les finitions |
 
 :::note[Une semaine sans séance avant la séance 9]
 La séance 9 est consacrée aux vérifications finales et au rendu. Utilisez la semaine sans séance pour **terminer ce qui manque** : à la séance 9, vous ne devriez plus construire de pages.
@@ -38,7 +40,7 @@ L'IA est tolérée en appui de la **rédaction** de vos textes (pages projets, �
 Présentez **3 à 5 projets**, chacun sur sa propre page. Suivez la fiche [Structurer une page projet](/cours/boite-a-outils/conception/page-projet/) : ce que contient une page projet, et quatre structures possibles (étude de cas, galerie, avant / après, fiche express).
 
 1. Commencez par votre **meilleur projet**, en étude de cas complète.
-2. Enregistrez cette page **comme modèle** dans Elementor, et réutilisez-la pour les projets suivants.
+2. Adaptez-la au mobile, puis enregistrez-la **comme modèle** dans Elementor, et réutilisez-la pour les projets suivants.
 3. Construisez la page **Projets** : une grille de cartes de même proportion, une par projet, chacune avec un lien vers sa page.
 4. Vérifiez que chaque page projet propose une **suite** : projet suivant, retour aux projets, me contacter.
 
@@ -95,17 +97,11 @@ Reprenez **chaque page** avec deux fiches de la boîte à outils.
 - des **adresses** courtes et lisibles (`/projets/campagne-benevoles/`) ;
 - des **liens** entre vos pages : de l'accueil vers les projets, des projets vers le contact.
 
-## 6. Le responsive
+## 6. Les nouvelles pages sur mobile
 
-Votre portfolio sera souvent ouvert **sur un téléphone** : un recruteur qui reçoit votre candidature par e-mail clique sur le lien depuis son mobile. Passez chaque page en revue en suivant la fiche [Le responsive](/cours/boite-a-outils/mise-en-page/responsive/) :
+Vous avez adapté vos classes, votre en-tête et votre pied de page à la [séance 7](/cours/2a-comor/seance-7/) : vos nouvelles pages en profitent déjà. Pour chacune, il reste à **empiler les colonnes**, à vérifier les **images**, puis à tester sur un **vrai téléphone**.
 
-- les colonnes s'empilent dans un **ordre logique** ;
-- les titres ne débordent pas, et les textes restent **lisibles** ;
-- les marges internes des sections sont **réduites** sur mobile ;
-- le **menu** fonctionne en version mobile ;
-- les boutons sont assez grands pour être touchés du doigt.
-
-Testez sur un **vrai téléphone**, pas seulement dans l'aperçu d'Elementor.
+Adaptez votre première page projet au mobile **avant** de l'enregistrer comme modèle : les suivantes seront déjà prêtes.
 
 ## 7. Les finitions
 
@@ -134,16 +130,16 @@ Testez sur un **vrai téléphone**, pas seulement dans l'aperçu d'Elementor.
 - Un site parfait sur ordinateur, inutilisable sur téléphone.
 :::
 
-## Objectifs à la fin de la séance 7
+## Objectifs à la fin de la séance
 
-- [ ] Mes pages projets sont construites, à partir d'un modèle commun.
-- [ ] La page Projets présente tous mes projets, avec un lien vers chacun.
-- [ ] La page À propos est en place, avec mon CV à télécharger.
 - [ ] Le formulaire de contact fonctionne, et la notification m'arrive bien.
-
-## Objectifs à la fin de la séance 8
-
+- [ ] Ma première page projet est terminée et enregistrée comme modèle.
+- [ ] La page Projets et la page À propos sont en place.
 - [ ] La page Mentions légales est rédigée, et accessible depuis le pied de page.
+
+## À terminer avant la séance 9
+
+- [ ] Toutes mes pages projets sont construites.
 - [ ] Les images sont optimisées, nommées et décrites.
 - [ ] Chaque page a son titre SEO, sa méta description et un seul H1.
 - [ ] Toutes les pages sont vérifiées sur mobile et sur tablette.

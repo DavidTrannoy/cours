@@ -10,6 +10,10 @@ export default defineConfig({
 	site: 'https://umlp.trannoy.fr',
 	base: '/cours',
 	trailingSlash: 'always',
+	redirects: {
+		// Ancienne page commune aux séances 7 et 8 de COMOR.
+		'/2a-comor/seance-7-8': '/cours/2a-comor/seance-8/',
+	},
 	markdown: {
 		// Les liens externes s'ouvrent dans un nouvel onglet (comme l'ancien plugin MkDocs open-in-new-tab).
 		rehypePlugins: [[rehypeExternalLinks, { target: '_blank', rel: ['noopener'] }]],
@@ -65,9 +69,14 @@ export default defineConfig({
 			lastUpdated: true,
 			sidebar: [
 				{
-					label: '1A · WordPress & Elementor',
+					label: '1A · S1 PUB',
 					collapsed: true,
 					items: [{ autogenerate: { directory: '1a' } }],
+				},
+				{
+					label: '1A · S2 PUB',
+					collapsed: true,
+					items: [{ autogenerate: { directory: '1a-s2' } }],
 				},
 				{
 					label: '2A · S3 PUB',
@@ -77,7 +86,27 @@ export default defineConfig({
 				{
 					label: '2A · S4 COMOR',
 					collapsed: true,
-					items: [{ autogenerate: { directory: '2a-comor' } }],
+					// Liste manuelle : deux sous-menus, sans changer les adresses des pages.
+					// Toute nouvelle page de ce cours est à ajouter ici.
+					items: [
+						'2a-comor',
+						'2a-comor/seance-1',
+						{
+							label: 'Exercice · Page monument',
+							items: ['2a-comor/seance-2', '2a-comor/seance-3', '2a-comor/seance-4'],
+						},
+						{
+							label: 'Projet · Portfolio',
+							items: [
+								'2a-comor/seance-5',
+								'2a-comor/seance-6',
+								'2a-comor/seance-7',
+								'2a-comor/seance-8',
+								'2a-comor/seance-9',
+							],
+						},
+						'2a-comor/ressources',
+					],
 				},
 				{
 					label: '2A · Projet tutoré',

@@ -7,7 +7,7 @@ objectifs:
 - Ouvrir le portfolio à l'indexation
 - Connaître les étapes d'une livraison professionnelle
 prerequis:
-- "Votre portfolio complet ([Séances 7 et 8](/cours/2a-comor/seance-7-8/))"
+- "Votre portfolio complet ([Séance 8](/cours/2a-comor/seance-8/))"
 - "[Checklist de mise en ligne](/cours/boite-a-outils/checklist-mise-en-ligne/)"
 livrable: "Portfolio vérifié, en ligne et ouvert à l'indexation, à la fin de la séance"
 sidebar:

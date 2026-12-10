@@ -22,7 +22,7 @@ Vous avez un brief, une charte et un wireframe : le plan est prêt. Aujourd'hui,
 Tout ce que vous avez pratiqué sur la page monument sert ici : les variables et les classes, la construction en lignes, les espacements, l'en-tête et le pied de page avec UAE. La différence, c'est que ce site est **le vôtre**, et qu'il restera en ligne.
 
 :::note[Deux semaines de vacances après cette séance]
-La séance 7 n'a lieu qu'après les vacances. Profitez-en pour **terminer l'intégration de votre page d'accueil** : la séance 7 commence directement par les autres pages.
+La séance 7 n'a lieu qu'après les vacances. Profitez-en pour **terminer l'intégration de votre page d'accueil** : la séance 7, consacrée au responsive, part de cette page.
 :::
 
 ## 1. Créer le site

@@ -289,3 +289,18 @@ h1#_top {
 .sl-anchor-link {
 	display: none;
 }
+
+/* --- Liens Précédent / Suivant en bas de page : plus compacts que ceux de Starlight. */
+.pagination-links a {
+	padding: 0.5rem 0.75rem;
+	font-size: var(--sl-text-xs);
+	line-height: 1.4;
+	box-shadow: none;
+}
+.pagination-links .link-title {
+	font-size: var(--sl-text-sm);
+}
+.pagination-links svg {
+	width: 1rem;
+	height: 1rem;
+}
