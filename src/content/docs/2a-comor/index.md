@@ -32,11 +32,16 @@ Entre la séance 1 et la séance 5, en parallèle de l'exercice monument, vous c
 
 ## L'évaluation
 
-Trois travaux sont notés :
+Quatre travaux sont notés :
 
-1. la **page monument**, à l'issue de la séance 3 ;
-2. le **formulaire de billetterie** de la page monument, qui envoie un e-mail de pré-réservation, à l'issue de la séance 4. Vous rendez la **capture d'écran du score Mail Tester** de cet e-mail **avant la fin de la séance** (pas de score minimum) ;
-3. le **portfolio**, à la fin de la séance 9.
+| Travail | Ce qui est évalué | Quand |
+|---|---|---|
+| **Page monument** | La page construite pendant les séances 2 et 3 | À l'issue de la séance 3 |
+| **Formulaire de billetterie** | Le formulaire et l'e-mail de pré-réservation, avec la **capture d'écran du score Mail Tester** (pas de score minimum) | À la fin de la séance 4 |
+| **Dossier de conception** | Le **brief**, la **charte** justifiée et le **wireframe** détaillé de votre portfolio | Le brief avant la séance 5, la charte et le wireframe avant la séance 6 |
+| **Portfolio** | Le site terminé | À la fin de la séance 9 |
+
+Les **dates précises** de rendu vous seront communiquées au cours du semestre.
 
 Les adresses de vos travaux se déposent dans le tableur de suivi (lien dans [Ressources & contact](/cours/2a-comor/ressources/)).
 

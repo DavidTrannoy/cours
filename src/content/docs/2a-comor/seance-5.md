@@ -73,7 +73,7 @@ Il n'est pas demandé. Votre **prénom et votre nom**, écrits dans la police de
 Une charte **justifiée** explique, pour chaque élément, **pourquoi** ce choix sert votre positionnement. Une ou deux phrases suffisent, mais elles doivent renvoyer à votre brief : votre cible, votre message, vos adjectifs.
 
 :::note[Une justification qui compte]
-La charte n'est pas notée à part, mais la **justification de vos choix** compte dans la **note du portfolio**.
+Avec le brief et le wireframe, la charte fait partie du **dossier de conception**, qui est noté. La **justification de vos choix** y compte autant que les choix eux-mêmes.
 :::
 
 | Choix | Justification faible | Justification solide |
