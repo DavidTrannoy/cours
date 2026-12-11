@@ -14,7 +14,7 @@ sidebar:
   order: 2
 ---
 
-Vous savez ce qui ne va pas. Il faut maintenant dire **comment faire mieux**, et préparer le plan du nouveau site. Cette séance vous donne la méthode ; la [séance 3](/cours/1a-s2/seance-3/) vous laisse le temps de l'appliquer.
+Vous savez ce qui ne va pas. Il faut maintenant dire **comment faire mieux**, et préparer le plan du nouveau site. Cette séance vous donne la méthode ; les [séances 3 et 4](/cours/1a-s2/seance-3/) vous laissent le temps de l'appliquer.
 
 ## 1. Du problème à la proposition
 
@@ -71,7 +71,7 @@ Commencez par ce qui demande de vous mettre d'accord à deux :
 2. Choisissez le **nom** de votre structure fictive.
 3. Dessinez la **nouvelle arborescence**.
 
-La charte et le wireframe se font en séance 3.
+La charte et le wireframe se font pendant les séances 3 et 4.
 
 ## À retenir
 

@@ -2,77 +2,12 @@
 title: Web · BUT Info-Com
 description: Supports de cours web pour le BUT Information-Communication — IUT Besançon-Vesoul-Dole.
 template: splash
+lastUpdated: false
 hero:
-  title: Créer, publier, faire vivre un site web
-  tagline: Supports de cours web du BUT Information-Communication — WordPress, Elementor, référencement et gestion de projet.
-  image:
-    light: ../../assets/logos/logo-infocom.svg
-    dark: ../../assets/logos/logo-infocom-blanc.svg
-    alt: Logo Info-Com
-  actions:
-    - text: Je suis en 1re année
-      link: /cours/1a/
-      icon: right-arrow
-    - text: 2e année · PUB
-      link: /cours/2a-portfolio/
-      icon: right-arrow
-      variant: secondary
-    - text: 2e année · COMOR
-      link: /cours/2a-comor/
-      icon: right-arrow
-      variant: secondary
+  title: Vos cours de web
+  tagline: Les supports du BUT Information-Communication. Choisissez votre année pour commencer.
 ---
 
-import { Card, CardGrid, LinkCard } from '@astrojs/starlight/components';
+import Accueil from '../../components/Accueil.astro';
 
-## Par où commencer ?
-
-<CardGrid>
-	<LinkCard
-		title="1A · S1 PUB"
-		description="Comprendre le web, découvrir WordPress, structurer un site avec Elementor, puis la SAÉ."
-		href="/cours/1a/"
-	/>
-	<LinkCard
-		title="1A · S2 PUB"
-		description="Communication digitale : analyser un vieux site en binôme, puis le refaire avec WordPress et Elementor."
-		href="/cours/1a-s2/"
-	/>
-	<LinkCard
-		title="2A · S3 PUB"
-		description="Parcours Publicité : concevoir, rédiger et réaliser votre portfolio professionnel en autonomie, phase par phase."
-		href="/cours/2a-portfolio/"
-	/>
-	<LinkCard
-		title="2A · S4 COMOR"
-		description="Parcours Communication des organisations : une page complète pour un monument, puis votre portfolio professionnel."
-		href="/cours/2a-comor/"
-	/>
-	<LinkCard
-		title="2A · Projet tutoré"
-		description="Refonte du site infocombesancon.fr : cadrage, analyse préalable, livrables."
-		href="/cours/2a-projet-tutore/"
-	/>
-	<LinkCard
-		title="Boîte à outils"
-		description="Fiches de référence à consulter à tout moment : hébergement, mise en page, responsive, images, SEO, mentions légales…"
-		href="/cours/boite-a-outils/"
-	/>
-</CardGrid>
-
-## Comment utiliser ce site
-
-<CardGrid>
-	<Card title="Cherchez" icon="magnifier">
-		La recherche (raccourci <kbd>Ctrl</kbd> + <kbd>K</kbd>) parcourt toutes les pages, toutes années confondues.
-	</Card>
-	<Card title="Naviguez" icon="bars">
-		Le bouton ☰ en haut à droite ouvre le plan complet du site. Sur grand écran, le menu reste affiché à gauche.
-	</Card>
-	<Card title="Repérez-vous" icon="list-format">
-		En haut de chaque page : objectifs, durée, livrable et échéance quand il y en a.
-	</Card>
-	<Card title="Adaptez" icon="puzzle">
-		En 2e année, les fiches de la boîte à outils sont là pour être adaptées à votre projet, pas recopiées.
-	</Card>
-</CardGrid>
+<Accueil />

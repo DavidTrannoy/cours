@@ -50,6 +50,8 @@ export default defineConfig({
 			components: {
 				// Menu : barre latérale fixe au-delà de 1500 px, tiroir (offcanvas) en dessous.
 				PageFrame: './src/components/PageFrame.astro',
+				// Bandeau de la page d'accueil.
+				Hero: './src/components/Hero.astro',
 				MobileMenuToggle: './src/components/MobileMenuToggle.astro',
 				// Logo complet sur grand écran, logo Info-Com seul sur mobile.
 				SiteTitle: './src/components/SiteTitle.astro',
@@ -76,7 +78,27 @@ export default defineConfig({
 				{
 					label: '1A · S2 PUB',
 					collapsed: true,
-					items: [{ autogenerate: { directory: '1a-s2' } }],
+					// Liste manuelle : deux sous-menus. Toute nouvelle page de ce cours est à ajouter ici.
+					items: [
+						'1a-s2',
+						{
+							label: 'Conception',
+							items: ['1a-s2/seance-1', '1a-s2/seance-2', '1a-s2/seance-3'],
+						},
+						{
+							label: 'Réalisation',
+							items: [
+								'1a-s2/seance-5',
+								'1a-s2/seance-6',
+								'1a-s2/seance-7',
+								'1a-s2/seance-8',
+								'1a-s2/seance-9',
+								'1a-s2/seance-10',
+								'1a-s2/seance-11',
+							],
+						},
+						'1a-s2/ressources',
+					],
 				},
 				{
 					label: '2A · S3 PUB',

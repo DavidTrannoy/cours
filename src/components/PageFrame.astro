@@ -48,6 +48,29 @@ const { hasSidebar } = Astro.locals.starlightRoute;
 						<slot name="sidebar" />
 					</div>
 				</sl-sidebar-pane>
+				{/* Menu synchronisé avec la page : la rubrique active est ouverte, les autres sont repliées,
+				    et le lien actif est visible. Remplace l'état mémorisé par Starlight d'une page à l'autre. */}
+				<script is:inline>
+					(() => {
+						const pane = document.getElementById('starlight__sidebar');
+						if (!pane) return;
+						const active = pane.querySelector('a[aria-current="page"]');
+						pane.querySelectorAll('.top-level > li > details').forEach((d) => {
+							d.open = d.contains(active);
+						});
+						for (let d = active?.closest('details'); d; d = d.parentElement.closest('details')) d.open = true;
+						const reveal = () => {
+							if (!active) return;
+							const box = pane.getBoundingClientRect();
+							const link = active.getBoundingClientRect();
+							if (!box.height || (link.top >= box.top && link.bottom <= box.bottom)) return;
+							pane.scrollTop += link.top - box.top - (box.height - link.height) / 2;
+						};
+						reveal();
+						// Sous 1500 px, le menu est masqué jusqu'à son ouverture.
+						pane.addEventListener('toggle', (e) => e.newState === 'open' && reveal());
+					})();
+				</script>
 			</nav>
 		)
 	}

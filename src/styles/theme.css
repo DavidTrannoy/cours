@@ -195,16 +195,9 @@ h1#_top {
 	border-radius: 0.4rem;
 }
 
-/* ---------- Page d'accueil (modèle splash) ---------- */
-[data-has-hero] .hero h1 {
-	font-family: var(--font-display);
-	font-weight: 900;
-	text-transform: uppercase;
-	letter-spacing: 0.02em;
-	color: var(--c-iut);
-}
-:root:not([data-theme='light'])[data-has-hero] .hero h1 {
-	color: var(--sl-color-white);
+/* ---------- Page d'accueil (contenu : Hero.astro et Accueil.astro) ---------- */
+[data-has-hero] {
+	--sl-content-width: 64rem;
 }
 .card {
 	border-radius: 0.75rem;
@@ -236,17 +229,6 @@ h1#_top {
 		transform: none;
 	}
 }
-[data-has-hero] .hero > img,
-[data-has-hero] .hero img {
-	max-width: min(9rem, 40vw);
-	height: auto;
-}
-@media (min-width: 50rem) {
-	[data-has-hero] .hero img {
-		max-width: 14rem;
-	}
-}
-
 /* ---------- Checklists interactives (- [ ] dans le Markdown) ---------- */
 .sl-markdown-content .contains-task-list {
 	list-style: none;

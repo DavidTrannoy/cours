@@ -1,0 +1,47 @@
+---
+/**
+ * Bandeau de la page d'accueil (remplace le grand bandeau de Starlight).
+ * Titre et sous-titre : champs hero.title et hero.tagline de index.mdx.
+ */
+import { Image } from 'astro:assets';
+import logo from '../assets/logos/logo-infocom-blanc.png';
+
+const { hero, title } = Astro.locals.starlightRoute.entry.data;
+---
+
+<div class="home-hero">
+	<div>
+		<h1 id="_top" data-page-title>{hero?.title ?? title}</h1>
+		{hero?.tagline && <p>{hero.tagline}</p>}
+	</div>
+	<Image src={logo} alt="" height={200} loading="eager" />
+</div>
+
+<style>
+	.home-hero {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		gap: 2rem;
+		padding: clamp(1.5rem, 4vw, 3rem);
+		border-radius: 0.75rem;
+		background: var(--c-infocom);
+		color: #fff;
+	}
+	/* #_top : même poids que le titre des autres pages, dans theme.css. */
+	.home-hero h1#_top {
+		margin: 0;
+		color: #fff;
+		font-size: clamp(1.75rem, 1rem + 3.2vw, 3.25rem);
+	}
+	.home-hero p {
+		margin: 0.75rem 0 0;
+		max-width: 46ch;
+		line-height: 1.5;
+	}
+	.home-hero img {
+		flex: none;
+		width: auto;
+		height: clamp(4.5rem, 12vw, 8.5rem);
+	}
+</style>

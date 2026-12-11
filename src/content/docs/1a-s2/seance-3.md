@@ -1,19 +1,19 @@
 ---
-title: "Séance 3 · Travail en binôme"
-description: "Une séance pour avancer sur le dossier d'analyse : propositions, charte et wireframe."
+title: "Séances 3 et 4 · Travail en binôme"
+description: "Deux séances pour avancer sur le dossier d'analyse : propositions, charte et wireframe."
 objectifs:
 - Définir une charte simple et un wireframe
 - Assembler un dossier clair et complet
-duree: 1 h 30
+duree: 2 × 1 h 30
 prerequis:
 - "Votre analyse ([Séance 1](/cours/1a-s2/seance-1/)) et vos propositions ([Séance 2](/cours/1a-s2/seance-2/))"
-livrable: "Dossier d'analyse complet (noté), à déposer avant la séance 4"
+livrable: "Dossier d'analyse complet (noté), à déposer avant la séance 5"
 sidebar:
-  label: "Séance 3 · Travail en binôme"
+  label: "Séances 3 et 4 · Travail en binôme"
   order: 3
 ---
 
-Pas de nouvelle notion aujourd'hui : la séance est réservée à votre **dossier**. L'enseignant passe voir chaque binôme : préparez vos questions.
+Pas de nouvelle notion : ces deux séances sont réservées à votre **dossier**. À chaque séance, l'enseignant passe voir les binômes : préparez vos questions.
 
 ## 1. Comment vous organiser
 
@@ -44,7 +44,7 @@ Le dossier est **votre propre réflexion** : l'usage de l'IA générative y est 
 | **La conception** | Arborescence claire, charte justifiée, wireframe assez précis pour construire la page |
 | **La présentation** | Dossier complet, soigné, sans fautes |
 
-## Objectifs à la fin de la séance
+## Objectifs à la fin de la séance 4
 
 - [ ] Chacun de nos 5 problèmes a sa proposition.
 - [ ] La charte et le wireframe sont faits.
@@ -52,5 +52,5 @@ Le dossier est **votre propre réflexion** : l'usage de l'IA générative y est 
 
 :::note[Livrable]
 - Le **dossier d'analyse** complet, en PDF ou Google Docs. Si c'est un Google Docs, réglez le partage sur « Tous les utilisateurs disposant du lien ».
-- **Dépôt** : **avant la séance 4**, le lien dans le tableur de suivi.
+- **Dépôt** : **avant la séance 5**, le lien dans le tableur de suivi.
 :::

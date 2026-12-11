@@ -10,8 +10,8 @@ Ce semestre, vous allez **refaire un vieux site**. En binôme, vous trouvez un s
 
 ## Le projet en deux étapes
 
-1. **Analyser** (séances 1 à 3) : choisir le site, le critiquer avec des arguments, proposer des évolutions. Le résultat est un **dossier d'analyse**.
-2. **Réaliser** (séances 4 à 11) : construire le nouveau site, à partir des propositions de votre dossier.
+1. **Conception** (séances 1 à 4) : choisir le site, le critiquer avec des arguments, proposer des évolutions. Le résultat est un **dossier d'analyse**.
+2. **Réalisation** (séances 5 à 11) : construire le nouveau site, à partir des propositions de votre dossier.
 
 Votre site compte **4 pages** (accueil, deux pages internes, contact), plus les mentions légales.
 
@@ -19,14 +19,21 @@ Votre site compte **4 pages** (accueil, deux pages internes, contact), plus les 
 
 Le cours compte **11 séances de 1 h 30**.
 
+### Conception
+
 | Séance | Contenu |
 |---|---|
 | **1** | Binômes, choix du vieux site et analyse critique |
 | **2** | Proposer mieux : nouveau nom, arborescence, charte, wireframe de l'accueil |
-| **3** | Travail en binôme sur le dossier |
-| **4** | Installation de WordPress, variables et classes, en-tête et pied de page |
-| **5 et 6** | Page d'accueil |
-| **7 et 8** | Pages internes : textes et images |
+| **3 et 4** | Travail en binôme sur le dossier, à déposer avant la séance 5 |
+
+### Réalisation
+
+| Séance | Contenu |
+|---|---|
+| **5** | Installation de WordPress, variables et classes, en-tête et pied de page |
+| **6 et 7** | Page d'accueil |
+| **8** | Pages internes : textes et images |
 | **9** | Page contact : formulaire fonctionnel, avec envoi d'e-mail |
 | **10** | Mentions légales, responsive, SEO de base |
 | **11** | Vérifications et présentation « avant / après » |
@@ -49,7 +56,7 @@ Le vrai nom et les captures du site d'origine restent dans votre **dossier d'ana
 
 | Travail | Quand | Part de la note |
 |---|---|---|
-| **Dossier d'analyse** | À déposer avant la séance 4 | ~40 % |
+| **Dossier d'analyse** | À déposer avant la séance 5 | ~40 % |
 | **Site** | À la fin de la séance 11 | ~60 % |
 
 La note est commune au binôme. Indiquez dans le dossier **qui a fait quoi**.

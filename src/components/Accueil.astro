@@ -1,0 +1,177 @@
+---
+/**
+ * Contenu de la page d'accueil : les cours par année, puis la boîte à outils.
+ * - Cours : liste ci-dessous, à compléter quand un cours est ajouté.
+ * - Boîte à outils : reprise automatiquement du menu.
+ */
+const annees = [
+	{
+		nom: '1re année',
+		cours: [
+			{ code: 'S1', titre: 'Parcours Publicité', texte: 'Découvrir le web, WordPress et Elementor, puis réaliser la SAÉ.', href: '/cours/1a/' },
+			{ code: 'S2', titre: 'Parcours Publicité', texte: 'Analyser un vieux site en binôme, puis le refaire.', href: '/cours/1a-s2/' },
+		],
+	},
+	{
+		nom: '2e année',
+		cours: [
+			{ code: 'S3', titre: 'Parcours Publicité', texte: 'Concevoir et réaliser votre portfolio professionnel.', href: '/cours/2a-portfolio/' },
+			{ code: 'S4', titre: 'Parcours Communication des organisations', texte: 'Créer la page d’un monument, puis votre portfolio.', href: '/cours/2a-comor/' },
+			{ code: 'PT', titre: 'Projet tutoré', texte: 'Refondre le site infocombesancon.fr.', href: '/cours/2a-projet-tutore/' },
+		],
+	},
+];
+
+const outils = Astro.locals.starlightRoute.sidebar.find((e) => e.label === 'Boîte à outils');
+const entrees = outils?.type === 'group' ? outils.entries : [];
+const groupes = entrees.flatMap((e) => (e.type === 'group' ? [e] : []));
+// Fiches hors sous-dossier (la page de présentation est déjà liée par le titre).
+const seules = entrees.flatMap((e) => (e.type === 'link' && e.href !== '/cours/boite-a-outils/' ? [e] : []));
+---
+
+<div class="accueil not-content">
+	<div class="annees">
+		{annees.map((a) => (
+			<section>
+				<h2>{a.nom}</h2>
+				<ul>
+					{a.cours.map((c) => (
+						<li>
+							<a class="cours" href={c.href}>
+								<span class="code">{c.code}</span>
+								<span>
+									<span class="titre">{c.titre}</span>
+									<span class="texte">{c.texte}</span>
+								</span>
+							</a>
+						</li>
+					))}
+				</ul>
+			</section>
+		))}
+	</div>
+
+	<section class="outils">
+		<h2><a href="/cours/boite-a-outils/">Boîte à outils</a></h2>
+		<p>Des fiches à consulter à tout moment, quelle que soit votre année.</p>
+		<div class="groupes">
+			{groupes.map((g) => (
+				<div>
+					<h3>{g.label}</h3>
+					<ul>{g.entries.map((f) => f.type === 'link' && <li><a href={f.href}>{f.label}</a></li>)}</ul>
+				</div>
+			))}
+			{seules.length > 0 && (
+				<div>
+					<h3>Mise en ligne</h3>
+					<ul>{seules.map((f) => <li><a href={f.href}>{f.label}</a></li>)}</ul>
+				</div>
+			)}
+		</div>
+	</section>
+</div>
+
+<style>
+	.accueil {
+		margin-top: 2.5rem;
+	}
+	ul {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+	h2 {
+		margin: 0;
+		font-size: 1.5rem;
+		font-weight: 700;
+		line-height: 1.2;
+		color: var(--sl-color-white);
+	}
+	.annees {
+		display: grid;
+		gap: 2.5rem 3rem;
+	}
+	.annees h2 {
+		padding-bottom: 0.6rem;
+		border-bottom: 3px solid var(--c-iut);
+	}
+	.annees li {
+		border-bottom: 1px solid var(--sl-color-hairline-light);
+	}
+	.cours {
+		display: grid;
+		grid-template-columns: 3.75rem 1fr;
+		align-items: center;
+		padding: 1rem 0.5rem;
+		text-decoration: none;
+		color: var(--sl-color-gray-2);
+	}
+	.code {
+		font-family: var(--font-display);
+		font-size: 1.9rem;
+		font-weight: 900;
+		line-height: 1;
+		color: var(--sl-color-accent);
+	}
+	.titre,
+	.texte {
+		display: block;
+		line-height: 1.45;
+	}
+	.titre {
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	.texte {
+		font-size: var(--sl-text-sm);
+	}
+	.cours:hover,
+	.cours:focus-visible {
+		background: var(--sl-color-bg-pedago);
+	}
+	.cours:hover .titre {
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+	}
+	.outils {
+		margin-top: 3rem;
+		padding: clamp(1.25rem, 3vw, 2rem);
+		border-radius: 0.75rem;
+		background: var(--sl-color-gray-6);
+		color: var(--sl-color-gray-2);
+	}
+	.outils a {
+		color: inherit;
+		text-decoration: none;
+	}
+	.outils a:hover {
+		color: var(--sl-color-text-accent);
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+	}
+	.outils p {
+		margin: 0.4rem 0 1.5rem;
+	}
+	.groupes {
+		display: grid;
+		grid-template-columns: repeat(auto-fit, minmax(min(10rem, 100%), 1fr));
+		gap: 1.5rem 2rem;
+	}
+	h3 {
+		margin: 0 0 0.35rem;
+		font-size: var(--sl-text-base);
+		font-weight: 600;
+		color: var(--sl-color-white);
+	}
+	.groupes li a {
+		display: block;
+		padding: 0.3rem 0;
+		font-size: var(--sl-text-sm);
+		line-height: 1.4;
+	}
+	@media (min-width: 56rem) {
+		.annees {
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+</style>
