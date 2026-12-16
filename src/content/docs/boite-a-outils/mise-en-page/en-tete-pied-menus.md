@@ -43,6 +43,10 @@ Pour le pied de page, créez de la même façon un **second menu** (par exemple 
 3. Dans **Afficher sur**, laissez **Tout le site**.
 4. Publiez, puis cliquez sur **Modifier avec Elementor** : le modèle se construit comme une page.
 
+:::tip[L'en-tête perd ses styles quand vous modifiez une page ?]
+Dans l'éditeur Elementor, l'en-tête et le pied de page peuvent s'afficher sans leur mise en forme, alors qu'ils sont corrects sur le site. L'extension [Styles des blocs UAE](/cours/boite-a-outils/mise-en-page/extension-styles-blocs-uae/) corrige cet aperçu.
+:::
+
 ## 4. La structure de l'en-tête
 
 L'en-tête est une **ligne** comme les autres : une section pleine largeur et un conteneur centré.
@@ -73,7 +77,7 @@ Le pied de page suit le même principe : une ou deux lignes, chacune faite d'une
 
 | Ligne | Contenu |
 |---|---|
-| **Appel à l'action** (facultatif) | Une phrase et un bouton qui invitent à aller plus loin (« Nous contacter », « Voir mes projets ») |
+| **Appel à l'action** (facultatif) | Une phrase et un bouton qui invitent à aller plus loin (« Nous contacter », « Voir mes projets »). Il peut aussi devenir un [bloc à part](/cours/boite-a-outils/mise-en-page/reutiliser/#4-un-bloc-en-bas-de-toutes-les-pages), pour ne pas l'afficher sur certaines pages |
 | **Pied de page** (balise **Footer**) | Le nom du site, le second menu (widget **Menu de navigation**), les crédits sur leur propre ligne |
 
 :::note[Ce que le pied de page doit contenir]

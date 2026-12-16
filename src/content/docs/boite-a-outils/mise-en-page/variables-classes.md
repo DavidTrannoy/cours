@@ -48,6 +48,8 @@ Créez vos variables **en premier**, avant de construire la page. Un jeu de dép
 
 **Modifier une variable** : icône **Design System** de la barre du haut, puis la liste des variables.
 
+Votre police n'est pas dans la liste d'Elementor ? Voir [Utiliser ses propres polices](/cours/boite-a-outils/mise-en-page/polices-personnalisees/).
+
 :::note[Ce que les variables acceptent]
 Dans la version gratuite, les variables gèrent les **couleurs** et les **polices**. Les variables de **taille** sont réservées à la version Pro.
 :::

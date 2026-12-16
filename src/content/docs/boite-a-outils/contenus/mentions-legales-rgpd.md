@@ -111,7 +111,7 @@ Un **cookie** est un petit fichier déposé dans le navigateur du visiteur. Cert
 
 Pour un portfolio, le plus simple est de **ne pas déposer de cookies de suivi** : vous n'aurez alors pas besoin de bandeau.
 
-- **Polices** : hébergez-les sur votre site, plutôt que de les charger depuis Google. Dans Elementor, activez le chargement local des polices Google (**Elementor > Réglages**).
+- **Polices** : hébergez-les sur votre site, plutôt que de les charger depuis Google. Dans Elementor, activez le chargement local des polices Google (voir [Les polices Google et le RGPD](/cours/boite-a-outils/mise-en-page/polices-personnalisees/#6-les-polices-google-et-le-rgpd)).
 - **Vidéos** : une vidéo YouTube intégrée dépose des cookies. Préférez une image cliquable qui mène à la vidéo, ou activez le mode de confidentialité renforcée de YouTube.
 - **Statistiques** : si vous voulez mesurer votre audience, utilisez un outil sans cookies de suivi, ou ajoutez un bandeau de consentement (par exemple avec l'extension **Complianz**).
 

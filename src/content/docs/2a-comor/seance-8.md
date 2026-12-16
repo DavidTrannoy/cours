@@ -40,7 +40,7 @@ L'IA est tolérée en appui de la **rédaction** de vos textes (pages projets, �
 Présentez **3 à 5 projets**, chacun sur sa propre page. Suivez la fiche [Structurer une page projet](/cours/boite-a-outils/conception/page-projet/) : ce que contient une page projet, et quatre structures possibles (étude de cas, galerie, avant / après, fiche express).
 
 1. Commencez par votre **meilleur projet**, en étude de cas complète.
-2. Adaptez-la au mobile, puis enregistrez-la **comme modèle** dans Elementor, et réutilisez-la pour les projets suivants.
+2. Adaptez-la au mobile, puis enregistrez-la **comme modèle** dans Elementor, et réutilisez-la pour les projets suivants (voir [Réutiliser une mise en page](/cours/boite-a-outils/mise-en-page/reutiliser/#2-enregistrer-un-modèle)).
 3. Construisez la page **Projets** : une grille de cartes de même proportion, une par projet, chacune avec un lien vers sa page.
 4. Vérifiez que chaque page projet propose une **suite** : projet suivant, retour aux projets, me contacter.
 

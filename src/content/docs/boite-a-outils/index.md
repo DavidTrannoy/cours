@@ -25,6 +25,9 @@ Les fiches de cette rubrique ne suivent pas un ordre de séance : elles sont fai
 - [Variables & classes](/cours/boite-a-outils/mise-en-page/variables-classes/) : définir sa charte une fois (couleurs, polices) et réutiliser ses styles
 - [En-tête, pied de page & menus](/cours/boite-a-outils/mise-en-page/en-tete-pied-menus/) : les menus WordPress, puis l'en-tête et le pied de page avec UAE
 - [Le responsive](/cours/boite-a-outils/mise-en-page/responsive/) : adapter une page au mobile et à la tablette, et la tester
+- [Réutiliser une mise en page](/cours/boite-a-outils/mise-en-page/reutiliser/) : enregistrer un modèle Elementor, ou afficher un même bloc sur plusieurs pages avec UAE
+- [L'extension « Styles des blocs UAE »](/cours/boite-a-outils/mise-en-page/extension-styles-blocs-uae/) : la télécharger et l'installer, pour placer un bloc UAE avec un widget et garder ses styles V4
+- [Utiliser ses propres polices](/cours/boite-a-outils/mise-en-page/polices-personnalisees/) : ajouter une police avec Custom Fonts, et charger les polices Google en respectant le RGPD
 
 ## Contenus
 
