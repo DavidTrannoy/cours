@@ -16,6 +16,7 @@ const donnees = Object.fromEntries(
 		{ title: s.title, cours: s.cours, duree: s.duree, diapos: s.diapos.map(({ titre, notes }) => ({ titre, notes })) },
 	]),
 );
+const parCours = [...Map.groupBy(liste, (s) => s.cours)];
 ---
 
 <!doctype html>
@@ -30,35 +31,70 @@ const donnees = Object.fromEntries(
 	</head>
 	<body data-api={`${base}/projection/etape.php`}>
 		<header>
-			<select id="seance" aria-label="Séance projetée">
-				<option value="">Choisir une séance…</option>
-				{
-					liste.map((s) => (
-						<option value={s.id}>
-							{s.cours} · {s.title}
-						</option>
-					))
-				}
-			</select>
+			<button type="button" class="ouvrir-menu" id="ouvrir-menu" aria-label="Menu des séances" aria-controls="menu">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"></path></svg>
+			</button>
+			<p class="seance-titre" id="seance-titre">Aucune séance</p>
 			<span class="voyant" id="voyant" title="Connexion au serveur"></span>
 		</header>
 
 		<main>
 			<div class="ligne">
 				<p class="compteur" id="compteur">–</p>
+				<button type="button" class="figer" id="figer" aria-pressed="false">Figer</button>
 				<button type="button" class="chrono" id="chrono" aria-label="Démarrer ou arrêter le chronomètre">
 					<span id="temps">00:00</span> <span class="cible" id="cible"></span>
 				</button>
+			</div>
+			<div class="bandeau" id="bandeau" hidden>
+				<span id="bandeau-texte"></span>
+				<button type="button" id="revenir">Revenir à la diapositive projetée</button>
 			</div>
 			<h1 id="titre">Aucune séance en cours</h1>
 			<p class="ensuite" id="ensuite"></p>
 			<div class="notes" id="notes"></div>
 		</main>
 
-		<nav>
-			<button type="button" id="precedent" aria-label="Diapositive précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7" /></svg></button>
-			<button type="button" id="suivant" aria-label="Diapositive suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg></button>
+		<nav class="fleches">
+			<button type="button" id="precedent" aria-label="Diapositive précédente">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7"></path></svg>
+			</button>
+			<button type="button" id="suivant" aria-label="Diapositive suivante">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7"></path></svg>
+			</button>
 		</nav>
+
+		<div class="menu" id="menu" hidden>
+			<div class="menu-haut">
+				<p>Séances</p>
+				<button type="button" class="fermer" id="fermer-menu" aria-label="Fermer le menu">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
+				</button>
+			</div>
+			<div class="menu-corps">
+				{
+					parCours.map(([cours, items]) => (
+						<section>
+							<h2>{cours}</h2>
+							<ul>
+								{items.map((s) => (
+									<li>
+										<button type="button" class="choix-seance" data-seance={s.id}>
+											<span>{s.title}</span>
+											<small>{s.diapos.length} diapositives</small>
+										</button>
+									</li>
+								))}
+							</ul>
+						</section>
+					))
+				}
+				<section id="menu-diapos" hidden>
+					<h2>Diapositives de la séance</h2>
+					<ol id="liste-diapos"></ol>
+				</section>
+			</div>
+		</div>
 
 		<script is:inline type="application/json" id="donnees" set:html={JSON.stringify(donnees)} />
 
@@ -74,40 +110,89 @@ const donnees = Object.fromEntries(
 
 			const donnees: Record<string, SeanceTelecommande> = JSON.parse(document.getElementById('donnees')!.textContent!);
 			const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
-			const choix = $<HTMLSelectElement>('seance');
 
 			let seance = '';
+			// etape : diapositive affichée sur le téléphone ; projetee : celle de l'écran.
 			let etape = 0;
+			let projetee = 0;
+			// Figé : l'écran ne bouge plus, les flèches ne font que parcourir les diapositives ici.
+			// L'état est gardé sur le serveur : l'écran projeté l'affiche.
+			let fige = false;
+
+			const titreDiapo = (s: SeanceTelecommande, i: number) => s.diapos[i]?.titre || `Diapositive ${i + 1}`;
 
 			function afficher() {
 				const s = donnees[seance];
-				choix.value = s ? seance : '';
+				document.body.classList.toggle('fige', fige);
+				$('figer').textContent = fige ? 'Libérer' : 'Figer';
+				$('figer').setAttribute('aria-pressed', String(fige));
+				$('figer').toggleAttribute('disabled', !s);
 				$('precedent').toggleAttribute('disabled', !s || etape <= 0);
 				$('suivant').toggleAttribute('disabled', !s || etape >= s.diapos.length - 1);
+				$('seance-titre').textContent = s ? `${s.cours} · ${s.title}` : 'Aucune séance';
+
+				document.querySelectorAll<HTMLButtonElement>('.choix-seance').forEach((bouton) => {
+					bouton.classList.toggle('actuelle', bouton.dataset.seance === seance);
+				});
+				afficherDiapos();
 
 				if (!s) {
 					$('compteur').textContent = '–';
 					$('titre').textContent = 'Aucune séance en cours';
-					$('ensuite').textContent = 'Choisissez une séance ci-dessus, ou ouvrez-la sur l’ordinateur.';
+					$('ensuite').textContent = 'Ouvrez le menu ☰ pour choisir une séance, ou ouvrez-la sur l’ordinateur.';
 					$('notes').innerHTML = '';
 					$('cible').textContent = '';
+					$('bandeau').hidden = true;
 					return;
 				}
 
-				const diapo = s.diapos[etape];
-				const suivante = s.diapos[etape + 1];
 				$('compteur').textContent = `${etape + 1} / ${s.diapos.length}`;
-				$('titre').textContent = diapo?.titre || `Diapositive ${etape + 1}`;
-				$('ensuite').textContent = suivante ? `Ensuite : ${suivante.titre || `diapositive ${etape + 2}`}` : 'Dernière diapositive';
-				$('notes').innerHTML = diapo?.notes ?? '';
+				$('titre').textContent = titreDiapo(s, etape);
+				$('ensuite').textContent = s.diapos[etape + 1] ? `Ensuite : ${titreDiapo(s, etape + 1)}` : 'Dernière diapositive';
+				$('notes').innerHTML = s.diapos[etape]?.notes ?? '';
 				$('cible').textContent = `/ ${s.duree} min`;
+
+				$('bandeau').hidden = !fige;
+				$('bandeau-texte').textContent =
+					etape === projetee
+						? `Écran figé sur la diapositive ${projetee + 1}`
+						: `Écran figé sur la diapositive ${projetee + 1} · vous regardez la ${etape + 1}`;
+				$('revenir').hidden = etape === projetee;
+			}
+
+			// Liste des diapositives de la séance en cours, dans le menu.
+			function afficherDiapos() {
+				const s = donnees[seance];
+				$('menu-diapos').hidden = !s;
+				if (!s) return;
+				const liste = $('liste-diapos');
+				liste.replaceChildren(
+					...s.diapos.map((_, i) => {
+						const li = document.createElement('li');
+						const bouton = document.createElement('button');
+						bouton.type = 'button';
+						bouton.textContent = titreDiapo(s, i);
+						bouton.classList.toggle('actuelle', i === etape);
+						bouton.classList.toggle('projetee', fige && i === projetee);
+						bouton.addEventListener('click', () => {
+							fermerMenu();
+							aller(i);
+						});
+						li.append(bouton);
+						return li;
+					}),
+				);
 			}
 
 			const synchro = creerSynchro(
 				document.body.dataset.api!,
 				(etat) => {
+					const etaitFige = fige;
 					seance = etat.seance;
-					etape = etat.etape;
+					projetee = etat.etape;
+					fige = !!etat.fige;
+					// Pas figé, ou l'écran vient d'être figé ailleurs : le téléphone suit l'écran.
+					if (!fige || !etaitFige) etape = projetee;
 					afficher();
 				},
 				(ok) => $('voyant').classList.toggle('ok', ok),
@@ -117,17 +202,59 @@ const donnees = Object.fromEntries(
 				const s = donnees[seance];
 				if (!s) return;
 				etape = Math.min(Math.max(nouvelle, 0), s.diapos.length - 1);
-				afficher();
-				synchro.ecrire(seance, etape);
 				navigator.vibrate?.(15);
+				if (!fige) {
+					projetee = etape;
+					synchro.ecrire(seance, etape);
+				}
+				afficher();
 			}
 
 			$('suivant').addEventListener('click', () => aller(etape + 1));
 			$('precedent').addEventListener('click', () => aller(etape - 1));
-			choix.addEventListener('change', () => {
-				if (!choix.value) return;
-				seance = choix.value;
-				aller(0);
+
+			// Figer : l'écran garde sa diapositive. Libérer : il passe à celle affichée ici.
+			$('figer').addEventListener('click', () => {
+				if (!donnees[seance]) return;
+				if (fige) {
+					fige = false;
+					projetee = etape;
+					synchro.ecrire(seance, etape, false);
+				} else {
+					fige = true;
+					synchro.ecrire(seance, projetee, true);
+				}
+				navigator.vibrate?.(15);
+				afficher();
+			});
+			$('revenir').addEventListener('click', () => {
+				etape = projetee;
+				afficher();
+			});
+
+			// Menu des séances
+			function ouvrirMenu() {
+				$('menu').hidden = false;
+				$('ouvrir-menu').setAttribute('aria-expanded', 'true');
+				document.querySelector<HTMLElement>('#liste-diapos .actuelle')?.scrollIntoView({ block: 'center' });
+			}
+			function fermerMenu() {
+				$('menu').hidden = true;
+				$('ouvrir-menu').setAttribute('aria-expanded', 'false');
+			}
+			$('ouvrir-menu').addEventListener('click', ouvrirMenu);
+			$('fermer-menu').addEventListener('click', fermerMenu);
+			document.querySelectorAll<HTMLButtonElement>('.choix-seance').forEach((bouton) => {
+				bouton.addEventListener('click', () => {
+					fermerMenu();
+					if (bouton.dataset.seance === seance) return;
+					// Nouvelle séance : première diapositive, écran libéré.
+					seance = bouton.dataset.seance!;
+					etape = projetee = 0;
+					fige = false;
+					synchro.ecrire(seance, 0, false);
+					afficher();
+				});
 			});
 
 			// Chronomètre : un appui le démarre, un autre l'arrête et le remet à zéro.
@@ -170,6 +297,7 @@ const donnees = Object.fromEntries(
 		--iut: #3e6576;
 		--nuit: #141c20;
 		--gris: #8aa0aa;
+		--fige: #f0b429;
 		color-scheme: dark;
 	}
 
@@ -180,37 +308,71 @@ const donnees = Object.fromEntries(
 	html,
 	body {
 		margin: 0;
-		height: 100%;
 	}
 
 	body {
 		font-family: 'Poppins', system-ui, sans-serif;
 		background: var(--nuit);
 		color: #e8eef1;
-		display: flex;
-		flex-direction: column;
-		padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+		min-height: 100vh;
+		/* Place réservée aux flèches, fixées en bas de la zone visible de l'écran. */
+		--barre: 9.5rem;
+		padding: env(safe-area-inset-top) env(safe-area-inset-right) calc(var(--barre) + env(safe-area-inset-bottom))
+			env(safe-area-inset-left);
 		-webkit-tap-highlight-color: transparent;
 	}
 
+	button {
+		touch-action: manipulation;
+	}
+
+	svg {
+		fill: none;
+		stroke: currentColor;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	[hidden] {
+		display: none !important;
+	}
+
+	/* En-tête */
 	header {
 		display: flex;
 		align-items: center;
-		gap: 0.6rem;
-		padding: 0.7rem 1rem;
+		gap: 0.7rem;
+		padding: 0.6rem 1rem 0.6rem 0.5rem;
 		background: var(--iut);
 	}
 
-	select {
+	.ouvrir-menu {
+		display: grid;
+		place-items: center;
+		width: 2.8rem;
+		height: 2.8rem;
+		flex: none;
+		border: 0;
+		border-radius: 8px;
+		background: rgb(255 255 255 / 0.12);
+		color: #fff;
+	}
+
+	.ouvrir-menu svg {
+		width: 1.6rem;
+		height: 1.6rem;
+		stroke-width: 2.4;
+	}
+
+	.seance-titre {
 		flex: 1;
 		min-width: 0;
-		font: inherit;
+		margin: 0;
 		font-size: 0.9rem;
-		padding: 0.5rem;
-		border-radius: 6px;
-		border: 0;
-		background: #fff;
-		color: #14232b;
+		font-weight: 600;
+		white-space: nowrap;
+		overflow: hidden;
+		text-overflow: ellipsis;
 	}
 
 	.voyant {
@@ -225,15 +387,13 @@ const donnees = Object.fromEntries(
 		background: #4ade80;
 	}
 
+	/* Diapositive en cours */
 	main {
-		flex: 1;
-		overflow-y: auto;
 		padding: 1rem 1.1rem;
 	}
 
 	.ligne {
 		display: flex;
-		justify-content: space-between;
 		align-items: center;
 	}
 
@@ -241,6 +401,29 @@ const donnees = Object.fromEntries(
 		margin: 0;
 		font-size: 1rem;
 		color: var(--gris);
+	}
+
+	.figer {
+		font: inherit;
+		font-size: 0.95rem;
+		font-weight: 600;
+		margin-left: auto;
+		margin-right: 0.5rem;
+		padding: 0.3rem 0.9rem;
+		border-radius: 20px;
+		border: 1px solid #556c77;
+		background: #1f2b31;
+		color: #e8eef1;
+	}
+
+	.figer:disabled {
+		opacity: 0.35;
+	}
+
+	.fige .figer {
+		background: var(--fige);
+		border-color: var(--fige);
+		color: #141c20;
 	}
 
 	.chrono {
@@ -267,6 +450,27 @@ const donnees = Object.fromEntries(
 		background: #3d0f1c;
 	}
 
+	.bandeau {
+		margin: 0.8rem 0 0;
+		padding: 0.6rem 0.8rem;
+		border-radius: 8px;
+		background: #3a2e0d;
+		border-left: 5px solid var(--fige);
+		font-size: 0.95rem;
+	}
+
+	.bandeau button {
+		display: block;
+		margin-top: 0.4rem;
+		padding: 0;
+		font: inherit;
+		font-size: 0.9rem;
+		color: var(--fige);
+		background: none;
+		border: 0;
+		text-decoration: underline;
+	}
+
 	h1 {
 		font-size: 1.5rem;
 		font-weight: 800;
@@ -291,44 +495,167 @@ const donnees = Object.fromEntries(
 		margin: 0 0 0.7rem;
 	}
 
-	nav {
+	/* Flèches, fixées en bas */
+	.fleches {
 		display: grid;
 		grid-template-columns: 1fr 1fr;
 		gap: 0.6rem;
-		padding: 0.6rem;
-		height: 24vh;
-		min-height: 120px;
+		position: fixed;
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 10;
+		height: calc(var(--barre) + env(safe-area-inset-bottom));
+		padding: 0.6rem calc(0.6rem + env(safe-area-inset-right)) calc(0.6rem + env(safe-area-inset-bottom))
+			calc(0.6rem + env(safe-area-inset-left));
+		background: var(--nuit);
 	}
 
-	nav button {
+	.fleches button {
 		display: grid;
 		place-items: center;
 		border: 0;
 		border-radius: 14px;
 		color: #fff;
 		background: #34454d;
-		touch-action: manipulation;
 	}
 
-	nav svg {
+	.fleches svg {
 		width: 3.2rem;
 		height: 3.2rem;
-		fill: none;
-		stroke: currentColor;
 		stroke-width: 2.6;
-		stroke-linecap: round;
-		stroke-linejoin: round;
 	}
 
 	#suivant {
 		background: var(--infocom);
 	}
 
-	nav button:active {
+	/* Figé : les flèches ne pilotent plus l'écran, elles changent de couleur. */
+	.fige #suivant {
+		background: #8a6a12;
+	}
+
+	.fleches button:active {
 		filter: brightness(1.25);
 	}
 
-	nav button:disabled {
+	.fleches button:disabled {
 		opacity: 0.35;
+	}
+
+	/* Menu des séances, plein écran */
+	.menu {
+		position: fixed;
+		inset: 0;
+		z-index: 20;
+		display: flex;
+		flex-direction: column;
+		background: var(--nuit);
+		padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+	}
+
+	.menu-haut {
+		display: flex;
+		align-items: center;
+		justify-content: space-between;
+		padding: 0.6rem 0.5rem 0.6rem 1.1rem;
+		background: var(--iut);
+	}
+
+	.menu-haut p {
+		margin: 0;
+		font-weight: 800;
+		font-size: 1.1rem;
+	}
+
+	.fermer {
+		display: grid;
+		place-items: center;
+		width: 2.8rem;
+		height: 2.8rem;
+		border: 0;
+		border-radius: 8px;
+		background: rgb(255 255 255 / 0.12);
+		color: #fff;
+	}
+
+	.fermer svg {
+		width: 1.5rem;
+		height: 1.5rem;
+		stroke-width: 2.4;
+	}
+
+	.menu-corps {
+		flex: 1;
+		overflow-y: auto;
+		padding: 0.4rem 1rem 1.5rem;
+	}
+
+	.menu h2 {
+		margin: 1.2rem 0 0.5rem;
+		font-size: 0.8rem;
+		font-weight: 600;
+		text-transform: uppercase;
+		letter-spacing: 0.06em;
+		color: var(--gris);
+	}
+
+	.menu ul,
+	.menu ol {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+	}
+
+	.menu li {
+		margin-bottom: 0.4rem;
+	}
+
+	.menu li button {
+		width: 100%;
+		display: flex;
+		flex-direction: column;
+		gap: 0.1rem;
+		text-align: left;
+		font: inherit;
+		font-size: 1rem;
+		padding: 0.75rem 0.9rem;
+		border-radius: 10px;
+		border: 1px solid #34454d;
+		background: #1f2b31;
+		color: #e8eef1;
+	}
+
+	.menu li small {
+		color: var(--gris);
+		font-size: 0.8rem;
+	}
+
+	.menu li button.actuelle {
+		border-color: var(--infocom);
+		background: #3d0f1c;
+		font-weight: 600;
+	}
+
+	.menu li button.projetee {
+		border-color: var(--fige);
+	}
+
+	#liste-diapos {
+		counter-reset: diapo;
+	}
+
+	#liste-diapos button {
+		flex-direction: row;
+		gap: 0.6rem;
+		font-size: 0.95rem;
+	}
+
+	#liste-diapos button::before {
+		counter-increment: diapo;
+		content: counter(diapo);
+		min-width: 1.4rem;
+		color: var(--gris);
+		font-variant-numeric: tabular-nums;
 	}
 </style>

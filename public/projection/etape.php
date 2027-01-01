@@ -2,8 +2,9 @@
 /**
  * Étape en cours de la séance projetée, partagée entre l'écran et la télécommande.
  *
- *   GET  → {"seance":"2a-comor/seance-1","etape":3,"v":12}
+ *   GET  → {"seance":"2a-comor/seance-1","etape":3,"fige":false,"v":12}
  *   POST (JSON) {"seance":"2a-comor/seance-1","etape":4} → nouvel état
+ *   « fige » (facultatif) : écran figé par la télécommande ; absent, l'état précédent est conservé.
  *
  * « v » augmente à chaque changement. L'état est gardé dans etape.json, à côté de ce
  * fichier ; le script de déploiement ne le connait pas et n'y touche donc pas.
@@ -14,7 +15,7 @@ header('Content-Type: application/json; charset=utf-8');
 header('Cache-Control: no-store');
 header('X-Robots-Tag: noindex');
 
-$vide = ['seance' => '', 'etape' => 0, 'v' => 0];
+$vide = ['seance' => '', 'etape' => 0, 'fige' => false, 'v' => 0];
 $methode = $_SERVER['REQUEST_METHOD'] ?? 'GET';
 
 if ('GET' !== $methode && 'POST' !== $methode) {
@@ -47,14 +48,18 @@ if ('POST' === $methode) {
 	$demande = json_decode((string) file_get_contents('php://input'), true);
 	$seance = is_array($demande) ? ($demande['seance'] ?? null) : null;
 	$etape = is_array($demande) ? ($demande['etape'] ?? null) : null;
+	$fige = is_array($demande) ? ($demande['fige'] ?? null) : null;
 
-	if (!is_string($seance) || !preg_match('#^[a-z0-9-]+/[a-z0-9-]+$#', $seance) || !is_int($etape) || $etape < 0 || $etape > 500) {
+	if (!is_string($seance) || !preg_match('#^[a-z0-9-]+/[a-z0-9-]+$#', $seance) || !is_int($etape) || $etape < 0 || $etape > 500 || (null !== $fige && !is_bool($fige))) {
 		http_response_code(400);
 		exit('{"erreur":"demande"}');
 	}
 
 	flock($fichier, LOCK_EX);
-	$etat = ['seance' => $seance, 'etape' => $etape, 'v' => (int) lire_etat($fichier, $vide)['v'] + 1];
+	$avant = lire_etat($fichier, $vide);
+	// Changer de séance libère toujours l'écran.
+	$fige = $fige ?? ($seance === $avant['seance'] && (bool) $avant['fige']);
+	$etat = ['seance' => $seance, 'etape' => $etape, 'fige' => $fige, 'v' => (int) $avant['v'] + 1];
 	ftruncate($fichier, 0);
 	rewind($fichier);
 	fwrite($fichier, json_encode($etat));

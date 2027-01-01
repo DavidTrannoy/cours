@@ -8,6 +8,8 @@
 export interface Etat {
 	seance: string;
 	etape: number;
+	/** Écran figé par la télécommande. */
+	fige?: boolean;
 	v: number;
 }
 
@@ -30,13 +32,14 @@ export function creerSynchro(api: string, surEtat: (etat: Etat) => void, surConn
 		return reponse.json();
 	}
 
-	async function ecrire(seance: string, etape: number): Promise<void> {
+	/** « fige » absent : le serveur garde l'état figé précédent. */
+	async function ecrire(seance: string, etape: number, fige?: boolean): Promise<void> {
 		try {
 			const reponse = await fetch(api, {
 				method: 'POST',
 				cache: 'no-store',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify({ seance, etape }),
+				body: JSON.stringify(fige === undefined ? { seance, etape } : { seance, etape, fige }),
 			});
 			if (!reponse.ok) throw new Error(String(reponse.status));
 			const etat: Etat = await reponse.json();
