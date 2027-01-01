@@ -51,7 +51,7 @@ Fichier nommé proprement (cv-prenom-nom.pdf) et à jour.
 ## Le formulaire de contact
 
 - Simple : **nom, e-mail, message**
-- Avec **WPForms** et **WP Mail SMTP**
+- Avec **Fluent Forms** et **WP Mail SMTP**
 - La **mention RGPD** juste à côté
 - Vos **réseaux professionnels** : LinkedIn
 
@@ -63,7 +63,7 @@ Fichier nommé proprement (cv-prenom-nom.pdf) et à jour.
 
 <aside class="notes">
 
-WP Mail SMTP fait partir les e-mails d'une vraie boîte mail, pour qu'ils n'arrivent pas en indésirables.
+Fluent Forms crée le formulaire et la notification, WP Mail SMTP fait partir les e-mails d'une vraie boîte mail (hello@prenom-nom.fr, mail.infomaniak.com), pour qu'ils n'arrivent pas en indésirables. L'expéditeur est leur adresse hello, l'adresse du visiteur va dans Répondre à.
 
 </aside>
 

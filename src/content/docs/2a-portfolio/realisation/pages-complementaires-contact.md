@@ -14,7 +14,12 @@ Intégrez un bouton de téléchargement de votre CV (format PDF), idéalement vi
 
 ## Formulaire de contact
 
-Mettez en place un formulaire de contact simple (nom, email, message) avec un plugin adapté (WPForms + WP Mail SMTP). Pensez à :
+Mettez en place un formulaire de contact simple (nom, email, message) avec deux extensions gratuites :
+
+- **Fluent Forms** crée le formulaire, affiche un message de confirmation et envoie la notification ;
+- **WP Mail SMTP** fait partir les e-mails d'une vraie boîte mail (`hello@prenom-nom.fr`, serveur `mail.infomaniak.com`), pour qu'ils n'arrivent pas dans les courriers indésirables.
+
+Dans les notifications de Fluent Forms, l'**expéditeur** est votre adresse `hello@prenom-nom.fr`, et l'adresse du visiteur va dans **Répondre à** (*Reply To*). Pensez aussi à :
 
 - tester l'envoi réel du formulaire avant de considérer la page terminée
 - ajouter la mention RGPD définie en phase de rédaction juste à côté du formulaire
