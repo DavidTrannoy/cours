@@ -72,14 +72,25 @@ const menu = groupes(liste);
 				</button>
 			</div>
 			<div class="menu-corps">
-				<details id="menu-diapos" hidden>
-					<summary>Diapositives de la séance en cours</summary>
+				<details id="menu-diapos" class="volet" name="menu-volets" hidden>
+					<summary><span>Diapositives de la séance en cours</span></summary>
 					<ol id="liste-diapos"></ol>
 				</details>
 				{
 					menu.map((groupe) => (
-						<section class={groupe.commun ? 'commun' : undefined}>
-							<h2>{groupe.label}</h2>
+						<details
+							class:list={['volet', 'groupe', { commun: groupe.commun }]}
+							name="menu-volets"
+							data-groupe={groupe.seances.map((s) => s.id).join(' ')}
+						>
+							<summary>
+								<span>{groupe.label}</span>
+								<small>
+									{groupe.seances.length
+										? `${groupe.seances.length} séance${groupe.seances.length > 1 ? 's' : ''}`
+										: 'à venir'}
+								</small>
+							</summary>
 							{groupe.seances.length ? (
 								<ul>
 									{groupe.seances.map((s) => (
@@ -94,7 +105,7 @@ const menu = groupes(liste);
 							) : (
 								<p class="vide">Pas encore de séance projetable</p>
 							)}
-						</section>
+						</details>
 					))
 				}
 			</div>
@@ -237,7 +248,15 @@ const menu = groupes(liste);
 			});
 
 			// Menu des séances
+			let menuDejaOuvert = false;
 			function ouvrirMenu() {
+				// Première ouverture : on déplie le semestre de la séance en cours.
+				if (!menuDejaOuvert) {
+					menuDejaOuvert = true;
+					document.querySelectorAll<HTMLDetailsElement>('.groupe').forEach((volet) => {
+						if (seance && volet.dataset.groupe?.split(' ').includes(seance)) volet.open = true;
+					});
+				}
 				$('menu').hidden = false;
 				$('ouvrir-menu').setAttribute('aria-expanded', 'true');
 				document.querySelector<HTMLElement>('#liste-diapos .actuelle')?.scrollIntoView({ block: 'center' });
@@ -320,7 +339,7 @@ const menu = groupes(liste);
 		color: #e8eef1;
 		min-height: 100vh;
 		/* Place réservée aux flèches, fixées en bas de la zone visible de l'écran. */
-		--barre: 9.5rem;
+		--barre: 4.75rem;
 		padding: env(safe-area-inset-top) env(safe-area-inset-right) calc(var(--barre) + env(safe-area-inset-bottom))
 			env(safe-area-inset-left);
 		-webkit-tap-highlight-color: transparent;
@@ -525,8 +544,8 @@ const menu = groupes(liste);
 	}
 
 	.fleches svg {
-		width: 3.2rem;
-		height: 3.2rem;
+		width: 2.4rem;
+		height: 2.4rem;
 		stroke-width: 2.6;
 	}
 
@@ -595,13 +614,61 @@ const menu = groupes(liste);
 		padding: 0.4rem 1rem 1.5rem;
 	}
 
-	.menu h2 {
-		margin: 1.2rem 0 0.5rem;
-		font-size: 0.8rem;
+	/* Volets en accordéon : un seul ouvert à la fois (attribut name) */
+	.volet {
+		margin-top: 0.6rem;
+		border: 1px solid #34454d;
+		border-radius: 10px;
+		background: #1a2429;
+	}
+
+	.volet summary {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		padding: 0.85rem 0.9rem;
 		font-weight: 600;
-		text-transform: uppercase;
-		letter-spacing: 0.06em;
+		cursor: pointer;
+		list-style: none;
+	}
+
+	.volet summary::-webkit-details-marker {
+		display: none;
+	}
+
+	.volet summary span {
+		flex: 1;
+	}
+
+	.volet summary small {
+		font-weight: 400;
+		font-size: 0.8rem;
 		color: var(--gris);
+	}
+
+	/* Chevron */
+	.volet summary::after {
+		content: '';
+		width: 0.55rem;
+		height: 0.55rem;
+		border-right: 2px solid var(--gris);
+		border-bottom: 2px solid var(--gris);
+		transform: rotate(45deg) translateY(-25%);
+		transition: transform 0.15s;
+	}
+
+	.volet[open] summary::after {
+		transform: rotate(-135deg) translateY(-25%);
+	}
+
+	.volet[open] summary {
+		border-bottom: 1px solid #34454d;
+	}
+
+	.volet > ul,
+	.volet > ol,
+	.volet > .vide {
+		margin: 0.6rem !important;
 	}
 
 	.menu ul,
@@ -640,10 +707,8 @@ const menu = groupes(liste);
 	}
 
 	/* Préambule, tout en bas, séparé des semestres */
-	.menu section.commun {
-		margin-top: 2rem;
-		padding-top: 0.4rem;
-		border-top: 1px solid #34454d;
+	.menu .volet.commun {
+		margin-top: 1.6rem;
 	}
 
 	.menu li small {
@@ -661,27 +726,14 @@ const menu = groupes(liste);
 		border-color: var(--fige);
 	}
 
-	/* Diapositives de la séance en cours : repliées par défaut */
+	/* Diapositives de la séance en cours */
 	#menu-diapos {
-		margin-top: 1rem;
-		border: 1px solid #34454d;
-		border-radius: 10px;
-		background: #1a2429;
-	}
-
-	#menu-diapos summary {
-		padding: 0.8rem 0.9rem;
-		font-weight: 600;
-		cursor: pointer;
-	}
-
-	#menu-diapos[open] summary {
-		border-bottom: 1px solid #34454d;
+		margin: 0.4rem 0 1.2rem;
+		background: #22303a;
 	}
 
 	#liste-diapos {
 		counter-reset: diapo;
-		padding: 0.6rem !important;
 	}
 
 	#liste-diapos button {
