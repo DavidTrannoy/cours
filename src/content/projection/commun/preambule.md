@@ -51,9 +51,11 @@ Les allées restent libres : je dois pouvoir passer vous aider à chaque poste.
 </div>
 </div>
 
+**Usage du téléphone interdit** pendant la séance.
+
 <aside class="notes">
 
-Expliquer le pourquoi : pendant les séances, vous passez dans les rangs pour aider chacun sur son écran, il faut pouvoir circuler.
+Expliquer le pourquoi : pendant les séances, vous passez dans les rangs pour aider chacun sur son écran, il faut pouvoir circuler. Le téléphone : l'usage est interdit en TD, la séance demande toute leur attention.
 
 </aside>
 

@@ -48,7 +48,7 @@ Il faudra, en plus de la page d'accueil, réaliser 2 autres pages (au minimum), 
 :::
 
 :::caution[Les pièges]
-- Oublier de décocher l'indexation (*Réglages > Lecture*).
+- Décocher la case qui demande aux moteurs de ne pas indexer le site (*Réglages > Lecture*) : elle doit rester cochée.
 - Oublier la mention obligatoire dans le pied de page.
 - Ajouter de faux boutons « Ajouter au panier » : ce n'est pas un site e-commerce.
 :::
