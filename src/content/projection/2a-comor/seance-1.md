@@ -11,7 +11,26 @@ Séance 1 · 2A · S4 Communication des organisations
 
 <aside class="notes">
 
-Accueil. Présenter le semestre en une phrase : un seul projet, votre portfolio, et toutes les séances y mènent.
+Si c'est la première séance avec ce groupe, projeter d'abord le préambule (menu ☰, tout en bas). Annoncer le plan : ce qui est noté, puis le projet du semestre.
+
+</aside>
+
+---
+
+## Ce qui est noté
+
+| Travail | Quand |
+|---|---|
+| **Page monument** | À l'issue de la séance 3 |
+| **Formulaire de billetterie**, avec le score Mail Tester | À la fin de la séance 4 |
+| **Dossier de conception** : brief, charte, wireframe | Avant les séances 5 et 6 |
+| **Portfolio** terminé | À la fin de la séance 9 |
+
+Seuls **WordPress et Elementor** sont acceptés. Les adresses se déposent dans le **tableur de suivi**.
+
+<aside class="notes">
+
+Les dates précises de rendu seront communiquées au cours du semestre. Le lien du tableur est dans Ressources & contact, sur le site. Pas de Wix, Webflow ni générateur de site par IA.
 
 </aside>
 

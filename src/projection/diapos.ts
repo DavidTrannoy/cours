@@ -1,4 +1,5 @@
 import { getCollection, type CollectionEntry } from 'astro:content';
+import { COMMUN, SEMESTRES } from './cours';
 
 export interface Diapo {
 	/** HTML de la diapositive, sans les notes. */
@@ -14,7 +15,7 @@ export interface Seance {
 	id: string;
 	title: string;
 	cours: string;
-	page: string;
+	page?: string;
 	duree: number;
 	diapos: Diapo[];
 }
@@ -66,4 +67,13 @@ export async function seances(): Promise<Seance[]> {
 			diapos: decouper(entree),
 		}))
 		.sort((a, b) => a.id.localeCompare(b.id, 'fr', { numeric: true }));
+}
+
+/** Groupes du menu : un par semestre (même vide), puis le préambule tout en bas. */
+export function groupes(liste: Seance[]) {
+	return [...SEMESTRES, COMMUN].map(({ dossier, label }) => ({
+		label,
+		commun: dossier === COMMUN.dossier,
+		seances: liste.filter((s) => s.id.startsWith(`${dossier}/`)),
+	}));
 }

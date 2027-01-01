@@ -16,7 +16,7 @@ export async function getStaticPaths() {
 
 const { seance } = Astro.props as { seance: Seance };
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const adresse = `${Astro.site?.host ?? ''}${seance.page}`;
+const adresse = seance.page ? `${Astro.site?.host ?? ''}${seance.page}` : '';
 const derniere = seance.diapos.length - 1;
 ---
 
@@ -37,7 +37,7 @@ const derniere = seance.diapos.length - 1;
 						<section class={i === 0 ? 'couverture' : undefined}>
 							{i === 0 && <img class="logo" src={logo.src} alt="" />}
 							<Fragment set:html={diapo.html} />
-							{i === derniere && (
+							{i === derniere && adresse && (
 								<p class="adresse">
 									Tout le détail : <strong>{adresse}</strong>
 								</p>
@@ -198,6 +198,7 @@ const derniere = seance.diapos.length - 1;
 		border-collapse: collapse;
 		width: 100%;
 		font-size: 0.8em;
+		margin-bottom: 1em;
 	}
 
 	.reveal th {
@@ -249,6 +250,17 @@ const derniere = seance.diapos.length - 1;
 		color: var(--infocom);
 		line-height: 1;
 		margin: 0 0 0.15em;
+	}
+
+	.reveal .geant.nom {
+		font-size: 2.2em;
+		color: var(--iut);
+		margin-bottom: 0.5em;
+	}
+
+	.reveal a {
+		color: var(--infocom);
+		text-decoration: none;
 	}
 
 	/* Couverture */

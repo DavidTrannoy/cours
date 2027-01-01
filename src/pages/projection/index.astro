@@ -2,11 +2,11 @@
 /** Liste des séances projetables, et lien vers la télécommande. */
 import '@fontsource/poppins/400.css';
 import '@fontsource/poppins/800.css';
-import { seances } from '../../projection/diapos';
+import { groupes, seances } from '../../projection/diapos';
 
 const liste = await seances();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
-const parCours = Map.groupBy(liste, (s) => s.cours);
+const menu = groupes(liste);
 ---
 
 <!doctype html>
@@ -25,17 +25,21 @@ const parCours = Map.groupBy(liste, (s) => s.cours);
 				Sur le téléphone : <a href={`${base}/projection/telecommande/`}>ouvrir la télécommande</a>
 			</p>
 			{
-				[...parCours].map(([cours, items]) => (
-					<section>
-						<h2>{cours}</h2>
-						<ul>
-							{items.map((s) => (
-								<li>
-									<a href={`${base}/projection/${s.id}/`}>{s.title}</a>
-									<span>{s.diapos.length} diapositives</span>
-								</li>
-							))}
-						</ul>
+				menu.map((groupe) => (
+					<section class={groupe.commun ? 'commun' : undefined}>
+						<h2>{groupe.label}</h2>
+						{groupe.seances.length ? (
+							<ul>
+								{groupe.seances.map((s) => (
+									<li>
+										<a href={`${base}/projection/${s.id}/`}>{s.title}</a>
+										<span>{s.diapos.length} diapositives</span>
+									</li>
+								))}
+							</ul>
+						) : (
+							<p class="vide">Pas encore de séance projetable</p>
+						)}
 					</section>
 				))
 			}
@@ -90,6 +94,17 @@ const parCours = Map.groupBy(liste, (s) => s.cours);
 	a {
 		color: #c5254a;
 		font-weight: 600;
+	}
+	.vide {
+		color: #556c77;
+		font-size: 0.9rem;
+		padding: 0.7rem 0.9rem;
+		border: 1px dashed #c3cfd5;
+		border-radius: 6px;
+	}
+	.commun {
+		margin-top: 2.5rem;
+		border-top: 1px solid #c3cfd5;
 	}
 	.telecommande {
 		padding: 0.8rem 1rem;

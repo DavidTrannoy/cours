@@ -37,6 +37,8 @@ export const collections = {
 	/**
 	 * Versions projetables des séances (src/content/projection/<cours>/<seance>.md),
 	 * servies sous /cours/projection/… et protégées par mot de passe sur le serveur.
+	 * <cours> est le dossier du cours dans docs (liste dans src/projection/cours.ts) ;
+	 * le préambule commun est dans src/content/projection/commun/.
 	 * Une ligne « --- » sépare deux diapositives ; les notes de l'enseignant vont dans
 	 * <aside class="notes"> … </aside> (lignes vides autour du contenu).
 	 */
@@ -45,8 +47,8 @@ export const collections = {
 		schema: z.object({
 			title: z.string(),
 			cours: z.string(),
-			// Page de la séance, affichée sur la dernière diapositive.
-			page: z.string(),
+			// Page de la séance, affichée sur la dernière diapositive (facultative).
+			page: z.string().optional(),
 			// Durée visée de l'explication, en minutes (chronomètre de la télécommande).
 			duree: z.number().default(15),
 		}),

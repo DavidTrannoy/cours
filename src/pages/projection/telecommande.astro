@@ -6,7 +6,7 @@
 import '@fontsource/poppins/400.css';
 import '@fontsource/poppins/600.css';
 import '@fontsource/poppins/800.css';
-import { seances } from '../../projection/diapos';
+import { groupes, seances } from '../../projection/diapos';
 
 const liste = await seances();
 const base = import.meta.env.BASE_URL.replace(/\/$/, '');
@@ -16,7 +16,7 @@ const donnees = Object.fromEntries(
 		{ title: s.title, cours: s.cours, duree: s.duree, diapos: s.diapos.map(({ titre, notes }) => ({ titre, notes })) },
 	]),
 );
-const parCours = [...Map.groupBy(liste, (s) => s.cours)];
+const menu = groupes(liste);
 ---
 
 <!doctype html>
@@ -66,33 +66,37 @@ const parCours = [...Map.groupBy(liste, (s) => s.cours)];
 
 		<div class="menu" id="menu" hidden>
 			<div class="menu-haut">
-				<p>Séances</p>
+				<p>Projection</p>
 				<button type="button" class="fermer" id="fermer-menu" aria-label="Fermer le menu">
 					<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>
 				</button>
 			</div>
 			<div class="menu-corps">
+				<details id="menu-diapos" hidden>
+					<summary>Diapositives de la séance en cours</summary>
+					<ol id="liste-diapos"></ol>
+				</details>
 				{
-					parCours.map(([cours, items]) => (
-						<section>
-							<h2>{cours}</h2>
-							<ul>
-								{items.map((s) => (
-									<li>
-										<button type="button" class="choix-seance" data-seance={s.id}>
-											<span>{s.title}</span>
-											<small>{s.diapos.length} diapositives</small>
-										</button>
-									</li>
-								))}
-							</ul>
+					menu.map((groupe) => (
+						<section class={groupe.commun ? 'commun' : undefined}>
+							<h2>{groupe.label}</h2>
+							{groupe.seances.length ? (
+								<ul>
+									{groupe.seances.map((s) => (
+										<li>
+											<button type="button" class="choix-seance" data-seance={s.id}>
+												<span>{s.title}</span>
+												<small>{s.diapos.length} diapositives</small>
+											</button>
+										</li>
+									))}
+								</ul>
+							) : (
+								<p class="vide">Pas encore de séance projetable</p>
+							)}
 						</section>
 					))
 				}
-				<section id="menu-diapos" hidden>
-					<h2>Diapositives de la séance</h2>
-					<ol id="liste-diapos"></ol>
-				</section>
 			</div>
 		</div>
 
@@ -626,6 +630,22 @@ const parCours = [...Map.groupBy(liste, (s) => s.cours)];
 		color: #e8eef1;
 	}
 
+	.menu .vide {
+		margin: 0;
+		padding: 0.6rem 0.9rem;
+		border: 1px dashed #34454d;
+		border-radius: 10px;
+		color: var(--gris);
+		font-size: 0.9rem;
+	}
+
+	/* Préambule, tout en bas, séparé des semestres */
+	.menu section.commun {
+		margin-top: 2rem;
+		padding-top: 0.4rem;
+		border-top: 1px solid #34454d;
+	}
+
 	.menu li small {
 		color: var(--gris);
 		font-size: 0.8rem;
@@ -641,8 +661,27 @@ const parCours = [...Map.groupBy(liste, (s) => s.cours)];
 		border-color: var(--fige);
 	}
 
+	/* Diapositives de la séance en cours : repliées par défaut */
+	#menu-diapos {
+		margin-top: 1rem;
+		border: 1px solid #34454d;
+		border-radius: 10px;
+		background: #1a2429;
+	}
+
+	#menu-diapos summary {
+		padding: 0.8rem 0.9rem;
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	#menu-diapos[open] summary {
+		border-bottom: 1px solid #34454d;
+	}
+
 	#liste-diapos {
 		counter-reset: diapo;
+		padding: 0.6rem !important;
 	}
 
 	#liste-diapos button {
