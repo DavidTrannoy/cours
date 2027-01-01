@@ -1,4 +1,5 @@
 import { defineCollection } from 'astro:content';
+import { glob } from 'astro/loaders';
 import { z } from 'astro/zod';
 import { docsLoader, i18nLoader } from '@astrojs/starlight/loaders';
 import { docsSchema, i18nSchema } from '@astrojs/starlight/schema';
@@ -31,6 +32,23 @@ export const collections = {
 				livrable: z.string().optional(),
 				echeance: z.coerce.date().optional(),
 			}),
+		}),
+	}),
+	/**
+	 * Versions projetables des séances (src/content/projection/<cours>/<seance>.md),
+	 * servies sous /cours/projection/… et protégées par mot de passe sur le serveur.
+	 * Une ligne « --- » sépare deux diapositives ; les notes de l'enseignant vont dans
+	 * <aside class="notes"> … </aside> (lignes vides autour du contenu).
+	 */
+	projection: defineCollection({
+		loader: glob({ pattern: '**/*.md', base: './src/content/projection' }),
+		schema: z.object({
+			title: z.string(),
+			cours: z.string(),
+			// Page de la séance, affichée sur la dernière diapositive.
+			page: z.string(),
+			// Durée visée de l'explication, en minutes (chronomètre de la télécommande).
+			duree: z.number().default(15),
 		}),
 	}),
 };

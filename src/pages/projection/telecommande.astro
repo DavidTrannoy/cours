@@ -1,0 +1,334 @@
+---
+/**
+ * Télécommande, à ouvrir sur le téléphone : fait avancer la séance projetée,
+ * quel que soit l'ordinateur qui l'affiche (l'étape passe par projection/etape.php).
+ */
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/600.css';
+import '@fontsource/poppins/800.css';
+import { seances } from '../../projection/diapos';
+
+const liste = await seances();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const donnees = Object.fromEntries(
+	liste.map((s) => [
+		s.id,
+		{ title: s.title, cours: s.cours, duree: s.duree, diapos: s.diapos.map(({ titre, notes }) => ({ titre, notes })) },
+	]),
+);
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+		<meta name="robots" content="noindex, nofollow" />
+		<meta name="theme-color" content="#3e6576" />
+		<title>Télécommande</title>
+		<link rel="icon" href={`${base}/favicon.png`} />
+	</head>
+	<body data-api={`${base}/projection/etape.php`}>
+		<header>
+			<select id="seance" aria-label="Séance projetée">
+				<option value="">Choisir une séance…</option>
+				{
+					liste.map((s) => (
+						<option value={s.id}>
+							{s.cours} · {s.title}
+						</option>
+					))
+				}
+			</select>
+			<span class="voyant" id="voyant" title="Connexion au serveur"></span>
+		</header>
+
+		<main>
+			<div class="ligne">
+				<p class="compteur" id="compteur">–</p>
+				<button type="button" class="chrono" id="chrono" aria-label="Démarrer ou arrêter le chronomètre">
+					<span id="temps">00:00</span> <span class="cible" id="cible"></span>
+				</button>
+			</div>
+			<h1 id="titre">Aucune séance en cours</h1>
+			<p class="ensuite" id="ensuite"></p>
+			<div class="notes" id="notes"></div>
+		</main>
+
+		<nav>
+			<button type="button" id="precedent" aria-label="Diapositive précédente"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M19 12H5M11 5l-7 7 7 7" /></svg></button>
+			<button type="button" id="suivant" aria-label="Diapositive suivante"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 5l7 7-7 7" /></svg></button>
+		</nav>
+
+		<script is:inline type="application/json" id="donnees" set:html={JSON.stringify(donnees)} />
+
+		<script>
+			import { creerSynchro } from '../../projection/synchro';
+
+			interface SeanceTelecommande {
+				title: string;
+				cours: string;
+				duree: number;
+				diapos: { titre: string; notes: string }[];
+			}
+
+			const donnees: Record<string, SeanceTelecommande> = JSON.parse(document.getElementById('donnees')!.textContent!);
+			const $ = <T extends HTMLElement>(id: string) => document.getElementById(id) as T;
+			const choix = $<HTMLSelectElement>('seance');
+
+			let seance = '';
+			let etape = 0;
+
+			function afficher() {
+				const s = donnees[seance];
+				choix.value = s ? seance : '';
+				$('precedent').toggleAttribute('disabled', !s || etape <= 0);
+				$('suivant').toggleAttribute('disabled', !s || etape >= s.diapos.length - 1);
+
+				if (!s) {
+					$('compteur').textContent = '–';
+					$('titre').textContent = 'Aucune séance en cours';
+					$('ensuite').textContent = 'Choisissez une séance ci-dessus, ou ouvrez-la sur l’ordinateur.';
+					$('notes').innerHTML = '';
+					$('cible').textContent = '';
+					return;
+				}
+
+				const diapo = s.diapos[etape];
+				const suivante = s.diapos[etape + 1];
+				$('compteur').textContent = `${etape + 1} / ${s.diapos.length}`;
+				$('titre').textContent = diapo?.titre || `Diapositive ${etape + 1}`;
+				$('ensuite').textContent = suivante ? `Ensuite : ${suivante.titre || `diapositive ${etape + 2}`}` : 'Dernière diapositive';
+				$('notes').innerHTML = diapo?.notes ?? '';
+				$('cible').textContent = `/ ${s.duree} min`;
+			}
+
+			const synchro = creerSynchro(
+				document.body.dataset.api!,
+				(etat) => {
+					seance = etat.seance;
+					etape = etat.etape;
+					afficher();
+				},
+				(ok) => $('voyant').classList.toggle('ok', ok),
+			);
+
+			function aller(nouvelle: number) {
+				const s = donnees[seance];
+				if (!s) return;
+				etape = Math.min(Math.max(nouvelle, 0), s.diapos.length - 1);
+				afficher();
+				synchro.ecrire(seance, etape);
+				navigator.vibrate?.(15);
+			}
+
+			$('suivant').addEventListener('click', () => aller(etape + 1));
+			$('precedent').addEventListener('click', () => aller(etape - 1));
+			choix.addEventListener('change', () => {
+				if (!choix.value) return;
+				seance = choix.value;
+				aller(0);
+			});
+
+			// Chronomètre : un appui le démarre, un autre l'arrête et le remet à zéro.
+			let debut = Number(localStorage.getItem('telecommande-chrono')) || 0;
+			function chrono() {
+				const s = debut ? Math.floor((Date.now() - debut) / 1000) : 0;
+				$('temps').textContent = `${String(Math.floor(s / 60)).padStart(2, '0')}:${String(s % 60).padStart(2, '0')}`;
+				const limite = (donnees[seance]?.duree ?? 15) * 60;
+				$('chrono').classList.toggle('actif', !!debut);
+				$('chrono').classList.toggle('depasse', !!debut && s >= limite);
+			}
+			$('chrono').addEventListener('click', () => {
+				debut = debut ? 0 : Date.now();
+				localStorage.setItem('telecommande-chrono', String(debut));
+				chrono();
+			});
+			setInterval(chrono, 1000);
+			chrono();
+
+			// L'écran du téléphone reste allumé pendant la présentation.
+			async function garderEcranAllume() {
+				try {
+					await (navigator as Navigator & { wakeLock?: { request(type: 'screen'): Promise<unknown> } }).wakeLock?.request('screen');
+				} catch {
+					/* non disponible : sans conséquence */
+				}
+			}
+			garderEcranAllume();
+			document.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && garderEcranAllume());
+
+			afficher();
+			synchro.demarrer();
+		</script>
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--infocom: #c5254a;
+		--iut: #3e6576;
+		--nuit: #141c20;
+		--gris: #8aa0aa;
+		color-scheme: dark;
+	}
+
+	* {
+		box-sizing: border-box;
+	}
+
+	html,
+	body {
+		margin: 0;
+		height: 100%;
+	}
+
+	body {
+		font-family: 'Poppins', system-ui, sans-serif;
+		background: var(--nuit);
+		color: #e8eef1;
+		display: flex;
+		flex-direction: column;
+		padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+		-webkit-tap-highlight-color: transparent;
+	}
+
+	header {
+		display: flex;
+		align-items: center;
+		gap: 0.6rem;
+		padding: 0.7rem 1rem;
+		background: var(--iut);
+	}
+
+	select {
+		flex: 1;
+		min-width: 0;
+		font: inherit;
+		font-size: 0.9rem;
+		padding: 0.5rem;
+		border-radius: 6px;
+		border: 0;
+		background: #fff;
+		color: #14232b;
+	}
+
+	.voyant {
+		width: 12px;
+		height: 12px;
+		border-radius: 50%;
+		background: #8aa0aa;
+		flex: none;
+	}
+
+	.voyant.ok {
+		background: #4ade80;
+	}
+
+	main {
+		flex: 1;
+		overflow-y: auto;
+		padding: 1rem 1.1rem;
+	}
+
+	.ligne {
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	.compteur {
+		margin: 0;
+		font-size: 1rem;
+		color: var(--gris);
+	}
+
+	.chrono {
+		font: inherit;
+		font-variant-numeric: tabular-nums;
+		font-size: 1rem;
+		background: #1f2b31;
+		color: #e8eef1;
+		border: 1px solid #34454d;
+		border-radius: 20px;
+		padding: 0.3rem 0.8rem;
+	}
+
+	.chrono .cible {
+		color: var(--gris);
+	}
+
+	.chrono.actif {
+		border-color: #4ade80;
+	}
+
+	.chrono.depasse {
+		border-color: var(--infocom);
+		background: #3d0f1c;
+	}
+
+	h1 {
+		font-size: 1.5rem;
+		font-weight: 800;
+		line-height: 1.2;
+		margin: 0.8rem 0 0.4rem;
+	}
+
+	.ensuite {
+		margin: 0 0 1rem;
+		color: var(--gris);
+		font-size: 0.95rem;
+	}
+
+	.notes {
+		font-size: 1.05rem;
+		line-height: 1.55;
+		border-top: 1px solid #34454d;
+		padding-top: 0.8rem;
+	}
+
+	.notes p {
+		margin: 0 0 0.7rem;
+	}
+
+	nav {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.6rem;
+		padding: 0.6rem;
+		height: 24vh;
+		min-height: 120px;
+	}
+
+	nav button {
+		display: grid;
+		place-items: center;
+		border: 0;
+		border-radius: 14px;
+		color: #fff;
+		background: #34454d;
+		touch-action: manipulation;
+	}
+
+	nav svg {
+		width: 3.2rem;
+		height: 3.2rem;
+		fill: none;
+		stroke: currentColor;
+		stroke-width: 2.6;
+		stroke-linecap: round;
+		stroke-linejoin: round;
+	}
+
+	#suivant {
+		background: var(--infocom);
+	}
+
+	nav button:active {
+		filter: brightness(1.25);
+	}
+
+	nav button:disabled {
+		opacity: 0.35;
+	}
+</style>

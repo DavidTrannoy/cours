@@ -1,0 +1,106 @@
+---
+/** Liste des séances projetables, et lien vers la télécommande. */
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/800.css';
+import { seances } from '../../projection/diapos';
+
+const liste = await seances();
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const parCours = Map.groupBy(liste, (s) => s.cours);
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex, nofollow" />
+		<title>Projection des séances</title>
+		<link rel="icon" href={`${base}/favicon.png`} />
+	</head>
+	<body>
+		<main>
+			<h1>Projection des séances</h1>
+			<p class="telecommande">
+				Sur le téléphone : <a href={`${base}/projection/telecommande/`}>ouvrir la télécommande</a>
+			</p>
+			{
+				[...parCours].map(([cours, items]) => (
+					<section>
+						<h2>{cours}</h2>
+						<ul>
+							{items.map((s) => (
+								<li>
+									<a href={`${base}/projection/${s.id}/`}>{s.title}</a>
+									<span>{s.diapos.length} diapositives</span>
+								</li>
+							))}
+						</ul>
+					</section>
+				))
+			}
+			<p class="aide">
+				Sur l'ordinateur de la salle : ouvrez la séance, puis <kbd>F</kbd> pour le plein écran. Les flèches du clavier
+				marchent aussi.
+			</p>
+		</main>
+	</body>
+</html>
+
+<style>
+	body {
+		margin: 0;
+		font-family: 'Poppins', system-ui, sans-serif;
+		color: #14232b;
+		background: #f4f7f8;
+	}
+	main {
+		max-width: 40rem;
+		margin: 0 auto;
+		padding: 2rem 1.2rem;
+	}
+	h1 {
+		font-weight: 800;
+		text-transform: uppercase;
+		color: #c5254a;
+	}
+	h2 {
+		font-size: 1.1rem;
+		color: #3e6576;
+		margin-top: 2rem;
+	}
+	ul {
+		list-style: none;
+		padding: 0;
+	}
+	li {
+		display: flex;
+		justify-content: space-between;
+		gap: 1rem;
+		padding: 0.7rem 0.9rem;
+		background: #fff;
+		border-radius: 6px;
+		margin-bottom: 0.4rem;
+	}
+	li span,
+	.aide {
+		color: #556c77;
+		font-size: 0.9rem;
+	}
+	a {
+		color: #c5254a;
+		font-weight: 600;
+	}
+	.telecommande {
+		padding: 0.8rem 1rem;
+		background: #fff;
+		border-left: 6px solid #c5254a;
+		border-radius: 6px;
+	}
+	kbd {
+		border: 1px solid #c3cfd5;
+		border-radius: 4px;
+		padding: 0 0.35em;
+		background: #fff;
+	}
+</style>

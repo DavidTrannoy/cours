@@ -4,6 +4,7 @@ import starlight from '@astrojs/starlight';
 import starlightAutoSidebar from 'starlight-auto-sidebar';
 import starlightLinksValidator from 'starlight-links-validator';
 import rehypeExternalLinks from 'rehype-external-links';
+import sitemap from '@astrojs/sitemap';
 
 // https://astro.build/config
 export default defineConfig({
@@ -19,6 +20,8 @@ export default defineConfig({
 		rehypePlugins: [[rehypeExternalLinks, { target: '_blank', rel: ['noopener'] }]],
 	},
 	integrations: [
+		// Plan du site déclaré ici (Starlight n'ajoute alors pas le sien) pour en exclure la projection.
+		sitemap({ filter: (page) => !page.includes('/projection/') }),
 		starlight({
 			title: 'Web · BUT Info-Com',
 			description:

@@ -1,0 +1,333 @@
+---
+/**
+ * Version projetable d'une séance (Reveal.js), suivie par la télécommande du téléphone.
+ * Dossier protégé par mot de passe sur le serveur (cPanel > Confidentialité des répertoires).
+ */
+import '@fontsource/poppins/400.css';
+import '@fontsource/poppins/600.css';
+import '@fontsource/poppins/800.css';
+import 'reveal.js/reveal.css';
+import logo from '../../assets/logos/logo-iut-infocom.png';
+import { seances, type Seance } from '../../projection/diapos';
+
+export async function getStaticPaths() {
+	return (await seances()).map((seance) => ({ params: { seance: seance.id }, props: { seance } }));
+}
+
+const { seance } = Astro.props as { seance: Seance };
+const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+const adresse = `${Astro.site?.host ?? ''}${seance.page}`;
+const derniere = seance.diapos.length - 1;
+---
+
+<!doctype html>
+<html lang="fr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="robots" content="noindex, nofollow" />
+		<title>{seance.title} · projection</title>
+		<link rel="icon" href={`${base}/favicon.png`} />
+	</head>
+	<body data-api={`${base}/projection/etape.php`} data-seance={seance.id} data-base={base}>
+		<div class="reveal">
+			<div class="slides">
+				{
+					seance.diapos.map((diapo, i) => (
+						<section class={i === 0 ? 'couverture' : undefined}>
+							{i === 0 && <img class="logo" src={logo.src} alt="" />}
+							<Fragment set:html={diapo.html} />
+							{i === derniere && (
+								<p class="adresse">
+									Tout le détail : <strong>{adresse}</strong>
+								</p>
+							)}
+							{diapo.notes && <aside class="notes" set:html={diapo.notes} />}
+						</section>
+					))
+				}
+			</div>
+			<p class="pied">{seance.cours} · {seance.title}</p>
+			<span class="connexion" title="Télécommande : connexion au serveur"></span>
+		</div>
+
+		<script>
+			import Reveal from 'reveal.js';
+			import { creerSynchro } from '../../projection/synchro';
+
+			const { api, seance, base } = document.body.dataset as Record<string, string>;
+			const voyant = document.querySelector<HTMLElement>('.connexion')!;
+			let changementDistant = false;
+
+			const deck = new Reveal({
+				hash: false,
+				width: 1280,
+				height: 720,
+				margin: 0.05,
+				center: false,
+				controls: true,
+				progress: true,
+				slideNumber: 'c/t',
+				transition: 'fade',
+				transitionSpeed: 'fast',
+			});
+
+			const synchro = creerSynchro(
+				api,
+				(etat) => {
+					if (!etat.seance) return;
+					// La télécommande a choisi une autre séance : on l'ouvre.
+					if (etat.seance !== seance) {
+						location.href = `${base}/projection/${etat.seance}/`;
+						return;
+					}
+					if (etat.etape !== deck.getIndices().h) {
+						changementDistant = true;
+						deck.slide(etat.etape);
+					}
+				},
+				(ok) => voyant.classList.toggle('ok', ok),
+			);
+
+			await deck.initialize();
+
+			// Changement fait sur cet écran (clavier, clic) : on le transmet à la télécommande.
+			deck.on('slidechanged', (event) => {
+				if (changementDistant) {
+					changementDistant = false;
+					return;
+				}
+				synchro.ecrire(seance, (event as unknown as { indexh: number }).indexh);
+			});
+
+			// À l'ouverture : on rejoint l'étape en cours si c'est cette séance, sinon on la déclare.
+			try {
+				const etat = await synchro.lire();
+				if (etat.seance === seance) synchro.accepter(etat);
+				else await synchro.ecrire(seance, 0);
+			} catch {
+				voyant.classList.remove('ok');
+			}
+			synchro.demarrer();
+		</script>
+	</body>
+</html>
+
+<style is:global>
+	:root {
+		--infocom: #c5254a;
+		--iut: #3e6576;
+		--encre: #14232b;
+		--gris: #556c77;
+		--fond-doux: #f4f7f8;
+	}
+
+	html,
+	body {
+		margin: 0;
+		height: 100%;
+		background: #fff;
+	}
+
+	.reveal {
+		font-family: 'Poppins', system-ui, sans-serif;
+		font-size: 32px;
+		line-height: 1.45;
+		color: var(--encre);
+	}
+
+	.reveal .slides {
+		text-align: left;
+	}
+
+	.reveal .slides section {
+		padding: 10px 20px;
+		box-sizing: border-box;
+	}
+
+	.reveal h1,
+	.reveal h2 {
+		font-family: 'Lovelo', 'Poppins', sans-serif;
+		font-weight: 800;
+		text-transform: uppercase;
+		letter-spacing: 0.01em;
+		line-height: 1.15;
+		margin: 0 0 0.9em;
+	}
+
+	.reveal h2 {
+		font-size: 1.5em;
+		color: var(--infocom);
+		padding-bottom: 0.3em;
+		border-bottom: 4px solid var(--infocom);
+		display: inline-block;
+	}
+
+	.reveal p {
+		margin: 0 0 0.6em;
+	}
+
+	.reveal ul,
+	.reveal ol {
+		margin: 0 0 0.6em 1.1em;
+		padding: 0;
+	}
+
+	.reveal li {
+		margin-bottom: 0.35em;
+	}
+
+	.reveal li::marker {
+		color: var(--infocom);
+		font-weight: 800;
+	}
+
+	.reveal strong {
+		font-weight: 600;
+		color: var(--iut);
+	}
+
+	/* Tableaux */
+	.reveal table {
+		border-collapse: collapse;
+		width: 100%;
+		font-size: 0.8em;
+	}
+
+	.reveal th {
+		background: var(--iut);
+		color: #fff;
+		text-align: left;
+		padding: 0.45em 0.7em;
+		font-weight: 600;
+	}
+
+	.reveal td {
+		padding: 0.45em 0.7em;
+		border-bottom: 1px solid #c3cfd5;
+		vertical-align: top;
+	}
+
+	.reveal tr:nth-child(even) td {
+		background: var(--fond-doux);
+	}
+
+	/* Deux colonnes */
+	.reveal .colonnes {
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 1.2em;
+		font-size: 0.9em;
+	}
+
+	.reveal .encadre {
+		background: var(--fond-doux);
+		border-left: 8px solid var(--iut);
+		padding: 0.8em 1em;
+		border-radius: 6px;
+	}
+
+	.reveal .encadre.alerte {
+		border-left-color: var(--infocom);
+		background: #fdf3f5;
+	}
+
+	.reveal .encadre p:last-child {
+		margin-bottom: 0;
+	}
+
+	/* Chiffre géant */
+	.reveal .geant {
+		font-size: 4.5em;
+		font-weight: 800;
+		color: var(--infocom);
+		line-height: 1;
+		margin: 0 0 0.15em;
+	}
+
+	/* Couverture */
+	.reveal .slides section.couverture {
+		height: 100%;
+		display: flex !important;
+		flex-direction: column;
+		justify-content: center;
+	}
+
+	.reveal .couverture h1 {
+		font-size: 2.6em;
+		color: var(--infocom);
+		margin-bottom: 0.4em;
+	}
+
+	.reveal .couverture p {
+		font-size: 1.05em;
+		color: var(--gris);
+	}
+
+	.reveal .couverture .logo {
+		position: absolute;
+		top: 10px;
+		left: 20px;
+		height: 70px;
+	}
+
+	/* Dernière diapositive */
+	.reveal .adresse {
+		margin-top: 1.6em;
+		padding: 0.6em 0.9em;
+		background: var(--fond-doux);
+		border-radius: 6px;
+		font-size: 0.85em;
+		display: inline-block;
+	}
+
+	/* Pied de page, numéro, barre de progression */
+	.reveal .pied {
+		position: absolute;
+		left: 24px;
+		bottom: 12px;
+		margin: 0;
+		font-size: 14px;
+		color: var(--gris);
+		z-index: 10;
+	}
+
+	.reveal .slide-number {
+		background: none;
+		color: var(--gris);
+		font-family: 'Poppins', sans-serif;
+		font-size: 14px;
+		right: 110px;
+		bottom: 12px;
+	}
+
+	.reveal .slide-number a {
+		color: inherit;
+		text-decoration: none;
+	}
+
+	.reveal .progress {
+		color: var(--infocom);
+		height: 5px;
+	}
+
+	.reveal .controls {
+		color: var(--infocom);
+	}
+
+	/* Voyant de connexion à la télécommande : gris = hors ligne, vert = connecté */
+	.reveal .connexion {
+		position: absolute;
+		left: 8px;
+		bottom: 18px;
+		width: 8px;
+		height: 8px;
+		border-radius: 50%;
+		background: #c3cfd5;
+		z-index: 10;
+	}
+
+	.reveal .connexion.ok {
+		background: #2e9e5b;
+	}
+</style>
